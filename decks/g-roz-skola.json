@@ -1,0 +1,229 @@
+{
+ "id": "g-roz-skola",
+ "area": "grammar",
+ "group": "g-rozhovory",
+ "name": "Škola",
+ "topic": "rozvrh, učitelé, pomůcky",
+ "source": "Obsah učebnice, sloupec „Naučíme se“",
+ "unit": "Otázky",
+ "cards": [
+  {
+   "id": "qa-01",
+   "pos": "qa",
+   "cs": "Co máš v pondělí?",
+   "de": "Was hast du am Montag?",
+   "example_de": "Am Montag habe ich Mathe und Physik.",
+   "example_cs": "V pondělí mám matiku a fyziku.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Was hast du am Montag?",
+     "hint": "Co máš v pondělí?",
+     "answer": "Am Montag habe ich Mathe und Physik.",
+     "choices": [
+      "Am Montag ich habe Mathe und Physik.",
+      "Am Montag hast ich Mathe und Physik.",
+      "Um Montag habe ich Mathe und Physik."
+     ],
+     "explain": "V pondělí mám matiku a fyziku."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Am Montag habe ich Mathe und Physik.",
+     "hint": "V pondělí mám matiku a fyziku.",
+     "answer": "Was hast du am Montag?",
+     "choices": [
+      "Wie findest du Mathe?",
+      "Wen hast du in Mathe?",
+      "Was hast du am Freitag?"
+     ],
+     "explain": "Co máš v pondělí?"
+    }
+   ]
+  },
+  {
+   "id": "qa-02",
+   "pos": "qa",
+   "cs": "Kdy je polední přestávka?",
+   "de": "Wann ist die Mittagspause?",
+   "example_de": "Von 13 Uhr bis 14 Uhr.",
+   "example_cs": "Od 13 do 14 hodin.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wann ist die Mittagspause?",
+     "hint": "Kdy je polední přestávka?",
+     "answer": "Von 13 Uhr bis 14 Uhr.",
+     "choices": [
+      "Um 13 Uhr bis 14 Uhr.",
+      "Am 13 Uhr bis 14 Uhr.",
+      "In der Mensa."
+     ],
+     "explain": "Od 13 do 14 hodin."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Von 13 Uhr bis 14 Uhr.",
+     "hint": "Od 13 do 14 hodin.",
+     "answer": "Wann ist die Mittagspause?",
+     "choices": [
+      "Wo ist die Mensa?",
+      "Wie alt bist du?",
+      "Was kostet das Menü?"
+     ],
+     "explain": "Kdy je polední přestávka?"
+    }
+   ]
+  },
+  {
+   "id": "qa-03",
+   "pos": "qa",
+   "cs": "Co si myslíš o paní Stegemannové?",
+   "de": "Wie findest du Frau Stegemann?",
+   "example_de": "Ich finde Frau Stegemann sehr nett.",
+   "example_cs": "Paní Stegemannová je podle mě moc milá.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wie findest du Frau Stegemann?",
+     "hint": "Co si myslíš o paní Stegemannové?",
+     "answer": "Ich finde Frau Stegemann sehr nett.",
+     "choices": [
+      "Ich findet Frau Stegemann sehr nett.",
+      "Ich bin Frau Stegemann.",
+      "Frau Stegemann unterrichtet Mathe."
+     ],
+     "explain": "Paní Stegemannová je podle mě moc milá."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Ich finde Frau Stegemann sehr nett.",
+     "hint": "Paní Stegemannová je podle mě moc milá.",
+     "answer": "Wie findest du Frau Stegemann?",
+     "choices": [
+      "Wen hast du in Mathe?",
+      "Wo wohnt Frau Stegemann?",
+      "Was unterrichtet Frau Stegemann?"
+     ],
+     "explain": "Co si myslíš o paní Stegemannové?"
+    }
+   ],
+   "note": "Názor se říká se slovesem finden: Ich finde Mathe toll. Ich finde Herrn Stein nett."
+  },
+  {
+   "id": "qa-04",
+   "pos": "qa",
+   "cs": "Koho máte na zeměpis?",
+   "de": "Wen habt ihr in Geografie?",
+   "example_de": "Wir haben Herrn Stein.",
+   "example_cs": "Máme pana Steina.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wen habt ihr in Geografie?",
+     "hint": "Koho máte na zeměpis?",
+     "answer": "Wir haben Herrn Stein.",
+     "choices": [
+      "Wir haben Herr Stein.",
+      "Wir hat Herrn Stein.",
+      "Wir haben am Montag Geografie."
+     ],
+     "explain": "Máme pana Steina."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Wir haben Herrn Stein.",
+     "hint": "Máme pana Steina.",
+     "answer": "Wen habt ihr in Geografie?",
+     "choices": [
+      "Wann habt ihr Geografie?",
+      "Wer ist das?",
+      "Wie findet ihr Geografie?"
+     ],
+     "explain": "Koho máte na zeměpis?"
+    }
+   ],
+   "note": "Ve 4. pádě se z Herr stane Herrn. Frau se nemění."
+  },
+  {
+   "id": "qa-05",
+   "pos": "qa",
+   "cs": "Co potřebuješ na výtvarku?",
+   "de": "Was brauchst du für Kunst?",
+   "example_de": "Ich brauche einen Malkasten.",
+   "example_cs": "Potřebuju vodovky.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Was brauchst du für Kunst?",
+     "hint": "Co potřebuješ na výtvarku?",
+     "answer": "Ich brauche einen Malkasten.",
+     "choices": [
+      "Ich brauche ein Malkasten.",
+      "Ich brauchst einen Malkasten.",
+      "Ich finde Kunst toll."
+     ],
+     "explain": "Potřebuju vodovky."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Ich brauche einen Malkasten.",
+     "hint": "Potřebuju vodovky.",
+     "answer": "Was brauchst du für Kunst?",
+     "choices": [
+      "Was kostet der Malkasten?",
+      "Wann hast du Kunst?",
+      "Wo ist der Malkasten?"
+     ],
+     "explain": "Co potřebuješ na výtvarku?"
+    }
+   ]
+  },
+  {
+   "id": "qa-06",
+   "pos": "qa",
+   "cs": "Máš gumu?",
+   "de": "Hast du einen Radiergummi?",
+   "example_de": "Nein, tut mir leid.",
+   "example_cs": "Ne, je mi líto.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Hast du einen Radiergummi?",
+     "hint": "Máš gumu?",
+     "answer": "Nein, tut mir leid.",
+     "choices": [
+      "Nein, ich bin leid.",
+      "Nein, tut ich leid.",
+      "Nein, du hast einen Radiergummi."
+     ],
+     "explain": "Ne, je mi líto."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Nein, tut mir leid.",
+     "hint": "Ne, je mi líto.",
+     "answer": "Hast du einen Radiergummi?",
+     "choices": [
+      "Wo ist der Radiergummi?",
+      "Was kostet der Radiergummi?",
+      "Welche Farbe hat der Radiergummi?"
+     ],
+     "explain": "Máš gumu?"
+    }
+   ]
+  }
+ ]
+}

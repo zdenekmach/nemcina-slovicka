@@ -1,0 +1,167 @@
+{
+ "id": "l5-63-64",
+ "name": "Strany 63–64",
+ "topic": "ztráty a nálezy",
+ "area": "vocab",
+ "lesson": "5",
+ "group": "lekce-5",
+ "source": "Mein Wortschatz, lekce 5 — fotky slovníčku",
+ "cards": [
+  {
+   "id": "p63-02",
+   "pos": "noun",
+   "page": 63,
+   "cs": "pastelka",
+   "de": "Buntstift",
+   "article": "der",
+   "plural": "Buntstifte"
+  },
+  {
+   "id": "p63-03",
+   "pos": "noun",
+   "page": 63,
+   "cs": "počítačová myš",
+   "de": "Computermaus",
+   "article": "die",
+   "plural": "Computermäuse"
+  },
+  {
+   "id": "p63-04",
+   "pos": "noun",
+   "page": 63,
+   "cs": "barva",
+   "de": "Farbe",
+   "article": "die",
+   "plural": "Farben"
+  },
+  {
+   "id": "p63-05",
+   "pos": "noun",
+   "page": 63,
+   "cs": "láhev",
+   "de": "Flasche",
+   "article": "die",
+   "plural": "Flaschen"
+  },
+  {
+   "id": "p63-06",
+   "pos": "noun",
+   "page": 63,
+   "cs": "krabice s nálezy",
+   "de": "Fundkiste",
+   "article": "die",
+   "plural": "Fundkisten"
+  },
+  {
+   "id": "p63-08",
+   "pos": "noun",
+   "page": 63,
+   "cs": "školník",
+   "de": "Hausmeister",
+   "article": "der",
+   "plural": "Hausmeister"
+  },
+  {
+   "id": "p63-09",
+   "pos": "verb",
+   "page": 63,
+   "cs": "vyzvednout",
+   "de": "holen",
+   "form3": "er holt",
+   "example_de": "Jan holt das Buch.",
+   "example_cs": "Jan vyzvedává knihu."
+  },
+  {
+   "id": "p63-10",
+   "pos": "adj",
+   "page": 63,
+   "cs": "krátký",
+   "de": "kurz"
+  },
+  {
+   "id": "p63-11",
+   "pos": "adv",
+   "page": 63,
+   "cs": "bohužel",
+   "de": "leider"
+  },
+  {
+   "id": "p63-12",
+   "pos": "adj",
+   "page": 63,
+   "cs": "milý",
+   "de": "lieb",
+   "example_de": "Liebe Schüler!",
+   "example_cs": "Milí žáci!"
+  },
+  {
+   "id": "p63-13",
+   "pos": "noun",
+   "page": 63,
+   "cs": "věc",
+   "de": "Sache",
+   "article": "die",
+   "plural": "Sachen"
+  },
+  {
+   "id": "p63-14",
+   "pos": "noun",
+   "page": 63,
+   "cs": "žák",
+   "de": "Schüler",
+   "article": "der",
+   "plural": "Schüler"
+  },
+  {
+   "id": "p63-15",
+   "pos": "noun",
+   "page": 63,
+   "cs": "žákyně, školačka",
+   "de": "Schülerin",
+   "article": "die",
+   "plural": "Schülerinnen"
+  },
+  {
+   "id": "p63-16",
+   "pos": "adv",
+   "page": 63,
+   "cs": "dokonce",
+   "de": "sogar"
+  },
+  {
+   "id": "p63-17",
+   "pos": "adj",
+   "page": 63,
+   "cs": "plný",
+   "de": "voll"
+  },
+  {
+   "id": "p63-18",
+   "pos": "adj",
+   "page": 63,
+   "cs": "měkký",
+   "de": "weich"
+  },
+  {
+   "id": "p64-05",
+   "pos": "noun",
+   "page": 64,
+   "cs": "pořádek",
+   "de": "Ordnung",
+   "article": "die",
+   "plural": "Ordnungen",
+   "example_de": "In Ordnung.",
+   "example_cs": "V pořádku."
+  },
+  {
+   "id": "p64-08",
+   "pos": "verb",
+   "page": 64,
+   "cs": "říct",
+   "de": "sagen",
+   "form3": "er sagt",
+   "example_de": "Sag mal!",
+   "example_cs": "Řekni!"
+  }
+ ]
+}

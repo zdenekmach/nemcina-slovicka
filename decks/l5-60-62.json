@@ -1,0 +1,275 @@
+{
+ "id": "l5-60-62",
+ "name": "Strany 60–62",
+ "topic": "školní pomůcky",
+ "area": "vocab",
+ "lesson": "5",
+ "group": "lekce-5",
+ "source": "Mein Wortschatz, lekce 5 — fotky slovníčku",
+ "cards": [
+  {
+   "id": "p60-01",
+   "pos": "noun",
+   "page": 60,
+   "cs": "sešit",
+   "de": "Heft",
+   "article": "das",
+   "plural": "Hefte"
+  },
+  {
+   "id": "p60-02",
+   "pos": "noun",
+   "page": 60,
+   "cs": "pero, propiska",
+   "de": "Kugelschreiber",
+   "article": "der",
+   "plural": "Kugelschreiber"
+  },
+  {
+   "id": "p60-03",
+   "pos": "noun",
+   "page": 60,
+   "cs": "pravítko",
+   "de": "Lineal",
+   "article": "das",
+   "plural": "Lineale"
+  },
+  {
+   "id": "p60-04",
+   "pos": "noun",
+   "page": 60,
+   "cs": "krabička na make-up",
+   "de": "Make-up-Box",
+   "article": "die",
+   "plural": "Make-up-Boxen"
+  },
+  {
+   "id": "p60-05",
+   "pos": "noun",
+   "page": 60,
+   "cs": "vodovky",
+   "de": "Malkasten",
+   "article": "der",
+   "plural": "Malkästen"
+  },
+  {
+   "id": "p60-06",
+   "pos": "noun",
+   "page": 60,
+   "cs": "nůžky",
+   "de": "Schere",
+   "article": "die",
+   "plural": "Scheren"
+  },
+  {
+   "id": "p60-07",
+   "pos": "noun",
+   "page": 60,
+   "cs": "bota",
+   "de": "Schuh",
+   "article": "der",
+   "plural": "Schuhe"
+  },
+  {
+   "id": "p60-08",
+   "pos": "noun",
+   "page": 60,
+   "cs": "zvýrazňovač",
+   "de": "Textmarker",
+   "article": "der",
+   "plural": "Textmarker"
+  },
+  {
+   "id": "p60-09",
+   "pos": "noun",
+   "page": 60,
+   "cs": "slovník",
+   "de": "Wörterbuch",
+   "article": "das",
+   "plural": "Wörterbücher"
+  },
+  {
+   "id": "p61-01",
+   "pos": "noun",
+   "page": 61,
+   "cs": "banán",
+   "de": "Banane",
+   "article": "die",
+   "plural": "Bananen"
+  },
+  {
+   "id": "p61-02",
+   "pos": "noun",
+   "page": 61,
+   "cs": "tužka",
+   "de": "Bleistift",
+   "article": "der",
+   "plural": "Bleistifte"
+  },
+  {
+   "id": "p61-03",
+   "pos": "noun",
+   "page": 61,
+   "cs": "poznámkový blok",
+   "de": "Block",
+   "article": "der",
+   "plural": "Blöcke/Blocks"
+  },
+  {
+   "id": "p61-04",
+   "pos": "noun",
+   "page": 61,
+   "cs": "vidlička",
+   "de": "Gabel",
+   "article": "die",
+   "plural": "Gabeln"
+  },
+  {
+   "id": "p61-05",
+   "pos": "noun",
+   "page": 61,
+   "cs": "rtěnka",
+   "de": "Lippenstift",
+   "article": "der",
+   "plural": "Lippenstifte"
+  },
+  {
+   "id": "p61-06",
+   "pos": "noun",
+   "page": 61,
+   "cs": "zvýrazňovač",
+   "de": "Marker",
+   "article": "der",
+   "plural": "Marker/Markers"
+  },
+  {
+   "id": "p61-07",
+   "pos": "noun",
+   "page": 61,
+   "cs": "sportovní bota",
+   "de": "Turnschuh",
+   "article": "der",
+   "plural": "Turnschuhe"
+  },
+  {
+   "id": "p62-01",
+   "pos": "verb",
+   "page": 62,
+   "cs": "potřebovat",
+   "de": "brauchen",
+   "form3": "er braucht"
+  },
+  {
+   "id": "p62-02",
+   "pos": "noun",
+   "page": 62,
+   "cs": "štěstí",
+   "de": "Glück",
+   "article": "das",
+   "example_de": "Viel Glück!",
+   "example_cs": "Hodně štěstí!",
+   "only": "sg"
+  },
+  {
+   "id": "p62-03",
+   "pos": "noun",
+   "page": 62,
+   "cs": "pero, propiska",
+   "de": "Kuli",
+   "article": "der",
+   "plural": "Kulis"
+  },
+  {
+   "id": "p62-04",
+   "pos": "noun",
+   "page": 62,
+   "cs": "penál",
+   "de": "Mäppchen",
+   "article": "das",
+   "plural": "Mäppchen"
+  },
+  {
+   "id": "p62-05",
+   "pos": "pron",
+   "page": 62,
+   "cs": "mně, mi",
+   "de": "mir"
+  },
+  {
+   "id": "p62-06",
+   "pos": "noun",
+   "page": 62,
+   "cs": "čepice",
+   "de": "Mütze",
+   "article": "die",
+   "plural": "Mützen"
+  },
+  {
+   "id": "p62-07",
+   "pos": "noun",
+   "page": 62,
+   "cs": "svetr",
+   "de": "Pullover",
+   "article": "der",
+   "plural": "Pullover"
+  },
+  {
+   "id": "p62-08",
+   "pos": "noun",
+   "page": 62,
+   "cs": "guma",
+   "de": "Radiergummi",
+   "article": "der/das",
+   "plural": "Radiergummis"
+  },
+  {
+   "id": "p62-09",
+   "pos": "adv",
+   "page": 62,
+   "cs": "škoda",
+   "de": "schade"
+  },
+  {
+   "id": "p62-10",
+   "pos": "adv",
+   "page": 62,
+   "cs": "už, již",
+   "de": "schon",
+   "example_de": "Du schon wieder?",
+   "example_cs": "Už zase ty?"
+  },
+  {
+   "id": "p62-11",
+   "pos": "verb",
+   "page": 62,
+   "cs": "hledat",
+   "de": "suchen",
+   "form3": "er sucht"
+  },
+  {
+   "id": "p62-12",
+   "pos": "noun",
+   "page": 62,
+   "cs": "tablet",
+   "de": "Tablet",
+   "article": "das",
+   "plural": "Tablets"
+  },
+  {
+   "id": "p62-13",
+   "pos": "noun",
+   "page": 62,
+   "cs": "kalkulačka",
+   "de": "Taschenrechner",
+   "article": "der",
+   "plural": "Taschenrechner"
+  },
+  {
+   "id": "p62-14",
+   "pos": "adv",
+   "page": 62,
+   "cs": "opět, zase",
+   "de": "wieder"
+  }
+ ]
+}

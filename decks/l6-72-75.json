@@ -1,0 +1,225 @@
+{
+ "id": "l6-72-75",
+ "name": "Strany 72–75",
+ "topic": "ve školní jídelně",
+ "area": "vocab",
+ "lesson": "6",
+ "group": "lekce-6",
+ "source": "Mein Wortschatz, lekce 6 — fotky slovníčku",
+ "cards": [
+  {
+   "id": "p72-01",
+   "pos": "verb",
+   "page": 72,
+   "cs": "litovat",
+   "de": "leidtun",
+   "form3": "es tut leid",
+   "example_de": "Tut mir leid!",
+   "example_cs": "Je mi líto."
+  },
+  {
+   "id": "p72-02",
+   "pos": "noun",
+   "page": 72,
+   "cs": "vegetarián",
+   "de": "Vegetarier",
+   "article": "der",
+   "plural": "Vegetarier"
+  },
+  {
+   "id": "p72-03",
+   "pos": "adv",
+   "page": 72,
+   "cs": "kdy",
+   "de": "wann",
+   "example_de": "Wann gibt es Fisch?",
+   "example_cs": "Kdy bude ryba?"
+  },
+  {
+   "id": "p73-01",
+   "pos": "noun",
+   "page": 73,
+   "cs": "obsluha",
+   "de": "Bedienung",
+   "article": "die",
+   "plural": "Bedienungen"
+  },
+  {
+   "id": "p73-02",
+   "pos": "noun",
+   "page": 73,
+   "cs": "brokolice",
+   "de": "Brokkoli",
+   "article": "der",
+   "plural": "Brokkolis"
+  },
+  {
+   "id": "p73-03",
+   "pos": "verb",
+   "page": 73,
+   "cs": "smět",
+   "de": "dürfen",
+   "form3": "er darf",
+   "example_de": "Was darf es sein?",
+   "example_cs": "Co to bude? / Co si dáte?"
+  },
+  {
+   "id": "p73-04",
+   "pos": "noun",
+   "page": 73,
+   "cs": "zeleninový nákyp",
+   "de": "Gemüseauflauf",
+   "article": "der",
+   "plural": "Gemüseaufläufe"
+  },
+  {
+   "id": "p73-05",
+   "pos": "noun",
+   "page": 73,
+   "cs": "kuchař",
+   "de": "Koch",
+   "article": "der",
+   "plural": "Köche"
+  },
+  {
+   "id": "p73-06",
+   "pos": "adv",
+   "page": 73,
+   "cs": "raději",
+   "de": "lieber"
+  },
+  {
+   "id": "p73-07",
+   "pos": "noun",
+   "page": 73,
+   "cs": "muž",
+   "de": "Mann",
+   "article": "der",
+   "plural": "Männer"
+  },
+  {
+   "id": "p73-08",
+   "pos": "verb",
+   "page": 73,
+   "cs": "brát, vzít",
+   "de": "nehmen",
+   "form3": "er nimmt",
+   "example_de": "Ich nehme Pommes.",
+   "example_cs": "Dám si hranolky."
+  },
+  {
+   "id": "p73-09",
+   "pos": "noun",
+   "page": 73,
+   "cs": "jídelníček",
+   "de": "Speiseplan",
+   "article": "der",
+   "plural": "Speisepläne"
+  },
+  {
+   "id": "p74-01",
+   "pos": "adv",
+   "page": 74,
+   "cs": "vůbec",
+   "de": "gar",
+   "example_de": "Gar nicht.",
+   "example_cs": "Vůbec ne."
+  },
+  {
+   "id": "p74-02",
+   "pos": "adj",
+   "page": 74,
+   "cs": "chutný, lahodný",
+   "de": "lecker"
+  },
+  {
+   "id": "p74-03",
+   "pos": "verb",
+   "page": 74,
+   "cs": "chutnat",
+   "de": "schmecken",
+   "form3": "er schmeckt"
+  },
+  {
+   "id": "p75-01",
+   "pos": "noun",
+   "page": 75,
+   "cs": "klobása posypaná kari kořením",
+   "de": "Currywurst",
+   "article": "die",
+   "plural": "Currywürste"
+  },
+  {
+   "id": "p75-02",
+   "pos": "noun",
+   "page": 75,
+   "cs": "maso",
+   "de": "Fleisch",
+   "article": "das",
+   "only": "sg"
+  },
+  {
+   "id": "p75-03",
+   "pos": "verb",
+   "page": 75,
+   "cs": "milovat",
+   "de": "lieben",
+   "form3": "er liebt"
+  },
+  {
+   "id": "p75-04",
+   "pos": "adv",
+   "page": 75,
+   "cs": "někdy",
+   "de": "manchmal"
+  },
+  {
+   "id": "p75-05",
+   "pos": "noun",
+   "page": 75,
+   "cs": "jídlo ve školní jídelně",
+   "de": "Mensaessen",
+   "article": "das",
+   "plural": "Mensaessen"
+  },
+  {
+   "id": "p75-06",
+   "pos": "adv",
+   "page": 75,
+   "cs": "nikdy",
+   "de": "nie"
+  },
+  {
+   "id": "p75-07",
+   "pos": "adv",
+   "page": 75,
+   "cs": "často",
+   "de": "oft"
+  },
+  {
+   "id": "p75-08",
+   "pos": "noun",
+   "page": 75,
+   "cs": "čokoláda",
+   "de": "Schokolade",
+   "article": "die",
+   "plural": "Schokoladen"
+  },
+  {
+   "id": "p75-09",
+   "pos": "adv",
+   "page": 75,
+   "cs": "zřídka",
+   "de": "selten"
+  },
+  {
+   "id": "p75-10",
+   "pos": "adv",
+   "page": 75,
+   "cs": "proč",
+   "de": "warum",
+   "example_de": "Warum gibt es nie Pizza?",
+   "example_cs": "Proč není nikdy pizza?"
+  }
+ ]
+}

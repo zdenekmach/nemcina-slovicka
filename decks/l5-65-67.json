@@ -1,0 +1,191 @@
+{
+ "id": "l5-65-67",
+ "name": "Strany 65–67",
+ "topic": "jací jsou učitelé",
+ "area": "vocab",
+ "lesson": "5",
+ "group": "lekce-5",
+ "source": "Mein Wortschatz, lekce 5 — fotky slovníčku",
+ "cards": [
+  {
+   "id": "p65-01",
+   "pos": "verb",
+   "page": 65,
+   "cs": "vysvětlit, vyložit",
+   "de": "erklären",
+   "form3": "er erklärt",
+   "example_de": "Frau Stegemann erklärt Mathe.",
+   "example_cs": "Paní Stegemannová vykládá matematiku."
+  },
+  {
+   "id": "p65-02",
+   "pos": "noun",
+   "page": 65,
+   "cs": "dospělý/dospělá",
+   "de": "Erwachsene",
+   "article": "der/die",
+   "plural": "Erwachsenen"
+  },
+  {
+   "id": "p65-03",
+   "pos": "verb",
+   "page": 65,
+   "cs": "souhlasit (být správně)",
+   "de": "stimmen",
+   "form3": "er stimmt",
+   "example_de": "Das stimmt nicht.",
+   "example_cs": "To nesouhlasí."
+  },
+  {
+   "id": "p65-04",
+   "pos": "adj",
+   "page": 65,
+   "cs": "sympatický",
+   "de": "sympathisch"
+  },
+  {
+   "id": "p65-05",
+   "pos": "noun",
+   "page": 65,
+   "cs": "talent",
+   "de": "Talent",
+   "article": "das",
+   "plural": "Talente",
+   "example_de": "Ich habe kein Talent.",
+   "example_cs": "Nemám talent."
+  },
+  {
+   "id": "p66-01",
+   "pos": "adj",
+   "page": 66,
+   "cs": "staromódní",
+   "de": "altmodisch"
+  },
+  {
+   "id": "p66-02",
+   "pos": "adj",
+   "page": 66,
+   "cs": "férový",
+   "de": "fair"
+  },
+  {
+   "id": "p66-03",
+   "pos": "adj",
+   "page": 66,
+   "cs": "přátelský",
+   "de": "freundlich"
+  },
+  {
+   "id": "p66-04",
+   "pos": "adj",
+   "page": 66,
+   "cs": "podlý, nesnesitelný",
+   "de": "gemein"
+  },
+  {
+   "id": "p66-05",
+   "pos": "adj",
+   "page": 66,
+   "cs": "nefér",
+   "de": "unfair"
+  },
+  {
+   "id": "p67-01",
+   "pos": "noun",
+   "page": 67,
+   "cs": "včela",
+   "de": "Biene",
+   "article": "die",
+   "plural": "Bienen"
+  },
+  {
+   "id": "p67-02",
+   "pos": "adj",
+   "page": 67,
+   "cs": "chybný, nesprávný",
+   "de": "falsch"
+  },
+  {
+   "id": "p67-03",
+   "pos": "phrase",
+   "page": 67,
+   "cs": "Hej! Hele!",
+   "de": "Hey!"
+  },
+  {
+   "id": "p67-04",
+   "pos": "noun",
+   "page": 67,
+   "cs": "pomoc",
+   "de": "Hilfe",
+   "article": "die",
+   "plural": "Hilfen"
+  },
+  {
+   "id": "p67-05",
+   "pos": "noun",
+   "page": 67,
+   "cs": "hlad",
+   "de": "Hunger",
+   "article": "der",
+   "example_de": "Ich habe Hunger. Ich habe keinen Hunger.",
+   "example_cs": "Mám hlad. Nemám hlad.",
+   "only": "sg"
+  },
+  {
+   "id": "p67-06",
+   "pos": "adv",
+   "page": 67,
+   "cs": "pořád, vždy",
+   "de": "immer"
+  },
+  {
+   "id": "p67-07",
+   "pos": "noun",
+   "page": 67,
+   "cs": "kombinace",
+   "de": "Kombination",
+   "article": "die",
+   "plural": "Kombinationen"
+  },
+  {
+   "id": "p67-08",
+   "pos": "noun",
+   "page": 67,
+   "cs": "školní jídelna",
+   "de": "Mensa",
+   "article": "die",
+   "plural": "Mensas/Mensen"
+  },
+  {
+   "id": "p67-09",
+   "pos": "verb",
+   "page": 67,
+   "cs": "lézt na nervy",
+   "de": "nerven",
+   "form3": "er nervt",
+   "example_de": "Alicia nervt.",
+   "example_cs": "Alicia leze na nervy."
+  },
+  {
+   "id": "p67-10",
+   "pos": "noun",
+   "page": 67,
+   "cs": "svetřík",
+   "de": "Pulli",
+   "article": "der",
+   "plural": "Pullis"
+  },
+  {
+   "id": "p67-11",
+   "pos": "noun",
+   "page": 67,
+   "cs": "show",
+   "de": "Show",
+   "article": "die",
+   "plural": "Shows",
+   "example_de": "Sie macht eine Show.",
+   "example_cs": "Dělá show."
+  }
+ ]
+}

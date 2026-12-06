@@ -1,0 +1,1571 @@
+{
+ "id": "cisla-22-99",
+ "name": "Čísla 22–99",
+ "area": "other",
+ "topic": "zweiundzwanzig …",
+ "unit": "Čísla",
+ "source": "Doplněno podle pravidla ze strany 40",
+ "cards": [
+  {
+   "id": "n-22",
+   "pos": "number",
+   "cs": "22",
+   "de": "zweiundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiundzwanzig",
+     "hint": "",
+     "answer": "22",
+     "choices": [
+      "23",
+      "32",
+      "42"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-23",
+   "pos": "number",
+   "cs": "23",
+   "de": "dreiundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiundzwanzig",
+     "hint": "",
+     "answer": "23",
+     "choices": [
+      "32",
+      "24",
+      "33"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-24",
+   "pos": "number",
+   "cs": "24",
+   "de": "vierundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierundzwanzig",
+     "hint": "",
+     "answer": "24",
+     "choices": [
+      "42",
+      "25",
+      "34"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-25",
+   "pos": "number",
+   "cs": "25",
+   "de": "fünfundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfundzwanzig",
+     "hint": "",
+     "answer": "25",
+     "choices": [
+      "52",
+      "26",
+      "35"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-26",
+   "pos": "number",
+   "cs": "26",
+   "de": "sechsundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsundzwanzig",
+     "hint": "",
+     "answer": "26",
+     "choices": [
+      "62",
+      "27",
+      "36"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-27",
+   "pos": "number",
+   "cs": "27",
+   "de": "siebenundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenundzwanzig",
+     "hint": "",
+     "answer": "27",
+     "choices": [
+      "72",
+      "28",
+      "37"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-28",
+   "pos": "number",
+   "cs": "28",
+   "de": "achtundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtundzwanzig",
+     "hint": "",
+     "answer": "28",
+     "choices": [
+      "82",
+      "29",
+      "38"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-29",
+   "pos": "number",
+   "cs": "29",
+   "de": "neunundzwanzig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + zwanzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neunundzwanzig",
+     "hint": "",
+     "answer": "29",
+     "choices": [
+      "92",
+      "28",
+      "39"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + zwanzig"
+    }
+   ]
+  },
+  {
+   "id": "n-31",
+   "pos": "number",
+   "cs": "31",
+   "de": "einunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: ein + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "einunddreißig",
+     "hint": "",
+     "answer": "31",
+     "choices": [
+      "13",
+      "32",
+      "41"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: ein + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-32",
+   "pos": "number",
+   "cs": "32",
+   "de": "zweiunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiunddreißig",
+     "hint": "",
+     "answer": "32",
+     "choices": [
+      "23",
+      "33",
+      "42"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-33",
+   "pos": "number",
+   "cs": "33",
+   "de": "dreiunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiunddreißig",
+     "hint": "",
+     "answer": "33",
+     "choices": [
+      "34",
+      "43",
+      "23"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-34",
+   "pos": "number",
+   "cs": "34",
+   "de": "vierunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierunddreißig",
+     "hint": "",
+     "answer": "34",
+     "choices": [
+      "43",
+      "35",
+      "44"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-35",
+   "pos": "number",
+   "cs": "35",
+   "de": "fünfunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfunddreißig",
+     "hint": "",
+     "answer": "35",
+     "choices": [
+      "53",
+      "36",
+      "45"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-36",
+   "pos": "number",
+   "cs": "36",
+   "de": "sechsunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsunddreißig",
+     "hint": "",
+     "answer": "36",
+     "choices": [
+      "63",
+      "37",
+      "46"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-37",
+   "pos": "number",
+   "cs": "37",
+   "de": "siebenunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenunddreißig",
+     "hint": "",
+     "answer": "37",
+     "choices": [
+      "73",
+      "38",
+      "47"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-38",
+   "pos": "number",
+   "cs": "38",
+   "de": "achtunddreißig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtunddreißig",
+     "hint": "",
+     "answer": "38",
+     "choices": [
+      "83",
+      "39",
+      "48"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-39",
+   "pos": "number",
+   "cs": "39",
+   "de": "neununddreißig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + dreißig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neununddreißig",
+     "hint": "",
+     "answer": "39",
+     "choices": [
+      "93",
+      "38",
+      "49"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + dreißig"
+    }
+   ]
+  },
+  {
+   "id": "n-41",
+   "pos": "number",
+   "cs": "41",
+   "de": "einundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: ein + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "einundvierzig",
+     "hint": "",
+     "answer": "41",
+     "choices": [
+      "14",
+      "42",
+      "51"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: ein + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-42",
+   "pos": "number",
+   "cs": "42",
+   "de": "zweiundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiundvierzig",
+     "hint": "",
+     "answer": "42",
+     "choices": [
+      "24",
+      "43",
+      "52"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-43",
+   "pos": "number",
+   "cs": "43",
+   "de": "dreiundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiundvierzig",
+     "hint": "",
+     "answer": "43",
+     "choices": [
+      "34",
+      "44",
+      "53"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-44",
+   "pos": "number",
+   "cs": "44",
+   "de": "vierundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierundvierzig",
+     "hint": "",
+     "answer": "44",
+     "choices": [
+      "45",
+      "54",
+      "34"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-45",
+   "pos": "number",
+   "cs": "45",
+   "de": "fünfundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfundvierzig",
+     "hint": "",
+     "answer": "45",
+     "choices": [
+      "54",
+      "46",
+      "55"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-46",
+   "pos": "number",
+   "cs": "46",
+   "de": "sechsundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsundvierzig",
+     "hint": "",
+     "answer": "46",
+     "choices": [
+      "64",
+      "47",
+      "56"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-47",
+   "pos": "number",
+   "cs": "47",
+   "de": "siebenundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenundvierzig",
+     "hint": "",
+     "answer": "47",
+     "choices": [
+      "74",
+      "48",
+      "57"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-48",
+   "pos": "number",
+   "cs": "48",
+   "de": "achtundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtundvierzig",
+     "hint": "",
+     "answer": "48",
+     "choices": [
+      "84",
+      "49",
+      "58"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-49",
+   "pos": "number",
+   "cs": "49",
+   "de": "neunundvierzig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + vierzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neunundvierzig",
+     "hint": "",
+     "answer": "49",
+     "choices": [
+      "94",
+      "48",
+      "59"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + vierzig"
+    }
+   ]
+  },
+  {
+   "id": "n-51",
+   "pos": "number",
+   "cs": "51",
+   "de": "einundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: ein + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "einundfünfzig",
+     "hint": "",
+     "answer": "51",
+     "choices": [
+      "15",
+      "52",
+      "61"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: ein + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-52",
+   "pos": "number",
+   "cs": "52",
+   "de": "zweiundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiundfünfzig",
+     "hint": "",
+     "answer": "52",
+     "choices": [
+      "25",
+      "53",
+      "62"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-53",
+   "pos": "number",
+   "cs": "53",
+   "de": "dreiundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiundfünfzig",
+     "hint": "",
+     "answer": "53",
+     "choices": [
+      "35",
+      "54",
+      "63"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-54",
+   "pos": "number",
+   "cs": "54",
+   "de": "vierundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierundfünfzig",
+     "hint": "",
+     "answer": "54",
+     "choices": [
+      "45",
+      "55",
+      "64"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-55",
+   "pos": "number",
+   "cs": "55",
+   "de": "fünfundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfundfünfzig",
+     "hint": "",
+     "answer": "55",
+     "choices": [
+      "56",
+      "65",
+      "45"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-56",
+   "pos": "number",
+   "cs": "56",
+   "de": "sechsundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsundfünfzig",
+     "hint": "",
+     "answer": "56",
+     "choices": [
+      "65",
+      "57",
+      "66"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-57",
+   "pos": "number",
+   "cs": "57",
+   "de": "siebenundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenundfünfzig",
+     "hint": "",
+     "answer": "57",
+     "choices": [
+      "75",
+      "58",
+      "67"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-58",
+   "pos": "number",
+   "cs": "58",
+   "de": "achtundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtundfünfzig",
+     "hint": "",
+     "answer": "58",
+     "choices": [
+      "85",
+      "59",
+      "68"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-59",
+   "pos": "number",
+   "cs": "59",
+   "de": "neunundfünfzig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + fünfzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neunundfünfzig",
+     "hint": "",
+     "answer": "59",
+     "choices": [
+      "95",
+      "58",
+      "69"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + fünfzig"
+    }
+   ]
+  },
+  {
+   "id": "n-61",
+   "pos": "number",
+   "cs": "61",
+   "de": "einundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: ein + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "einundsechzig",
+     "hint": "",
+     "answer": "61",
+     "choices": [
+      "16",
+      "62",
+      "71"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: ein + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-62",
+   "pos": "number",
+   "cs": "62",
+   "de": "zweiundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiundsechzig",
+     "hint": "",
+     "answer": "62",
+     "choices": [
+      "26",
+      "63",
+      "72"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-63",
+   "pos": "number",
+   "cs": "63",
+   "de": "dreiundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiundsechzig",
+     "hint": "",
+     "answer": "63",
+     "choices": [
+      "36",
+      "64",
+      "73"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-64",
+   "pos": "number",
+   "cs": "64",
+   "de": "vierundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierundsechzig",
+     "hint": "",
+     "answer": "64",
+     "choices": [
+      "46",
+      "65",
+      "74"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-65",
+   "pos": "number",
+   "cs": "65",
+   "de": "fünfundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfundsechzig",
+     "hint": "",
+     "answer": "65",
+     "choices": [
+      "56",
+      "66",
+      "75"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-66",
+   "pos": "number",
+   "cs": "66",
+   "de": "sechsundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsundsechzig",
+     "hint": "",
+     "answer": "66",
+     "choices": [
+      "67",
+      "76",
+      "56"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-67",
+   "pos": "number",
+   "cs": "67",
+   "de": "siebenundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenundsechzig",
+     "hint": "",
+     "answer": "67",
+     "choices": [
+      "76",
+      "68",
+      "77"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-68",
+   "pos": "number",
+   "cs": "68",
+   "de": "achtundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtundsechzig",
+     "hint": "",
+     "answer": "68",
+     "choices": [
+      "86",
+      "69",
+      "78"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-69",
+   "pos": "number",
+   "cs": "69",
+   "de": "neunundsechzig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + sechzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neunundsechzig",
+     "hint": "",
+     "answer": "69",
+     "choices": [
+      "96",
+      "68",
+      "79"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + sechzig"
+    }
+   ]
+  },
+  {
+   "id": "n-71",
+   "pos": "number",
+   "cs": "71",
+   "de": "einundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: ein + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "einundsiebzig",
+     "hint": "",
+     "answer": "71",
+     "choices": [
+      "17",
+      "72",
+      "81"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: ein + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-72",
+   "pos": "number",
+   "cs": "72",
+   "de": "zweiundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiundsiebzig",
+     "hint": "",
+     "answer": "72",
+     "choices": [
+      "27",
+      "73",
+      "82"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-73",
+   "pos": "number",
+   "cs": "73",
+   "de": "dreiundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiundsiebzig",
+     "hint": "",
+     "answer": "73",
+     "choices": [
+      "37",
+      "74",
+      "83"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-74",
+   "pos": "number",
+   "cs": "74",
+   "de": "vierundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierundsiebzig",
+     "hint": "",
+     "answer": "74",
+     "choices": [
+      "47",
+      "75",
+      "84"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-75",
+   "pos": "number",
+   "cs": "75",
+   "de": "fünfundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfundsiebzig",
+     "hint": "",
+     "answer": "75",
+     "choices": [
+      "57",
+      "76",
+      "85"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-76",
+   "pos": "number",
+   "cs": "76",
+   "de": "sechsundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsundsiebzig",
+     "hint": "",
+     "answer": "76",
+     "choices": [
+      "67",
+      "77",
+      "86"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-77",
+   "pos": "number",
+   "cs": "77",
+   "de": "siebenundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenundsiebzig",
+     "hint": "",
+     "answer": "77",
+     "choices": [
+      "78",
+      "87",
+      "67"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-78",
+   "pos": "number",
+   "cs": "78",
+   "de": "achtundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtundsiebzig",
+     "hint": "",
+     "answer": "78",
+     "choices": [
+      "87",
+      "79",
+      "88"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-79",
+   "pos": "number",
+   "cs": "79",
+   "de": "neunundsiebzig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + siebzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neunundsiebzig",
+     "hint": "",
+     "answer": "79",
+     "choices": [
+      "97",
+      "78",
+      "89"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + siebzig"
+    }
+   ]
+  },
+  {
+   "id": "n-81",
+   "pos": "number",
+   "cs": "81",
+   "de": "einundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: ein + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "einundachtzig",
+     "hint": "",
+     "answer": "81",
+     "choices": [
+      "18",
+      "82",
+      "91"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: ein + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-82",
+   "pos": "number",
+   "cs": "82",
+   "de": "zweiundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiundachtzig",
+     "hint": "",
+     "answer": "82",
+     "choices": [
+      "28",
+      "83",
+      "92"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-83",
+   "pos": "number",
+   "cs": "83",
+   "de": "dreiundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiundachtzig",
+     "hint": "",
+     "answer": "83",
+     "choices": [
+      "38",
+      "84",
+      "93"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-84",
+   "pos": "number",
+   "cs": "84",
+   "de": "vierundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierundachtzig",
+     "hint": "",
+     "answer": "84",
+     "choices": [
+      "48",
+      "85",
+      "94"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-85",
+   "pos": "number",
+   "cs": "85",
+   "de": "fünfundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfundachtzig",
+     "hint": "",
+     "answer": "85",
+     "choices": [
+      "58",
+      "86",
+      "95"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-86",
+   "pos": "number",
+   "cs": "86",
+   "de": "sechsundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsundachtzig",
+     "hint": "",
+     "answer": "86",
+     "choices": [
+      "68",
+      "87",
+      "96"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-87",
+   "pos": "number",
+   "cs": "87",
+   "de": "siebenundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenundachtzig",
+     "hint": "",
+     "answer": "87",
+     "choices": [
+      "78",
+      "88",
+      "97"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-88",
+   "pos": "number",
+   "cs": "88",
+   "de": "achtundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtundachtzig",
+     "hint": "",
+     "answer": "88",
+     "choices": [
+      "89",
+      "98",
+      "78"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-89",
+   "pos": "number",
+   "cs": "89",
+   "de": "neunundachtzig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + achtzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neunundachtzig",
+     "hint": "",
+     "answer": "89",
+     "choices": [
+      "98",
+      "88",
+      "99"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + achtzig"
+    }
+   ]
+  },
+  {
+   "id": "n-91",
+   "pos": "number",
+   "cs": "91",
+   "de": "einundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: ein + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "einundneunzig",
+     "hint": "",
+     "answer": "91",
+     "choices": [
+      "19",
+      "92",
+      "81"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: ein + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-92",
+   "pos": "number",
+   "cs": "92",
+   "de": "zweiundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: zwei + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "zweiundneunzig",
+     "hint": "",
+     "answer": "92",
+     "choices": [
+      "29",
+      "93",
+      "82"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: zwei + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-93",
+   "pos": "number",
+   "cs": "93",
+   "de": "dreiundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: drei + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "dreiundneunzig",
+     "hint": "",
+     "answer": "93",
+     "choices": [
+      "39",
+      "94",
+      "83"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: drei + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-94",
+   "pos": "number",
+   "cs": "94",
+   "de": "vierundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: vier + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "vierundneunzig",
+     "hint": "",
+     "answer": "94",
+     "choices": [
+      "49",
+      "95",
+      "84"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: vier + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-95",
+   "pos": "number",
+   "cs": "95",
+   "de": "fünfundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: fünf + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "fünfundneunzig",
+     "hint": "",
+     "answer": "95",
+     "choices": [
+      "59",
+      "96",
+      "85"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: fünf + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-96",
+   "pos": "number",
+   "cs": "96",
+   "de": "sechsundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: sechs + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "sechsundneunzig",
+     "hint": "",
+     "answer": "96",
+     "choices": [
+      "69",
+      "97",
+      "86"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sechs + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-97",
+   "pos": "number",
+   "cs": "97",
+   "de": "siebenundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: sieben + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "siebenundneunzig",
+     "hint": "",
+     "answer": "97",
+     "choices": [
+      "79",
+      "98",
+      "87"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: sieben + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-98",
+   "pos": "number",
+   "cs": "98",
+   "de": "achtundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: acht + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "achtundneunzig",
+     "hint": "",
+     "answer": "98",
+     "choices": [
+      "89",
+      "99",
+      "88"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: acht + und + neunzig"
+    }
+   ]
+  },
+  {
+   "id": "n-99",
+   "pos": "number",
+   "cs": "99",
+   "de": "neunundneunzig",
+   "note": "Nejdřív jednotky, pak desítky: neun + und + neunzig",
+   "drills": [
+    {
+     "id": "n",
+     "label": "Které je to číslo",
+     "prompt": "neunundneunzig",
+     "hint": "",
+     "answer": "99",
+     "choices": [
+      "98",
+      "89"
+     ],
+     "explain": "Nejdřív jednotky, pak desítky: neun + und + neunzig"
+    }
+   ]
+  }
+ ]
+}

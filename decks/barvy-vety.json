@@ -1,0 +1,358 @@
+{
+ "id": "barvy-vety",
+ "name": "Barvy ve větě",
+ "area": "other",
+ "topic": "Die Banane ist gelb.",
+ "unit": "Věty",
+ "source": "Slova z lekcí 5 a 6",
+ "cards": [
+  {
+   "id": "bv-01",
+   "pos": "sentence",
+   "cs": "Banán je žlutý.",
+   "de": "Die Banane ist gelb.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Die Banane ist ___.",
+     "hint": "Banán je žlutý.",
+     "answer": "gelb",
+     "choices": [
+      "grün",
+      "schwarz",
+      "pink"
+     ],
+     "full": "Die Banane ist gelb.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-02",
+   "pos": "sentence",
+   "cs": "Rajská omáčka je červená.",
+   "de": "Die Tomatensoße ist rot.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Die Tomatensoße ist ___.",
+     "hint": "Rajská omáčka je červená.",
+     "answer": "rot",
+     "choices": [
+      "blau",
+      "orange",
+      "weiß"
+     ],
+     "full": "Die Tomatensoße ist rot.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-03",
+   "pos": "sentence",
+   "cs": "Špenát je zelený.",
+   "de": "Der Spinat ist grün.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Der Spinat ist ___.",
+     "hint": "Špenát je zelený.",
+     "answer": "grün",
+     "choices": [
+      "orange",
+      "weiß",
+      "türkis"
+     ],
+     "full": "Der Spinat ist grün.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-04",
+   "pos": "sentence",
+   "cs": "Čokoláda je hnědá.",
+   "de": "Die Schokolade ist braun.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Die Schokolade ist ___.",
+     "hint": "Čokoláda je hnědá.",
+     "answer": "braun",
+     "choices": [
+      "schwarz",
+      "pink",
+      "rot"
+     ],
+     "full": "Die Schokolade ist braun.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-05",
+   "pos": "sentence",
+   "cs": "Mléko je bílé.",
+   "de": "Die Milch ist weiß.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Die Milch ist ___.",
+     "hint": "Mléko je bílé.",
+     "answer": "weiß",
+     "choices": [
+      "grau",
+      "lila",
+      "gelb"
+     ],
+     "full": "Die Milch ist weiß.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-06",
+   "pos": "sentence",
+   "cs": "Káva je černá.",
+   "de": "Der Kaffee ist schwarz.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Der Kaffee ist ___.",
+     "hint": "Káva je černá.",
+     "answer": "schwarz",
+     "choices": [
+      "weiß",
+      "türkis",
+      "blau"
+     ],
+     "full": "Der Kaffee ist schwarz.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-07",
+   "pos": "sentence",
+   "cs": "Můj sešit je modrý.",
+   "de": "Mein Heft ist blau.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Mein Heft ist ___.",
+     "hint": "Můj sešit je modrý.",
+     "answer": "blau",
+     "choices": [
+      "gelb",
+      "braun",
+      "grau"
+     ],
+     "full": "Mein Heft ist blau.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-08",
+   "pos": "sentence",
+   "cs": "Rtěnka je růžová.",
+   "de": "Der Lippenstift ist pink.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Der Lippenstift ist ___.",
+     "hint": "Rtěnka je růžová.",
+     "answer": "pink",
+     "choices": [
+      "türkis",
+      "blau",
+      "orange"
+     ],
+     "full": "Der Lippenstift ist pink.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-09",
+   "pos": "sentence",
+   "cs": "Tužka píše šedě.",
+   "de": "Der Bleistift schreibt grau.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Der Bleistift schreibt ___.",
+     "hint": "Tužka píše šedě.",
+     "answer": "grau",
+     "choices": [
+      "pink",
+      "rot",
+      "grün"
+     ],
+     "full": "Der Bleistift schreibt grau.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-10",
+   "pos": "sentence",
+   "cs": "Láhev je oranžová.",
+   "de": "Die Flasche ist orange.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Die Flasche ist ___.",
+     "hint": "Láhev je oranžová.",
+     "answer": "orange",
+     "choices": [
+      "braun",
+      "grau",
+      "lila"
+     ],
+     "full": "Die Flasche ist orange.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-11",
+   "pos": "sentence",
+   "cs": "Penál je tyrkysový.",
+   "de": "Das Mäppchen ist türkis.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Das Mäppchen ist ___.",
+     "hint": "Penál je tyrkysový.",
+     "answer": "türkis",
+     "choices": [
+      "lila",
+      "gelb",
+      "braun"
+     ],
+     "full": "Das Mäppchen ist türkis.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bv-12",
+   "pos": "sentence",
+   "cs": "Tvoje čepice je fialová.",
+   "de": "Deine Mütze ist lila.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Deine Mütze ist ___.",
+     "hint": "Tvoje čepice je fialová.",
+     "answer": "lila",
+     "choices": [
+      "rot",
+      "grün",
+      "schwarz"
+     ],
+     "full": "Deine Mütze ist lila.",
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ],
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+  },
+  {
+   "id": "bo-01",
+   "pos": "qa",
+   "cs": "Jakou barvu má ten svetr?",
+   "de": "Welche Farbe hat der Pullover?",
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem.",
+   "example_de": "Der Pullover ist grün.",
+   "example_cs": "Ten svetr je zelený.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Welche Farbe hat der Pullover?",
+     "hint": "Jakou barvu má ten svetr?",
+     "answer": "Der Pullover ist grün.",
+     "choices": [
+      "Der Pullover hat grün.",
+      "Der Pullover sind grün.",
+      "Der Pullover ist weich."
+     ],
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ]
+  },
+  {
+   "id": "bo-02",
+   "pos": "qa",
+   "cs": "Jakou barvu má ten tablet?",
+   "de": "Welche Farbe hat das Tablet?",
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem.",
+   "example_de": "Das Tablet ist schwarz.",
+   "example_cs": "Ten tablet je černý.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Welche Farbe hat das Tablet?",
+     "hint": "Jakou barvu má ten tablet?",
+     "answer": "Das Tablet ist schwarz.",
+     "choices": [
+      "Das Tablet hat schwarz.",
+      "Das Tablet bist schwarz.",
+      "Das Tablet ist neu."
+     ],
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ]
+  },
+  {
+   "id": "bo-03",
+   "pos": "qa",
+   "cs": "Jakou barvu mají ty boty?",
+   "de": "Welche Farbe haben die Schuhe?",
+   "note": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem.",
+   "example_de": "Die Schuhe sind rot.",
+   "example_cs": "Ty boty jsou červené.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Welche Farbe haben die Schuhe?",
+     "hint": "Jakou barvu mají ty boty?",
+     "answer": "Die Schuhe sind rot.",
+     "choices": [
+      "Die Schuhe ist rot.",
+      "Die Schuhe haben rot.",
+      "Die Schuhe sind alt."
+     ],
+     "explain": "Ptáme se Welche Farbe hat …?, odpovídáme se slovesem sein: Die Banane ist gelb. Barva se píše malým písmenem."
+    }
+   ]
+  }
+ ]
+}

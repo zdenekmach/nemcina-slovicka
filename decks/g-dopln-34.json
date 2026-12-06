@@ -1,0 +1,866 @@
+{
+ "id": "g-dopln-34",
+ "area": "grammar",
+ "group": "g-dopln",
+ "name": "Lekce 3 a 4",
+ "topic": "sprechen, haben, üben",
+ "source": "Slovesa a slova ze slovníčku",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "ds-01",
+   "pos": "sentence",
+   "cs": "Jakými jazyky mluvíš?",
+   "de": "Welche Sprachen sprichst du?",
+   "note": "sprechen · du sprichst",
+   "table": [
+    [
+     "ich",
+     "spreche"
+    ],
+    [
+     "du",
+     "sprichst"
+    ],
+    [
+     "er/sie/man",
+     "spricht"
+    ],
+    [
+     "wir",
+     "sprechen"
+    ],
+    [
+     "ihr",
+     "sprecht"
+    ],
+    [
+     "sie (oni)",
+     "sprechen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sprechen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Welche Sprachen (sprechen) ___ du?",
+     "hint": "Jakými jazyky mluvíš?",
+     "answer": "sprichst",
+     "full": "Welche Sprachen sprichst du?",
+     "explain": "ich spreche · du sprichst · er/sie/man spricht · wir sprechen · ihr sprecht · sie (oni) sprechen"
+    }
+   ]
+  },
+  {
+   "id": "ds-02",
+   "pos": "sentence",
+   "cs": "Erkan mluví turecky.",
+   "de": "Erkan spricht Türkisch.",
+   "note": "sprechen · er/sie/man spricht",
+   "table": [
+    [
+     "ich",
+     "spreche"
+    ],
+    [
+     "du",
+     "sprichst"
+    ],
+    [
+     "er/sie/man",
+     "spricht"
+    ],
+    [
+     "wir",
+     "sprechen"
+    ],
+    [
+     "ihr",
+     "sprecht"
+    ],
+    [
+     "sie (oni)",
+     "sprechen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sprechen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Erkan (sprechen) ___ Türkisch.",
+     "hint": "Erkan mluví turecky.",
+     "answer": "spricht",
+     "full": "Erkan spricht Türkisch.",
+     "explain": "ich spreche · du sprichst · er/sie/man spricht · wir sprechen · ihr sprecht · sie (oni) sprechen"
+    }
+   ]
+  },
+  {
+   "id": "ds-03",
+   "pos": "sentence",
+   "cs": "V Rakousku se mluví německy.",
+   "de": "In Österreich spricht man Deutsch.",
+   "note": "sprechen · er/sie/man spricht",
+   "table": [
+    [
+     "ich",
+     "spreche"
+    ],
+    [
+     "du",
+     "sprichst"
+    ],
+    [
+     "er/sie/man",
+     "spricht"
+    ],
+    [
+     "wir",
+     "sprechen"
+    ],
+    [
+     "ihr",
+     "sprecht"
+    ],
+    [
+     "sie (oni)",
+     "sprechen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sprechen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "In Österreich (sprechen) ___ man Deutsch.",
+     "hint": "V Rakousku se mluví německy.",
+     "answer": "spricht",
+     "full": "In Österreich spricht man Deutsch.",
+     "explain": "ich spreche · du sprichst · er/sie/man spricht · wir sprechen · ihr sprecht · sie (oni) sprechen"
+    }
+   ]
+  },
+  {
+   "id": "ds-04",
+   "pos": "sentence",
+   "cs": "Mluvíme trochu německy.",
+   "de": "Wir sprechen ein bisschen Deutsch.",
+   "note": "sprechen · wir sprechen",
+   "table": [
+    [
+     "ich",
+     "spreche"
+    ],
+    [
+     "du",
+     "sprichst"
+    ],
+    [
+     "er/sie/man",
+     "spricht"
+    ],
+    [
+     "wir",
+     "sprechen"
+    ],
+    [
+     "ihr",
+     "sprecht"
+    ],
+    [
+     "sie (oni)",
+     "sprechen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sprechen-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (sprechen) ___ ein bisschen Deutsch.",
+     "hint": "Mluvíme trochu německy.",
+     "answer": "sprechen",
+     "full": "Wir sprechen ein bisschen Deutsch.",
+     "explain": "ich spreche · du sprichst · er/sie/man spricht · wir sprechen · ihr sprecht · sie (oni) sprechen"
+    }
+   ]
+  },
+  {
+   "id": "ds-05",
+   "pos": "sentence",
+   "cs": "Natáčíte tu párty?",
+   "de": "Filmt ihr die Party?",
+   "note": "filmen · ihr filmt",
+   "table": [
+    [
+     "ich",
+     "filme"
+    ],
+    [
+     "du",
+     "filmst"
+    ],
+    [
+     "er/sie/man",
+     "filmt"
+    ],
+    [
+     "wir",
+     "filmen"
+    ],
+    [
+     "ihr",
+     "filmt"
+    ],
+    [
+     "sie (oni)",
+     "filmen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "filmen-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(filmen) ___ ihr die Party?",
+     "hint": "Natáčíte tu párty?",
+     "answer": "filmt",
+     "full": "Filmt ihr die Party?",
+     "explain": "ich filme · du filmst · er/sie/man filmt · wir filmen · ihr filmt · sie (oni) filmen"
+    }
+   ]
+  },
+  {
+   "id": "ds-06",
+   "pos": "sentence",
+   "cs": "Tabea a Jakob programují videohru.",
+   "de": "Tabea und Jakob programmieren ein Videospiel.",
+   "note": "programmieren · sie (oni) programmieren",
+   "table": [
+    [
+     "ich",
+     "programmiere"
+    ],
+    [
+     "du",
+     "programmierst"
+    ],
+    [
+     "er/sie/man",
+     "programmiert"
+    ],
+    [
+     "wir",
+     "programmieren"
+    ],
+    [
+     "ihr",
+     "programmiert"
+    ],
+    [
+     "sie (oni)",
+     "programmieren"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "programmieren-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Tabea und Jakob (programmieren) ___ ein Videospiel.",
+     "hint": "Tabea a Jakob programují videohru.",
+     "answer": "programmieren",
+     "full": "Tabea und Jakob programmieren ein Videospiel.",
+     "explain": "ich programmiere · du programmierst · er/sie/man programmiert · wir programmieren · ihr programmiert · sie (oni) programmieren"
+    }
+   ]
+  },
+  {
+   "id": "ds-07",
+   "pos": "sentence",
+   "cs": "Organizujeme diskotéku.",
+   "de": "Wir organisieren eine Disco.",
+   "note": "organisieren · wir organisieren",
+   "table": [
+    [
+     "ich",
+     "organisiere"
+    ],
+    [
+     "du",
+     "organisierst"
+    ],
+    [
+     "er/sie/man",
+     "organisiert"
+    ],
+    [
+     "wir",
+     "organisieren"
+    ],
+    [
+     "ihr",
+     "organisiert"
+    ],
+    [
+     "sie (oni)",
+     "organisieren"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "organisieren-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (organisieren) ___ eine Disco.",
+     "hint": "Organizujeme diskotéku.",
+     "answer": "organisieren",
+     "full": "Wir organisieren eine Disco.",
+     "explain": "ich organisiere · du organisierst · er/sie/man organisiert · wir organisieren · ihr organisiert · sie (oni) organisieren"
+    }
+   ]
+  },
+  {
+   "id": "ds-08",
+   "pos": "sentence",
+   "cs": "Kapela dnes zkouší.",
+   "de": "Die Band probt heute.",
+   "note": "proben · er/sie/man probt",
+   "table": [
+    [
+     "ich",
+     "probe"
+    ],
+    [
+     "du",
+     "probst"
+    ],
+    [
+     "er/sie/man",
+     "probt"
+    ],
+    [
+     "wir",
+     "proben"
+    ],
+    [
+     "ihr",
+     "probt"
+    ],
+    [
+     "sie (oni)",
+     "proben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "proben-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Die Band (proben) ___ heute.",
+     "hint": "Kapela dnes zkouší.",
+     "answer": "probt",
+     "full": "Die Band probt heute.",
+     "explain": "ich probe · du probst · er/sie/man probt · wir proben · ihr probt · sie (oni) proben"
+    }
+   ]
+  },
+  {
+   "id": "ds-09",
+   "pos": "sentence",
+   "cs": "Lidé se hodně smějí.",
+   "de": "Die Leute lachen sehr viel.",
+   "note": "lachen · sie (oni) lachen",
+   "table": [
+    [
+     "ich",
+     "lache"
+    ],
+    [
+     "du",
+     "lachst"
+    ],
+    [
+     "er/sie/man",
+     "lacht"
+    ],
+    [
+     "wir",
+     "lachen"
+    ],
+    [
+     "ihr",
+     "lacht"
+    ],
+    [
+     "sie (oni)",
+     "lachen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "lachen-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Die Leute (lachen) ___ sehr viel.",
+     "hint": "Lidé se hodně smějí.",
+     "answer": "lachen",
+     "full": "Die Leute lachen sehr viel.",
+     "explain": "ich lache · du lachst · er/sie/man lacht · wir lachen · ihr lacht · sie (oni) lachen"
+    }
+   ]
+  },
+  {
+   "id": "ds-10",
+   "pos": "sentence",
+   "cs": "Co máš v pondělí?",
+   "de": "Was hast du am Montag?",
+   "note": "haben · du hast",
+   "table": [
+    [
+     "ich",
+     "habe"
+    ],
+    [
+     "du",
+     "hast"
+    ],
+    [
+     "er/sie/man",
+     "hat"
+    ],
+    [
+     "wir",
+     "haben"
+    ],
+    [
+     "ihr",
+     "habt"
+    ],
+    [
+     "sie (oni)",
+     "haben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "haben-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (haben) ___ du am Montag?",
+     "hint": "Co máš v pondělí?",
+     "answer": "hast",
+     "full": "Was hast du am Montag?",
+     "explain": "ich habe · du hast · er/sie/man hat · wir haben · ihr habt · sie (oni) haben"
+    }
+   ]
+  },
+  {
+   "id": "ds-11",
+   "pos": "sentence",
+   "cs": "Jan má v úterý fyziku.",
+   "de": "Jan hat am Dienstag Physik.",
+   "note": "haben · er/sie/man hat",
+   "table": [
+    [
+     "ich",
+     "habe"
+    ],
+    [
+     "du",
+     "hast"
+    ],
+    [
+     "er/sie/man",
+     "hat"
+    ],
+    [
+     "wir",
+     "haben"
+    ],
+    [
+     "ihr",
+     "habt"
+    ],
+    [
+     "sie (oni)",
+     "haben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "haben-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Jan (haben) ___ am Dienstag Physik.",
+     "hint": "Jan má v úterý fyziku.",
+     "answer": "hat",
+     "full": "Jan hat am Dienstag Physik.",
+     "explain": "ich habe · du hast · er/sie/man hat · wir haben · ihr habt · sie (oni) haben"
+    }
+   ]
+  },
+  {
+   "id": "ds-12",
+   "pos": "sentence",
+   "cs": "Kdy máte matiku?",
+   "de": "Wann habt ihr Mathe?",
+   "note": "haben · ihr habt",
+   "table": [
+    [
+     "ich",
+     "habe"
+    ],
+    [
+     "du",
+     "hast"
+    ],
+    [
+     "er/sie/man",
+     "hat"
+    ],
+    [
+     "wir",
+     "haben"
+    ],
+    [
+     "ihr",
+     "habt"
+    ],
+    [
+     "sie (oni)",
+     "haben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "haben-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wann (haben) ___ ihr Mathe?",
+     "hint": "Kdy máte matiku?",
+     "answer": "habt",
+     "full": "Wann habt ihr Mathe?",
+     "explain": "ich habe · du hast · er/sie/man hat · wir haben · ihr habt · sie (oni) haben"
+    }
+   ]
+  },
+  {
+   "id": "ds-13",
+   "pos": "sentence",
+   "cs": "Pak máme dějepis.",
+   "de": "Dann haben wir Geschichte.",
+   "note": "haben · wir haben",
+   "table": [
+    [
+     "ich",
+     "habe"
+    ],
+    [
+     "du",
+     "hast"
+    ],
+    [
+     "er/sie/man",
+     "hat"
+    ],
+    [
+     "wir",
+     "haben"
+    ],
+    [
+     "ihr",
+     "habt"
+    ],
+    [
+     "sie (oni)",
+     "haben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "haben-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Dann (haben) ___ wir Geschichte.",
+     "hint": "Pak máme dějepis.",
+     "answer": "haben",
+     "full": "Dann haben wir Geschichte.",
+     "explain": "ich habe · du hast · er/sie/man hat · wir haben · ihr habt · sie (oni) haben"
+    }
+   ]
+  },
+  {
+   "id": "ds-14",
+   "pos": "sentence",
+   "cs": "Sekretářka pracuje v sekretariátu.",
+   "de": "Die Sekretärin arbeitet im Sekretariat.",
+   "note": "arbeiten · er/sie/man arbeitet",
+   "table": [
+    [
+     "ich",
+     "arbeite"
+    ],
+    [
+     "du",
+     "arbeitest"
+    ],
+    [
+     "er/sie/man",
+     "arbeitet"
+    ],
+    [
+     "wir",
+     "arbeiten"
+    ],
+    [
+     "ihr",
+     "arbeitet"
+    ],
+    [
+     "sie (oni)",
+     "arbeiten"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "arbeiten-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Die Sekretärin (arbeiten) ___ im Sekretariat.",
+     "hint": "Sekretářka pracuje v sekretariátu.",
+     "answer": "arbeitet",
+     "full": "Die Sekretärin arbeitet im Sekretariat.",
+     "explain": "ich arbeite · du arbeitest · er/sie/man arbeitet · wir arbeiten · ihr arbeitet · sie (oni) arbeiten"
+    }
+   ]
+  },
+  {
+   "id": "ds-15",
+   "pos": "sentence",
+   "cs": "Pan Stein učí chemii.",
+   "de": "Herr Stein unterrichtet Chemie.",
+   "note": "unterrichten · er/sie/man unterrichtet",
+   "table": [
+    [
+     "ich",
+     "unterrichte"
+    ],
+    [
+     "du",
+     "unterrichtest"
+    ],
+    [
+     "er/sie/man",
+     "unterrichtet"
+    ],
+    [
+     "wir",
+     "unterrichten"
+    ],
+    [
+     "ihr",
+     "unterrichtet"
+    ],
+    [
+     "sie (oni)",
+     "unterrichten"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "unterrichten-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Herr Stein (unterrichten) ___ Chemie.",
+     "hint": "Pan Stein učí chemii.",
+     "answer": "unterrichtet",
+     "full": "Herr Stein unterrichtet Chemie.",
+     "explain": "ich unterrichte · du unterrichtest · er/sie/man unterrichtet · wir unterrichten · ihr unterrichtet · sie (oni) unterrichten"
+    }
+   ]
+  },
+  {
+   "id": "ds-16",
+   "pos": "sentence",
+   "cs": "Počítáš rád?",
+   "de": "Rechnest du gern?",
+   "note": "rechnen · du rechnest",
+   "table": [
+    [
+     "ich",
+     "rechne"
+    ],
+    [
+     "du",
+     "rechnest"
+    ],
+    [
+     "er/sie/man",
+     "rechnet"
+    ],
+    [
+     "wir",
+     "rechnen"
+    ],
+    [
+     "ihr",
+     "rechnet"
+    ],
+    [
+     "sie (oni)",
+     "rechnen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "rechnen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(rechnen) ___ du gern?",
+     "hint": "Počítáš rád?",
+     "answer": "rechnest",
+     "full": "Rechnest du gern?",
+     "explain": "ich rechne · du rechnest · er/sie/man rechnet · wir rechnen · ihr rechnet · sie (oni) rechnen"
+    }
+   ]
+  },
+  {
+   "id": "ds-17",
+   "pos": "sentence",
+   "cs": "Kluci cvičí v tělocvičně.",
+   "de": "Die Jungs turnen in der Turnhalle.",
+   "note": "turnen · sie (oni) turnen",
+   "table": [
+    [
+     "ich",
+     "turne"
+    ],
+    [
+     "du",
+     "turnst"
+    ],
+    [
+     "er/sie/man",
+     "turnt"
+    ],
+    [
+     "wir",
+     "turnen"
+    ],
+    [
+     "ihr",
+     "turnt"
+    ],
+    [
+     "sie (oni)",
+     "turnen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "turnen-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Die Jungs (turnen) ___ in der Turnhalle.",
+     "hint": "Kluci cvičí v tělocvičně.",
+     "answer": "turnen",
+     "full": "Die Jungs turnen in der Turnhalle.",
+     "explain": "ich turne · du turnst · er/sie/man turnt · wir turnen · ihr turnt · sie (oni) turnen"
+    }
+   ]
+  },
+  {
+   "id": "ds-18",
+   "pos": "sentence",
+   "cs": "Dnes cvičím na klavír.",
+   "de": "Ich übe heute Klavier.",
+   "note": "üben · ich übe",
+   "table": [
+    [
+     "ich",
+     "übe"
+    ],
+    [
+     "du",
+     "übst"
+    ],
+    [
+     "er/sie/man",
+     "übt"
+    ],
+    [
+     "wir",
+     "üben"
+    ],
+    [
+     "ihr",
+     "übt"
+    ],
+    [
+     "sie (oni)",
+     "üben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "üben-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (üben) ___ heute Klavier.",
+     "hint": "Dnes cvičím na klavír.",
+     "answer": "übe",
+     "full": "Ich übe heute Klavier.",
+     "explain": "ich übe · du übst · er/sie/man übt · wir üben · ihr übt · sie (oni) üben"
+    }
+   ]
+  },
+  {
+   "id": "ds-19",
+   "pos": "sentence",
+   "cs": "Zítra navštívíme babičku.",
+   "de": "Wir besuchen morgen Oma.",
+   "note": "besuchen · wir besuchen",
+   "table": [
+    [
+     "ich",
+     "besuche"
+    ],
+    [
+     "du",
+     "besuchst"
+    ],
+    [
+     "er/sie/man",
+     "besucht"
+    ],
+    [
+     "wir",
+     "besuchen"
+    ],
+    [
+     "ihr",
+     "besucht"
+    ],
+    [
+     "sie (oni)",
+     "besuchen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "besuchen-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (besuchen) ___ morgen Oma.",
+     "hint": "Zítra navštívíme babičku.",
+     "answer": "besuchen",
+     "full": "Wir besuchen morgen Oma.",
+     "explain": "ich besuche · du besuchst · er/sie/man besucht · wir besuchen · ihr besucht · sie (oni) besuchen"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "g-roz-jidelna",
+ "area": "grammar",
+ "group": "g-rozhovory",
+ "name": "V jídelně",
+ "topic": "objednat, cena, chuť",
+ "source": "Obsah učebnice, sloupec „Naučíme se“",
+ "unit": "Otázky",
+ "cards": [
+  {
+   "id": "qa-01",
+   "pos": "qa",
+   "cs": "Co si dáte?",
+   "de": "Was darf es sein?",
+   "example_de": "Ich nehme Pommes, bitte.",
+   "example_cs": "Dám si hranolky, prosím.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Was darf es sein?",
+     "hint": "Co si dáte?",
+     "answer": "Ich nehme Pommes, bitte.",
+     "choices": [
+      "Ich nimmt Pommes, bitte.",
+      "Pommes schmecken lecker.",
+      "Um 13.30 Uhr."
+     ],
+     "explain": "Dám si hranolky, prosím."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Ich nehme Pommes, bitte.",
+     "hint": "Dám si hranolky, prosím.",
+     "answer": "Was darf es sein?",
+     "choices": [
+      "Wie schmecken die Pommes?",
+      "Was kosten die Pommes?",
+      "Wann gibt es Pommes?"
+     ],
+     "explain": "Co si dáte?"
+    }
+   ],
+   "note": "Was darf es sein? říká obsluha. Objednává se Ich nehme … nebo Ich möchte …, bitte."
+  },
+  {
+   "id": "qa-02",
+   "pos": "qa",
+   "cs": "Co chceš k pití?",
+   "de": "Was möchtest du trinken?",
+   "example_de": "Ich möchte einen Apfelsaft.",
+   "example_cs": "Chtěl bych jablečný džus.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Was möchtest du trinken?",
+     "hint": "Co chceš k pití?",
+     "answer": "Ich möchte einen Apfelsaft.",
+     "choices": [
+      "Ich möchte ein Apfelsaft.",
+      "Ich möchtest einen Apfelsaft.",
+      "Ich möchte eine Suppe."
+     ],
+     "explain": "Chtěl bych jablečný džus."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Ich möchte einen Apfelsaft.",
+     "hint": "Chtěl bych jablečný džus.",
+     "answer": "Was möchtest du trinken?",
+     "choices": [
+      "Was möchtest du essen?",
+      "Was kostet der Apfelsaft?",
+      "Wie schmeckt der Apfelsaft?"
+     ],
+     "explain": "Co chceš k pití?"
+    }
+   ]
+  },
+  {
+   "id": "qa-03",
+   "pos": "qa",
+   "cs": "Kolik stojí ten hamburger?",
+   "de": "Was kostet der Hamburger?",
+   "example_de": "Der Hamburger kostet drei Euro.",
+   "example_cs": "Hamburger stojí tři eura.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Was kostet der Hamburger?",
+     "hint": "Kolik stojí ten hamburger?",
+     "answer": "Der Hamburger kostet drei Euro.",
+     "choices": [
+      "Der Hamburger kosten drei Euro.",
+      "Der Hamburger ist lecker.",
+      "Ich nehme drei Hamburger."
+     ],
+     "explain": "Hamburger stojí tři eura."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Der Hamburger kostet drei Euro.",
+     "hint": "Hamburger stojí tři eura.",
+     "answer": "Was kostet der Hamburger?",
+     "choices": [
+      "Wie schmeckt der Hamburger?",
+      "Wann gibt es Hamburger?",
+      "Magst du Hamburger?"
+     ],
+     "explain": "Kolik stojí ten hamburger?"
+    }
+   ],
+   "note": "Na cenu se ptáme Was kostet …? U více věcí Was kosten …? Po čísle zůstává Euro: drei Euro."
+  },
+  {
+   "id": "qa-04",
+   "pos": "qa",
+   "cs": "Jak chutná ten řízek?",
+   "de": "Wie schmeckt das Schnitzel?",
+   "example_de": "Es schmeckt lecker.",
+   "example_cs": "Chutná výborně.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wie schmeckt das Schnitzel?",
+     "hint": "Jak chutná ten řízek?",
+     "answer": "Es schmeckt lecker.",
+     "choices": [
+      "Es schmecken lecker.",
+      "Es kostet vier Euro.",
+      "Ich möchte ein Schnitzel."
+     ],
+     "explain": "Chutná výborně."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Es schmeckt lecker.",
+     "hint": "Chutná výborně.",
+     "answer": "Wie schmeckt das Schnitzel?",
+     "choices": [
+      "Was kostet das Schnitzel?",
+      "Wann gibt es Schnitzel?",
+      "Möchtest du ein Schnitzel?"
+     ],
+     "explain": "Jak chutná ten řízek?"
+    }
+   ]
+  },
+  {
+   "id": "qa-05",
+   "pos": "qa",
+   "cs": "Máš hlad?",
+   "de": "Hast du Hunger?",
+   "example_de": "Nein, ich bin satt.",
+   "example_cs": "Ne, jsem sytý.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Hast du Hunger?",
+     "hint": "Máš hlad?",
+     "answer": "Nein, ich bin satt.",
+     "choices": [
+      "Nein, ich habe satt.",
+      "Ja, ich bin Hunger.",
+      "Nein, du hast Hunger."
+     ],
+     "explain": "Ne, jsem sytý."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Nein, ich bin satt.",
+     "hint": "Ne, jsem sytý.",
+     "answer": "Hast du Hunger?",
+     "choices": [
+      "Hast du Zeit?",
+      "Was kostet das?",
+      "Bist du Vegetarier?"
+     ],
+     "explain": "Máš hlad?"
+    }
+   ],
+   "note": "Hlad a žízeň se mají: Ich habe Hunger. Ich habe Durst. Ale sytý se je: Ich bin satt."
+  },
+  {
+   "id": "qa-06",
+   "pos": "qa",
+   "cs": "Kdy bude ryba?",
+   "de": "Wann gibt es Fisch?",
+   "example_de": "Am Freitag gibt es Fisch.",
+   "example_cs": "Ryba je v pátek.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wann gibt es Fisch?",
+     "hint": "Kdy bude ryba?",
+     "answer": "Am Freitag gibt es Fisch.",
+     "choices": [
+      "Am Freitag es gibt Fisch.",
+      "Um Freitag gibt es Fisch.",
+      "Der Fisch schmeckt gut."
+     ],
+     "explain": "Ryba je v pátek."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Am Freitag gibt es Fisch.",
+     "hint": "Ryba je v pátek.",
+     "answer": "Wann gibt es Fisch?",
+     "choices": [
+      "Was kostet der Fisch?",
+      "Magst du Fisch?",
+      "Wie schmeckt der Fisch?"
+     ],
+     "explain": "Kdy bude ryba?"
+    }
+   ]
+  },
+  {
+   "id": "qa-07",
+   "pos": "qa",
+   "cs": "Máš rád brokolici?",
+   "de": "Magst du Brokkoli?",
+   "example_de": "Nein, gar nicht.",
+   "example_cs": "Ne, vůbec ne.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Magst du Brokkoli?",
+     "hint": "Máš rád brokolici?",
+     "answer": "Nein, gar nicht.",
+     "choices": [
+      "Nein, gar kein.",
+      "Er kostet zwei Euro.",
+      "Am Montag."
+     ],
+     "explain": "Ne, vůbec ne."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Nein, gar nicht.",
+     "hint": "Ne, vůbec ne.",
+     "answer": "Magst du Brokkoli?",
+     "choices": [
+      "Was isst du gern?",
+      "Wann gibt es Brokkoli?",
+      "Was kostet der Brokkoli?"
+     ],
+     "explain": "Máš rád brokolici?"
+    }
+   ]
+  },
+  {
+   "id": "qa-08",
+   "pos": "qa",
+   "cs": "Jíš často maso?",
+   "de": "Isst du oft Fleisch?",
+   "example_de": "Nein, ich bin Vegetarier.",
+   "example_cs": "Ne, jsem vegetarián.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Isst du oft Fleisch?",
+     "hint": "Jíš často maso?",
+     "answer": "Nein, ich bin Vegetarier.",
+     "choices": [
+      "Nein, ich habe Vegetarier.",
+      "Nein, er ist Vegetarier.",
+      "Nein, ich bist Vegetarier."
+     ],
+     "explain": "Ne, jsem vegetarián."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Nein, ich bin Vegetarier.",
+     "hint": "Ne, jsem vegetarián.",
+     "answer": "Isst du oft Fleisch?",
+     "choices": [
+      "Trinkst du gern Tee?",
+      "Wann gibt es Fleisch?",
+      "Was kostet das Fleisch?"
+     ],
+     "explain": "Jíš často maso?"
+    }
+   ]
+  }
+ ]
+}

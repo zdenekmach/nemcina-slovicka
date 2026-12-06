@@ -1,0 +1,911 @@
+{
+ "id": "g-dopln-6",
+ "area": "grammar",
+ "group": "g-dopln",
+ "name": "Lekce 6",
+ "topic": "essen, nehmen, möchten",
+ "source": "Slovesa a slova ze slovníčku",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "ds-01",
+   "pos": "sentence",
+   "cs": "Často jím ovoce.",
+   "de": "Ich esse oft Obst.",
+   "note": "essen · ich esse",
+   "table": [
+    [
+     "ich",
+     "esse"
+    ],
+    [
+     "du",
+     "isst"
+    ],
+    [
+     "er/sie/man",
+     "isst"
+    ],
+    [
+     "wir",
+     "essen"
+    ],
+    [
+     "ihr",
+     "esst"
+    ],
+    [
+     "sie (oni)",
+     "essen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "essen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (essen) ___ oft Obst.",
+     "hint": "Často jím ovoce.",
+     "answer": "esse",
+     "full": "Ich esse oft Obst.",
+     "explain": "ich esse · du isst · er/sie/man isst · wir essen · ihr esst · sie (oni) essen"
+    }
+   ]
+  },
+  {
+   "id": "ds-02",
+   "pos": "sentence",
+   "cs": "Co rád jíš?",
+   "de": "Was isst du gern?",
+   "note": "essen · du isst",
+   "table": [
+    [
+     "ich",
+     "esse"
+    ],
+    [
+     "du",
+     "isst"
+    ],
+    [
+     "er/sie/man",
+     "isst"
+    ],
+    [
+     "wir",
+     "essen"
+    ],
+    [
+     "ihr",
+     "esst"
+    ],
+    [
+     "sie (oni)",
+     "essen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "essen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (essen) ___ du gern?",
+     "hint": "Co rád jíš?",
+     "answer": "isst",
+     "full": "Was isst du gern?",
+     "explain": "ich esse · du isst · er/sie/man isst · wir essen · ihr esst · sie (oni) essen"
+    }
+   ]
+  },
+  {
+   "id": "ds-03",
+   "pos": "sentence",
+   "cs": "Fabian nikdy nejí maso.",
+   "de": "Fabian isst nie Fleisch.",
+   "note": "essen · er/sie/man isst",
+   "table": [
+    [
+     "ich",
+     "esse"
+    ],
+    [
+     "du",
+     "isst"
+    ],
+    [
+     "er/sie/man",
+     "isst"
+    ],
+    [
+     "wir",
+     "essen"
+    ],
+    [
+     "ihr",
+     "esst"
+    ],
+    [
+     "sie (oni)",
+     "essen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "essen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Fabian (essen) ___ nie Fleisch.",
+     "hint": "Fabian nikdy nejí maso.",
+     "answer": "isst",
+     "full": "Fabian isst nie Fleisch.",
+     "explain": "ich esse · du isst · er/sie/man isst · wir essen · ihr esst · sie (oni) essen"
+    }
+   ]
+  },
+  {
+   "id": "ds-04",
+   "pos": "sentence",
+   "cs": "Jíte někdy pizzu?",
+   "de": "Esst ihr manchmal Pizza?",
+   "note": "essen · ihr esst",
+   "table": [
+    [
+     "ich",
+     "esse"
+    ],
+    [
+     "du",
+     "isst"
+    ],
+    [
+     "er/sie/man",
+     "isst"
+    ],
+    [
+     "wir",
+     "essen"
+    ],
+    [
+     "ihr",
+     "esst"
+    ],
+    [
+     "sie (oni)",
+     "essen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "essen-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(essen) ___ ihr manchmal Pizza?",
+     "hint": "Jíte někdy pizzu?",
+     "answer": "esst",
+     "full": "Esst ihr manchmal Pizza?",
+     "explain": "ich esse · du isst · er/sie/man isst · wir essen · ihr esst · sie (oni) essen"
+    }
+   ]
+  },
+  {
+   "id": "ds-05",
+   "pos": "sentence",
+   "cs": "Dám si hranolky.",
+   "de": "Ich nehme Pommes.",
+   "note": "nehmen · ich nehme",
+   "table": [
+    [
+     "ich",
+     "nehme"
+    ],
+    [
+     "du",
+     "nimmst"
+    ],
+    [
+     "er/sie/man",
+     "nimmt"
+    ],
+    [
+     "wir",
+     "nehmen"
+    ],
+    [
+     "ihr",
+     "nehmt"
+    ],
+    [
+     "sie (oni)",
+     "nehmen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "nehmen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (nehmen) ___ Pommes.",
+     "hint": "Dám si hranolky.",
+     "answer": "nehme",
+     "full": "Ich nehme Pommes.",
+     "explain": "ich nehme · du nimmst · er/sie/man nimmt · wir nehmen · ihr nehmt · sie (oni) nehmen"
+    }
+   ]
+  },
+  {
+   "id": "ds-06",
+   "pos": "sentence",
+   "cs": "Dáš si tu polévku?",
+   "de": "Nimmst du die Suppe?",
+   "note": "nehmen · du nimmst",
+   "table": [
+    [
+     "ich",
+     "nehme"
+    ],
+    [
+     "du",
+     "nimmst"
+    ],
+    [
+     "er/sie/man",
+     "nimmt"
+    ],
+    [
+     "wir",
+     "nehmen"
+    ],
+    [
+     "ihr",
+     "nehmt"
+    ],
+    [
+     "sie (oni)",
+     "nehmen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "nehmen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(nehmen) ___ du die Suppe?",
+     "hint": "Dáš si tu polévku?",
+     "answer": "nimmst",
+     "full": "Nimmst du die Suppe?",
+     "explain": "ich nehme · du nimmst · er/sie/man nimmt · wir nehmen · ihr nehmt · sie (oni) nehmen"
+    }
+   ]
+  },
+  {
+   "id": "ds-07",
+   "pos": "sentence",
+   "cs": "Lena si dá zeleninový nákyp.",
+   "de": "Lena nimmt den Gemüseauflauf.",
+   "note": "nehmen · er/sie/man nimmt",
+   "table": [
+    [
+     "ich",
+     "nehme"
+    ],
+    [
+     "du",
+     "nimmst"
+    ],
+    [
+     "er/sie/man",
+     "nimmt"
+    ],
+    [
+     "wir",
+     "nehmen"
+    ],
+    [
+     "ihr",
+     "nehmt"
+    ],
+    [
+     "sie (oni)",
+     "nehmen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "nehmen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Lena (nehmen) ___ den Gemüseauflauf.",
+     "hint": "Lena si dá zeleninový nákyp.",
+     "answer": "nimmt",
+     "full": "Lena nimmt den Gemüseauflauf.",
+     "explain": "ich nehme · du nimmst · er/sie/man nimmt · wir nehmen · ihr nehmt · sie (oni) nehmen"
+    }
+   ]
+  },
+  {
+   "id": "ds-08",
+   "pos": "sentence",
+   "cs": "Chtěl bych jablečný džus, prosím.",
+   "de": "Ich möchte einen Apfelsaft, bitte.",
+   "note": "möchten · ich möchte",
+   "table": [
+    [
+     "ich",
+     "möchte"
+    ],
+    [
+     "du",
+     "möchtest"
+    ],
+    [
+     "er/sie/man",
+     "möchte"
+    ],
+    [
+     "wir",
+     "möchten"
+    ],
+    [
+     "ihr",
+     "möchtet"
+    ],
+    [
+     "sie (oni)",
+     "möchten"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "möchten-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (möchten) ___ einen Apfelsaft, bitte.",
+     "hint": "Chtěl bych jablečný džus, prosím.",
+     "answer": "möchte",
+     "full": "Ich möchte einen Apfelsaft, bitte.",
+     "explain": "ich möchte · du möchtest · er/sie/man möchte · wir möchten · ihr möchtet · sie (oni) möchten"
+    }
+   ]
+  },
+  {
+   "id": "ds-09",
+   "pos": "sentence",
+   "cs": "Chceš salát?",
+   "de": "Möchtest du einen Salat?",
+   "note": "möchten · du möchtest",
+   "table": [
+    [
+     "ich",
+     "möchte"
+    ],
+    [
+     "du",
+     "möchtest"
+    ],
+    [
+     "er/sie/man",
+     "möchte"
+    ],
+    [
+     "wir",
+     "möchten"
+    ],
+    [
+     "ihr",
+     "möchtet"
+    ],
+    [
+     "sie (oni)",
+     "möchten"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "möchten-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(möchten) ___ du einen Salat?",
+     "hint": "Chceš salát?",
+     "answer": "möchtest",
+     "full": "Möchtest du einen Salat?",
+     "explain": "ich möchte · du möchtest · er/sie/man möchte · wir möchten · ihr möchtet · sie (oni) möchten"
+    }
+   ]
+  },
+  {
+   "id": "ds-10",
+   "pos": "sentence",
+   "cs": "Babička by chtěla kávu.",
+   "de": "Oma möchte einen Kaffee.",
+   "note": "möchten · er/sie/man möchte",
+   "table": [
+    [
+     "ich",
+     "möchte"
+    ],
+    [
+     "du",
+     "möchtest"
+    ],
+    [
+     "er/sie/man",
+     "möchte"
+    ],
+    [
+     "wir",
+     "möchten"
+    ],
+    [
+     "ihr",
+     "möchtet"
+    ],
+    [
+     "sie (oni)",
+     "möchten"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "möchten-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Oma (möchten) ___ einen Kaffee.",
+     "hint": "Babička by chtěla kávu.",
+     "answer": "möchte",
+     "full": "Oma möchte einen Kaffee.",
+     "explain": "ich möchte · du möchtest · er/sie/man möchte · wir möchten · ihr möchtet · sie (oni) möchten"
+    }
+   ]
+  },
+  {
+   "id": "ds-11",
+   "pos": "sentence",
+   "cs": "Rádi pijeme limonádu.",
+   "de": "Wir trinken gern Limonade.",
+   "note": "trinken · wir trinken",
+   "table": [
+    [
+     "ich",
+     "trinke"
+    ],
+    [
+     "du",
+     "trinkst"
+    ],
+    [
+     "er/sie/man",
+     "trinkt"
+    ],
+    [
+     "wir",
+     "trinken"
+    ],
+    [
+     "ihr",
+     "trinkt"
+    ],
+    [
+     "sie (oni)",
+     "trinken"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "trinken-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (trinken) ___ gern Limonade.",
+     "hint": "Rádi pijeme limonádu.",
+     "answer": "trinken",
+     "full": "Wir trinken gern Limonade.",
+     "explain": "ich trinke · du trinkst · er/sie/man trinkt · wir trinken · ihr trinkt · sie (oni) trinken"
+    }
+   ]
+  },
+  {
+   "id": "ds-12",
+   "pos": "sentence",
+   "cs": "Piješ čaj, nebo kakao?",
+   "de": "Trinkst du Tee oder Kakao?",
+   "note": "trinken · du trinkst",
+   "table": [
+    [
+     "ich",
+     "trinke"
+    ],
+    [
+     "du",
+     "trinkst"
+    ],
+    [
+     "er/sie/man",
+     "trinkt"
+    ],
+    [
+     "wir",
+     "trinken"
+    ],
+    [
+     "ihr",
+     "trinkt"
+    ],
+    [
+     "sie (oni)",
+     "trinken"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "trinken-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(trinken) ___ du Tee oder Kakao?",
+     "hint": "Piješ čaj, nebo kakao?",
+     "answer": "trinkst",
+     "full": "Trinkst du Tee oder Kakao?",
+     "explain": "ich trinke · du trinkst · er/sie/man trinkt · wir trinken · ihr trinkt · sie (oni) trinken"
+    }
+   ]
+  },
+  {
+   "id": "ds-13",
+   "pos": "sentence",
+   "cs": "Jak chutná ten řízek?",
+   "de": "Wie schmeckt das Schnitzel?",
+   "note": "schmecken · er/sie/man schmeckt",
+   "table": [
+    [
+     "ich",
+     "schmecke"
+    ],
+    [
+     "du",
+     "schmeckst"
+    ],
+    [
+     "er/sie/man",
+     "schmeckt"
+    ],
+    [
+     "wir",
+     "schmecken"
+    ],
+    [
+     "ihr",
+     "schmeckt"
+    ],
+    [
+     "sie (oni)",
+     "schmecken"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "schmecken-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wie (schmecken) ___ das Schnitzel?",
+     "hint": "Jak chutná ten řízek?",
+     "answer": "schmeckt",
+     "full": "Wie schmeckt das Schnitzel?",
+     "explain": "ich schmecke · du schmeckst · er/sie/man schmeckt · wir schmecken · ihr schmeckt · sie (oni) schmecken"
+    }
+   ]
+  },
+  {
+   "id": "ds-14",
+   "pos": "sentence",
+   "cs": "Nudle chutnají výborně.",
+   "de": "Die Nudeln schmecken lecker.",
+   "note": "schmecken · sie (oni) schmecken",
+   "table": [
+    [
+     "ich",
+     "schmecke"
+    ],
+    [
+     "du",
+     "schmeckst"
+    ],
+    [
+     "er/sie/man",
+     "schmeckt"
+    ],
+    [
+     "wir",
+     "schmecken"
+    ],
+    [
+     "ihr",
+     "schmeckt"
+    ],
+    [
+     "sie (oni)",
+     "schmecken"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "schmecken-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Die Nudeln (schmecken) ___ lecker.",
+     "hint": "Nudle chutnají výborně.",
+     "answer": "schmecken",
+     "full": "Die Nudeln schmecken lecker.",
+     "explain": "ich schmecke · du schmeckst · er/sie/man schmeckt · wir schmecken · ihr schmeckt · sie (oni) schmecken"
+    }
+   ]
+  },
+  {
+   "id": "ds-15",
+   "pos": "sentence",
+   "cs": "Kolik stojí döner?",
+   "de": "Was kostet der Döner?",
+   "note": "kosten · er/sie/man kostet",
+   "table": [
+    [
+     "ich",
+     "koste"
+    ],
+    [
+     "du",
+     "kostest"
+    ],
+    [
+     "er/sie/man",
+     "kostet"
+    ],
+    [
+     "wir",
+     "kosten"
+    ],
+    [
+     "ihr",
+     "kostet"
+    ],
+    [
+     "sie (oni)",
+     "kosten"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "kosten-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (kosten) ___ der Döner?",
+     "hint": "Kolik stojí döner?",
+     "answer": "kostet",
+     "full": "Was kostet der Döner?",
+     "explain": "ich koste · du kostest · er/sie/man kostet · wir kosten · ihr kostet · sie (oni) kosten"
+    }
+   ]
+  },
+  {
+   "id": "ds-16",
+   "pos": "sentence",
+   "cs": "Kolik stojí dvě jablka?",
+   "de": "Was kosten zwei Äpfel?",
+   "note": "kosten · sie (oni) kosten",
+   "table": [
+    [
+     "ich",
+     "koste"
+    ],
+    [
+     "du",
+     "kostest"
+    ],
+    [
+     "er/sie/man",
+     "kostet"
+    ],
+    [
+     "wir",
+     "kosten"
+    ],
+    [
+     "ihr",
+     "kostet"
+    ],
+    [
+     "sie (oni)",
+     "kosten"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "kosten-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (kosten) ___ zwei Äpfel?",
+     "hint": "Kolik stojí dvě jablka?",
+     "answer": "kosten",
+     "full": "Was kosten zwei Äpfel?",
+     "explain": "ich koste · du kostest · er/sie/man kostet · wir kosten · ihr kostet · sie (oni) kosten"
+    }
+   ]
+  },
+  {
+   "id": "ds-17",
+   "pos": "sentence",
+   "cs": "Můj táta miluje čokoládu.",
+   "de": "Mein Papa liebt Schokolade.",
+   "note": "lieben · er/sie/man liebt",
+   "table": [
+    [
+     "ich",
+     "liebe"
+    ],
+    [
+     "du",
+     "liebst"
+    ],
+    [
+     "er/sie/man",
+     "liebt"
+    ],
+    [
+     "wir",
+     "lieben"
+    ],
+    [
+     "ihr",
+     "liebt"
+    ],
+    [
+     "sie (oni)",
+     "lieben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "lieben-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Mein Papa (lieben) ___ Schokolade.",
+     "hint": "Můj táta miluje čokoládu.",
+     "answer": "liebt",
+     "full": "Mein Papa liebt Schokolade.",
+     "explain": "ich liebe · du liebst · er/sie/man liebt · wir lieben · ihr liebt · sie (oni) lieben"
+    }
+   ]
+  },
+  {
+   "id": "ds-18",
+   "pos": "sentence",
+   "cs": "Máš rád brokolici?",
+   "de": "Magst du Brokkoli?",
+   "note": "mögen · du magst",
+   "table": [
+    [
+     "ich",
+     "mag"
+    ],
+    [
+     "du",
+     "magst"
+    ],
+    [
+     "er/sie/man",
+     "mag"
+    ],
+    [
+     "wir",
+     "mögen"
+    ],
+    [
+     "ihr",
+     "mögt"
+    ],
+    [
+     "sie (oni)",
+     "mögen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "mögen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(mögen) ___ du Brokkoli?",
+     "hint": "Máš rád brokolici?",
+     "answer": "magst",
+     "full": "Magst du Brokkoli?",
+     "explain": "ich mag · du magst · er/sie/man mag · wir mögen · ihr mögt · sie (oni) mögen"
+    }
+   ]
+  },
+  {
+   "id": "ds-19",
+   "pos": "sentence",
+   "cs": "Máte rádi špenát?",
+   "de": "Mögt ihr Spinat?",
+   "note": "mögen · ihr mögt",
+   "table": [
+    [
+     "ich",
+     "mag"
+    ],
+    [
+     "du",
+     "magst"
+    ],
+    [
+     "er/sie/man",
+     "mag"
+    ],
+    [
+     "wir",
+     "mögen"
+    ],
+    [
+     "ihr",
+     "mögt"
+    ],
+    [
+     "sie (oni)",
+     "mögen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "mögen-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(mögen) ___ ihr Spinat?",
+     "hint": "Máte rádi špenát?",
+     "answer": "mögt",
+     "full": "Mögt ihr Spinat?",
+     "explain": "ich mag · du magst · er/sie/man mag · wir mögen · ihr mögt · sie (oni) mögen"
+    }
+   ]
+  },
+  {
+   "id": "ds-20",
+   "pos": "sentence",
+   "cs": "Dnes je ryba.",
+   "de": "Heute gibt es Fisch.",
+   "note": "geben · er/sie/man gibt",
+   "table": [
+    [
+     "ich",
+     "gebe"
+    ],
+    [
+     "du",
+     "gibst"
+    ],
+    [
+     "er/sie/man",
+     "gibt"
+    ],
+    [
+     "wir",
+     "geben"
+    ],
+    [
+     "ihr",
+     "gebt"
+    ],
+    [
+     "sie (oni)",
+     "geben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "geben-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Heute (geben) ___ es Fisch.",
+     "hint": "Dnes je ryba.",
+     "answer": "gibt",
+     "full": "Heute gibt es Fisch.",
+     "explain": "ich gebe · du gibst · er/sie/man gibt · wir geben · ihr gebt · sie (oni) geben"
+    }
+   ]
+  }
+ ]
+}

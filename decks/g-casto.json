@@ -1,0 +1,320 @@
+{
+ "id": "g-casto",
+ "area": "grammar",
+ "group": "g-mala-slova",
+ "name": "Jak často, kdy",
+ "topic": "immer, nie · zuerst, dann",
+ "source": "Obsah učebnice a Grammatikübersicht (fotky 2026-12-06)",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "fr-01",
+   "pos": "sentence",
+   "cs": "Často jím ovoce.",
+   "de": "Ich esse oft Obst.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Ich esse ___ Obst.",
+     "hint": "Často jím ovoce.",
+     "answer": "oft",
+     "choices": [
+      "immer",
+      "manchmal",
+      "selten",
+      "nie"
+     ],
+     "full": "Ich esse oft Obst.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-02",
+   "pos": "sentence",
+   "cs": "Fabian nikdy nejí maso.",
+   "de": "Fabian isst nie Fleisch.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Fabian isst ___ Fleisch.",
+     "hint": "Fabian nikdy nejí maso.",
+     "answer": "nie",
+     "choices": [
+      "immer",
+      "oft",
+      "manchmal",
+      "selten"
+     ],
+     "full": "Fabian isst nie Fleisch.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-03",
+   "pos": "sentence",
+   "cs": "Táta pije vždycky kávu.",
+   "de": "Papa trinkt immer Kaffee.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Papa trinkt ___ Kaffee.",
+     "hint": "Táta pije vždycky kávu.",
+     "answer": "immer",
+     "choices": [
+      "oft",
+      "manchmal",
+      "selten",
+      "nie"
+     ],
+     "full": "Papa trinkt immer Kaffee.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-04",
+   "pos": "sentence",
+   "cs": "Colu pijeme zřídka.",
+   "de": "Wir trinken selten Cola.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Wir trinken ___ Cola.",
+     "hint": "Colu pijeme zřídka.",
+     "answer": "selten",
+     "choices": [
+      "immer",
+      "oft",
+      "manchmal",
+      "nie"
+     ],
+     "full": "Wir trinken selten Cola.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-05",
+   "pos": "sentence",
+   "cs": "Někdy je pizza.",
+   "de": "Manchmal gibt es Pizza.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "___ gibt es Pizza.",
+     "hint": "Někdy je pizza.",
+     "answer": "Manchmal",
+     "choices": [
+      "Immer",
+      "Oft",
+      "Selten",
+      "Nie"
+     ],
+     "full": "Manchmal gibt es Pizza.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-06",
+   "pos": "sentence",
+   "cs": "Proč nejsou nikdy hranolky?",
+   "de": "Warum gibt es nie Pommes?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Warum gibt es ___ Pommes?",
+     "hint": "Proč nejsou nikdy hranolky?",
+     "answer": "nie",
+     "choices": [
+      "immer",
+      "oft",
+      "manchmal",
+      "selten"
+     ],
+     "full": "Warum gibt es nie Pommes?",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-07",
+   "pos": "sentence",
+   "cs": "Alicia pořád leze na nervy.",
+   "de": "Alicia nervt immer.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Alicia nervt ___.",
+     "hint": "Alicia pořád leze na nervy.",
+     "answer": "immer",
+     "choices": [
+      "oft",
+      "manchmal",
+      "selten",
+      "nie"
+     ],
+     "full": "Alicia nervt immer.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-08",
+   "pos": "sentence",
+   "cs": "Babička často vaří polévku.",
+   "de": "Oma kocht oft Suppe.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Oma kocht ___ Suppe.",
+     "hint": "Babička často vaří polévku.",
+     "answer": "oft",
+     "choices": [
+      "immer",
+      "manchmal",
+      "selten",
+      "nie"
+     ],
+     "full": "Oma kocht oft Suppe.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-09",
+   "pos": "sentence",
+   "cs": "Někdy piju kakao.",
+   "de": "Ich trinke manchmal Kakao.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Ich trinke ___ Kakao.",
+     "hint": "Někdy piju kakao.",
+     "answer": "manchmal",
+     "choices": [
+      "immer",
+      "oft",
+      "selten",
+      "nie"
+     ],
+     "full": "Ich trinke manchmal Kakao.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "fr-10",
+   "pos": "sentence",
+   "cs": "Lena jí čokoládu zřídka.",
+   "de": "Lena isst selten Schokolade.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Lena isst ___ Schokolade.",
+     "hint": "Lena jí čokoládu zřídka.",
+     "answer": "selten",
+     "choices": [
+      "immer",
+      "oft",
+      "manchmal",
+      "nie"
+     ],
+     "full": "Lena isst selten Schokolade.",
+     "explain": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+    }
+   ],
+   "note": "immer (vždy) › oft (často) › manchmal (někdy) › selten (zřídka) › nie (nikdy). Po nie už není další zápor: Ich esse nie Fleisch."
+  },
+  {
+   "id": "po-01",
+   "pos": "sentence",
+   "cs": "Nejdřív máme matiku, pak němčinu.",
+   "de": "Zuerst haben wir Mathe, dann Deutsch.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "___ haben wir Mathe, dann Deutsch.",
+     "hint": "Nejdřív máme matiku, pak němčinu.",
+     "answer": "Zuerst",
+     "choices": [
+      "Danach",
+      "Nie",
+      "Selten"
+     ],
+     "full": "Zuerst haben wir Mathe, dann Deutsch.",
+     "explain": "zuerst (nejdřív) › dann (pak) › danach (potom). Když věta začíná jedním z nich, sloveso jde hned za něj."
+    }
+   ],
+   "note": "zuerst (nejdřív) › dann (pak) › danach (potom). Když věta začíná jedním z nich, sloveso jde hned za něj."
+  },
+  {
+   "id": "po-02",
+   "pos": "sentence",
+   "cs": "Nejdřív máme fyziku, pak výtvarku.",
+   "de": "Zuerst haben wir Physik, dann Kunst.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Zuerst haben wir Physik, ___ Kunst.",
+     "hint": "Nejdřív máme fyziku, pak výtvarku.",
+     "answer": "dann",
+     "choices": [
+      "zuerst",
+      "nie",
+      "immer"
+     ],
+     "full": "Zuerst haben wir Physik, dann Kunst.",
+     "explain": "zuerst (nejdřív) › dann (pak) › danach (potom). Když věta začíná jedním z nich, sloveso jde hned za něj."
+    }
+   ],
+   "note": "zuerst (nejdřív) › dann (pak) › danach (potom). Když věta začíná jedním z nich, sloveso jde hned za něj."
+  },
+  {
+   "id": "po-03",
+   "pos": "sentence",
+   "cs": "Nejdřív jím, pak se učím a potom hraju fotbal.",
+   "de": "Zuerst esse ich, dann lerne ich und danach spiele ich Fußball.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Zuerst esse ich, dann lerne ich und ___ spiele ich Fußball.",
+     "hint": "Nejdřív jím, pak se učím a potom hraju fotbal.",
+     "answer": "danach",
+     "choices": [
+      "zuerst",
+      "nie",
+      "selten"
+     ],
+     "full": "Zuerst esse ich, dann lerne ich und danach spiele ich Fußball.",
+     "explain": "zuerst (nejdřív) › dann (pak) › danach (potom). Když věta začíná jedním z nich, sloveso jde hned za něj."
+    }
+   ],
+   "note": "zuerst (nejdřív) › dann (pak) › danach (potom). Když věta začíná jedním z nich, sloveso jde hned za něj."
+  }
+ ]
+}

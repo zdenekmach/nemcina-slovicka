@@ -1,0 +1,356 @@
+{
+ "id": "g-mnozne",
+ "area": "grammar",
+ "group": "g-clen",
+ "name": "Množné číslo",
+ "topic": "Heft – Hefte",
+ "source": "Obsah učebnice a Grammatikübersicht (fotky 2026-12-06)",
+ "unit": "Slova",
+ "cards": [
+  {
+   "id": "mn-01",
+   "pos": "sentence",
+   "cs": "sešit",
+   "de": "das Heft – die Hefte",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Heft – zwei ___",
+     "hint": "das Heft · sešit",
+     "answer": "Hefte",
+     "choices": [
+      "Heften",
+      "Heftes",
+      "Hefts"
+     ],
+     "full": "Ein Heft – zwei Hefte",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-02",
+   "pos": "sentence",
+   "cs": "tužka",
+   "de": "der Bleistift – die Bleistifte",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Bleistift – zwei ___",
+     "hint": "der Bleistift · tužka",
+     "answer": "Bleistifte",
+     "choices": [
+      "Bleistiften",
+      "Bleistifter",
+      "Bleistifts"
+     ],
+     "full": "Ein Bleistift – zwei Bleistifte",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-03",
+   "pos": "sentence",
+   "cs": "bota",
+   "de": "der Schuh – die Schuhe",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Schuh – zwei ___",
+     "hint": "der Schuh · bota",
+     "answer": "Schuhe",
+     "choices": [
+      "Schuhen",
+      "Schuher",
+      "Schuhs"
+     ],
+     "full": "Ein Schuh – zwei Schuhe",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-04",
+   "pos": "sentence",
+   "cs": "kniha",
+   "de": "das Buch – die Bücher",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Buch – zwei ___",
+     "hint": "das Buch · kniha",
+     "answer": "Bücher",
+     "choices": [
+      "Buche",
+      "Büche",
+      "Buchs"
+     ],
+     "full": "Ein Buch – zwei Bücher",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-05",
+   "pos": "sentence",
+   "cs": "předmět",
+   "de": "das Fach – die Fächer",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Fach – zwei ___",
+     "hint": "das Fach · předmět",
+     "answer": "Fächer",
+     "choices": [
+      "Fache",
+      "Fachen",
+      "Fachs"
+     ],
+     "full": "Ein Fach – zwei Fächer",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-06",
+   "pos": "sentence",
+   "cs": "nůžky",
+   "de": "die Schere – die Scheren",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "eine Schere – zwei ___",
+     "hint": "die Schere · nůžky",
+     "answer": "Scheren",
+     "choices": [
+      "Schere",
+      "Scherer",
+      "Scheres"
+     ],
+     "full": "Eine Schere – zwei Scheren",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-07",
+   "pos": "sentence",
+   "cs": "banán",
+   "de": "die Banane – die Bananen",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "eine Banane – zwei ___",
+     "hint": "die Banane · banán",
+     "answer": "Bananen",
+     "choices": [
+      "Banane",
+      "Bananer",
+      "Bananes"
+     ],
+     "full": "Eine Banane – zwei Bananen",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-08",
+   "pos": "sentence",
+   "cs": "láhev",
+   "de": "die Flasche – die Flaschen",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "eine Flasche – zwei ___",
+     "hint": "die Flasche · láhev",
+     "answer": "Flaschen",
+     "choices": [
+      "Flasche",
+      "Fläscher",
+      "Flasches"
+     ],
+     "full": "Eine Flasche – zwei Flaschen",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-09",
+   "pos": "sentence",
+   "cs": "brambor",
+   "de": "die Kartoffel – die Kartoffeln",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "eine Kartoffel – zwei ___",
+     "hint": "die Kartoffel · brambor",
+     "answer": "Kartoffeln",
+     "choices": [
+      "Kartoffel",
+      "Kartöffel",
+      "Kartoffels"
+     ],
+     "full": "Eine Kartoffel – zwei Kartoffeln",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-10",
+   "pos": "sentence",
+   "cs": "žákyně",
+   "de": "die Schülerin – die Schülerinnen",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "eine Schülerin – zwei ___",
+     "hint": "die Schülerin · žákyně",
+     "answer": "Schülerinnen",
+     "choices": [
+      "Schülerinen",
+      "Schülerine",
+      "Schülerins"
+     ],
+     "full": "Eine Schülerin – zwei Schülerinnen",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-11",
+   "pos": "sentence",
+   "cs": "mobil",
+   "de": "das Handy – die Handys",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Handy – zwei ___",
+     "hint": "das Handy · mobil",
+     "answer": "Handys",
+     "choices": [
+      "Handyen",
+      "Handye",
+      "Handyer"
+     ],
+     "full": "Ein Handy – zwei Handys",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-12",
+   "pos": "sentence",
+   "cs": "pero, propiska",
+   "de": "der Kuli – die Kulis",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Kuli – zwei ___",
+     "hint": "der Kuli · pero, propiska",
+     "answer": "Kulis",
+     "choices": [
+      "Kulien",
+      "Kulie",
+      "Kulier"
+     ],
+     "full": "Ein Kuli – zwei Kulis",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-13",
+   "pos": "sentence",
+   "cs": "žák",
+   "de": "der Schüler – die Schüler",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Schüler – zwei ___",
+     "hint": "der Schüler · žák",
+     "answer": "Schüler",
+     "choices": [
+      "Schülers",
+      "Schülern",
+      "Schülere"
+     ],
+     "full": "Ein Schüler – zwei Schüler",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-14",
+   "pos": "sentence",
+   "cs": "dívka",
+   "de": "das Mädchen – die Mädchen",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Mädchen – zwei ___",
+     "hint": "das Mädchen · dívka",
+     "answer": "Mädchen",
+     "choices": [
+      "Mädchens",
+      "Mädchenen",
+      "Mädcher"
+     ],
+     "full": "Ein Mädchen – zwei Mädchen",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  },
+  {
+   "id": "mn-15",
+   "pos": "sentence",
+   "cs": "jablko",
+   "de": "der Apfel – die Äpfel",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň množné číslo",
+     "prompt": "ein Apfel – zwei ___",
+     "hint": "der Apfel · jablko",
+     "answer": "Äpfel",
+     "choices": [
+      "Apfel",
+      "Apfeln",
+      "Apfels"
+     ],
+     "full": "Ein Apfel – zwei Äpfel",
+     "explain": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+    }
+   ],
+   "note": "V množném čísle je člen vždy die. Časté koncovky: die → -n/-en (Scheren), -in → -innen (Schülerinnen), cizí slova -s (Handys), -er a -chen beze změny (Schüler, Mädchen)."
+  }
+ ]
+}

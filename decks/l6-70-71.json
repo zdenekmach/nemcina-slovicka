@@ -1,0 +1,299 @@
+{
+ "id": "l6-70-71",
+ "name": "Strany 70–71",
+ "topic": "hlad a jídlo",
+ "area": "vocab",
+ "lesson": "6",
+ "group": "lekce-6",
+ "source": "Mein Wortschatz, lekce 6 — fotky slovníčku",
+ "cards": [
+  {
+   "id": "p70-01",
+   "pos": "noun",
+   "page": 70,
+   "cs": "chuť k jídlu",
+   "de": "Appetit",
+   "article": "der",
+   "plural": "Appetite",
+   "example_de": "Guten Appetit!",
+   "example_cs": "Dobrou chuť!"
+  },
+  {
+   "id": "p70-02",
+   "pos": "noun",
+   "page": 70,
+   "cs": "žízeň",
+   "de": "Durst",
+   "article": "der",
+   "example_de": "Hast du Durst? Ich habe Durst.",
+   "example_cs": "Máš žízeň? Mám žízeň.",
+   "only": "sg"
+  },
+  {
+   "id": "p70-03",
+   "pos": "verb",
+   "page": 70,
+   "cs": "jíst",
+   "de": "essen",
+   "form3": "er isst"
+  },
+  {
+   "id": "p70-04",
+   "pos": "noun",
+   "page": 70,
+   "cs": "jídlo",
+   "de": "Essen",
+   "article": "das",
+   "only": "sg"
+  },
+  {
+   "id": "p70-05",
+   "pos": "noun",
+   "page": 70,
+   "cs": "labužník",
+   "de": "Gourmet",
+   "article": "der",
+   "plural": "Gourmets"
+  },
+  {
+   "id": "p70-06",
+   "pos": "noun",
+   "page": 70,
+   "cs": "nálada, chuť (něco dělat)",
+   "de": "Lust",
+   "article": "die",
+   "plural": "Lüste",
+   "example_de": "Ich habe keine Lust.",
+   "example_cs": "Nemám chuť / náladu."
+  },
+  {
+   "id": "p70-07",
+   "pos": "noun",
+   "page": 70,
+   "cs": "restaurace",
+   "de": "Restaurant",
+   "article": "das",
+   "plural": "Restaurants"
+  },
+  {
+   "id": "p70-08",
+   "pos": "adj",
+   "page": 70,
+   "cs": "sytý",
+   "de": "satt"
+  },
+  {
+   "id": "p70-09",
+   "pos": "adv",
+   "page": 70,
+   "cs": "později",
+   "de": "später",
+   "example_de": "Bis später!",
+   "example_cs": "Uvidíme se později!"
+  },
+  {
+   "id": "p70-10",
+   "pos": "noun",
+   "page": 70,
+   "cs": "čas",
+   "de": "Zeit",
+   "article": "die",
+   "plural": "Zeiten",
+   "example_de": "Hast du Zeit? Ich habe keine Zeit.",
+   "example_cs": "Máš čas? Nemám čas."
+  },
+  {
+   "id": "p71-01",
+   "pos": "adv",
+   "page": 71,
+   "cs": "tak, tedy",
+   "de": "also"
+  },
+  {
+   "id": "p71-02",
+   "pos": "noun",
+   "page": 71,
+   "cs": "chléb",
+   "de": "Brot",
+   "article": "das",
+   "plural": "Brote"
+  },
+  {
+   "id": "p71-03",
+   "pos": "noun",
+   "page": 71,
+   "cs": "eintopf (husté jídlo z jednoho hrnce)",
+   "de": "Eintopf",
+   "article": "der",
+   "plural": "Eintöpfe"
+  },
+  {
+   "id": "p71-04",
+   "pos": "noun",
+   "page": 71,
+   "cs": "ryba",
+   "de": "Fisch",
+   "article": "der",
+   "plural": "Fische"
+  },
+  {
+   "id": "p71-05",
+   "pos": "noun",
+   "page": 71,
+   "cs": "masový knedlíček, karbanátek",
+   "de": "Frikadelle",
+   "article": "die",
+   "plural": "Frikadellen"
+  },
+  {
+   "id": "p71-06",
+   "pos": "noun",
+   "page": 71,
+   "cs": "zelenina",
+   "de": "Gemüse",
+   "article": "das",
+   "plural": "Gemüse"
+  },
+  {
+   "id": "p71-07",
+   "pos": "noun",
+   "page": 71,
+   "cs": "guláš",
+   "de": "Gulasch",
+   "article": "das",
+   "plural": "Gulasche"
+  },
+  {
+   "id": "p71-08",
+   "pos": "noun",
+   "page": 71,
+   "cs": "brambor",
+   "de": "Kartoffel",
+   "article": "die",
+   "plural": "Kartoffeln"
+  },
+  {
+   "id": "p71-09",
+   "pos": "noun",
+   "page": 71,
+   "cs": "menu",
+   "de": "Menü",
+   "article": "das",
+   "plural": "Menüs"
+  },
+  {
+   "id": "p71-10",
+   "pos": "verb",
+   "page": 71,
+   "cs": "chtít (chtěl bych)",
+   "de": "möchten",
+   "form3": "er möchte"
+  },
+  {
+   "id": "p71-11",
+   "pos": "noun",
+   "page": 71,
+   "cs": "nudle",
+   "de": "Nudel",
+   "article": "die",
+   "plural": "Nudeln"
+  },
+  {
+   "id": "p71-12",
+   "pos": "noun",
+   "page": 71,
+   "cs": "hranolky",
+   "de": "Pommes",
+   "article": "die",
+   "only": "pl"
+  },
+  {
+   "id": "p71-13",
+   "pos": "noun",
+   "page": 71,
+   "cs": "kaše, pyré",
+   "de": "Püree",
+   "article": "das",
+   "plural": "Pürees"
+  },
+  {
+   "id": "p71-14",
+   "pos": "noun",
+   "page": 71,
+   "cs": "rýže",
+   "de": "Reis",
+   "article": "der",
+   "only": "sg"
+  },
+  {
+   "id": "p71-15",
+   "pos": "noun",
+   "page": 71,
+   "cs": "rizoto",
+   "de": "Risotto",
+   "article": "der/das",
+   "plural": "Risottos"
+  },
+  {
+   "id": "p71-16",
+   "pos": "noun",
+   "page": 71,
+   "cs": "salát",
+   "de": "Salat",
+   "article": "der",
+   "plural": "Salate"
+  },
+  {
+   "id": "p71-17",
+   "pos": "noun",
+   "page": 71,
+   "cs": "řízek",
+   "de": "Schnitzel",
+   "article": "das",
+   "plural": "Schnitzel"
+  },
+  {
+   "id": "p71-18",
+   "pos": "noun",
+   "page": 71,
+   "cs": "špenát",
+   "de": "Spinat",
+   "article": "der",
+   "only": "sg"
+  },
+  {
+   "id": "p71-19",
+   "pos": "noun",
+   "page": 71,
+   "cs": "polévka",
+   "de": "Suppe",
+   "article": "die",
+   "plural": "Suppen"
+  },
+  {
+   "id": "p71-20",
+   "pos": "noun",
+   "page": 71,
+   "cs": "rajská omáčka",
+   "de": "Tomatensoße",
+   "article": "die",
+   "plural": "Tomatensoßen"
+  },
+  {
+   "id": "p71-21",
+   "pos": "adj",
+   "page": 71,
+   "cs": "vegetariánský",
+   "de": "vegetarisch"
+  },
+  {
+   "id": "p71-22",
+   "pos": "noun",
+   "page": 71,
+   "cs": "párek",
+   "de": "Würstchen",
+   "article": "das",
+   "plural": "Würstchen"
+  }
+ ]
+}

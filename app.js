@@ -24,8 +24,9 @@ const MODES = {
 // Psaní je na učení účinnější, ale na startu je to zeď. Výchozí je proto
 // výběr z možností a psaní se zapíná v nastavení na úvodní obrazovce.
 function inputKind(mode, it) {
-  // Skládání otázky ze slov má vlastní ovládání, ostatní gramatika je výběr.
-  if (isDrill(mode)) return it && drillOf(it).kind === 'order' ? 'order' : 'choice';
+  // Gramatika si způsob odpovědi nese v datech: skládání ze slov (order),
+  // psaní tvaru slovesa (text), jinak výběr. Nastavení psaní se jí netýká.
+  if (isDrill(mode)) return (it && drillOf(it).kind) || 'choice';
   if (mode === 'article') return 'article';
   if (mode === 'recognize') return 'choice';
   return state.settings.typing ? 'text' : 'choice';
@@ -293,6 +294,14 @@ function judge(given, target) {
   const tol = strip(alts[0]).length > 6 ? 2 : 1;
   if (alts.some(a => levenshtein(deumlaut(given), deumlaut(a)) <= tol)) return 'near';
   return 'no';
+}
+
+// Psaný tvar slovesa. Překlep se tu neodpouští: „habst" je od „hast" jedno
+// písmeno a je to přesně ta chyba, na kterou se otázka ptá. Zápis bez
+// přehlásky (moechte, heisst) projde s upozorněním.
+function textVerdict(d, given) {
+  const v = judge(given, [d.answer]);
+  return v === 'near' ? 'no' : v;
 }
 
 /* ---------- načtení dat ---------- */
@@ -686,7 +695,7 @@ function renderCard() {
     $('prompt').textContent = d.prompt;
     $('prompt').classList.toggle('long', d.prompt.length > 24);
     $('hint').textContent = d.hint || '';
-    kind === 'order' ? openOrder(d) : openChoice(it);
+    kind === 'order' ? openOrder(d) : kind === 'text' ? openText('jen tvar slovesa') : openChoice(it);
   } else if (it.mode === 'recall') {
     $('prompt').textContent = c.cs;
     // Nápovědu ukazuj jen u psaní. U výběru by zúžila možnosti na jednu.
@@ -758,6 +767,19 @@ function openText(placeholder) {
   inp.placeholder = placeholder;
   inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); onCheck(); } };
   setTimeout(() => inp.focus(), 40);
+}
+
+// Česká klávesnice přehlásky schovává pod dlouhý stisk. Tlačítko vloží znak
+// na místo kurzoru a pole o kurzor nepřijde (jinak by se zavřela klávesnice).
+for (const b of document.querySelectorAll('.umlaut')) {
+  b.onpointerdown = e => e.preventDefault();
+  b.onmousedown = e => e.preventDefault();
+  b.onclick = () => {
+    if (session.answered) return;
+    const inp = $('input');
+    inp.setRangeText(b.textContent, inp.selectionStart, inp.selectionEnd, 'end');
+    inp.focus();
+  };
 }
 
 function openChoice(it) {
@@ -910,8 +932,10 @@ function onCheck() {
   // U výběru je odpověď jedna z nabídnutých, takže stačí rovnost. U psaní
   // rozhoduje judge, který uzná i člen navíc, zápis bez přehlásky a překlep.
   const verdict = kind === 'choice'
-    ? (strip(given) === strip(targetFor(it)) ? 'ok' : 'no')
+    // Přesně, i s velikostí písmen: u vykání se vybírá mezi „Sie" a „sie".
+    ? (String(given) === String(targetFor(it)) ? 'ok' : 'no')
     : kind === 'order' ? orderVerdict(drillOf(it), session.built.map(t => t.w))
+    : isDrill(it.mode) ? textVerdict(drillOf(it), given)
     : judge(given, acceptedFor(it));
 
   const correct = verdict === 'ok' || verdict === 'umlaut';
@@ -1005,7 +1029,7 @@ function endSession() {
         if (isDrill(m.mode)) {
           const d = c.drills.find(x => 'd:' + x.id === m.mode);
           return `<div class="m"><b>${esc(drillFull(d))}</b>
-                  <span>· vybral jsi „${esc(m.given)}"</span></div>`;
+                  <span>· ${d.kind === 'text' ? 'napsal' : 'vybral'} jsi „${esc(m.given)}"</span></div>`;
         }
         return `<div class="m"><b>${esc(c.article ? c.article + ' ' : '')}${esc(c.de)}</b>${
                   c.plural ? ` <span>/ die ${esc(c.plural)}</span>` : ''}

@@ -1,0 +1,92 @@
+{
+ "id": "barvy",
+ "name": "Barvy",
+ "area": "other",
+ "topic": "rot, blau, gelb …",
+ "source": "Lekce 5, strany 63–64",
+ "cards": [
+  {
+   "id": "p64-07",
+   "pos": "adj",
+   "page": 64,
+   "cs": "červený",
+   "de": "rot"
+  },
+  {
+   "id": "p64-01",
+   "pos": "adj",
+   "page": 64,
+   "cs": "modrý",
+   "de": "blau"
+  },
+  {
+   "id": "p64-02",
+   "pos": "adj",
+   "page": 64,
+   "cs": "žlutý",
+   "de": "gelb"
+  },
+  {
+   "id": "p64-03",
+   "pos": "adj",
+   "page": 64,
+   "cs": "zelený",
+   "de": "grün"
+  },
+  {
+   "id": "p64-04",
+   "pos": "adj",
+   "page": 64,
+   "cs": "oranžový",
+   "de": "orange"
+  },
+  {
+   "id": "p63-01",
+   "pos": "adj",
+   "page": 63,
+   "cs": "hnědý",
+   "de": "braun"
+  },
+  {
+   "id": "p64-09",
+   "pos": "adj",
+   "page": 64,
+   "cs": "černý",
+   "de": "schwarz"
+  },
+  {
+   "id": "p64-11",
+   "pos": "adj",
+   "page": 64,
+   "cs": "bílý",
+   "de": "weiß"
+  },
+  {
+   "id": "p63-07",
+   "pos": "adj",
+   "page": 63,
+   "cs": "šedý",
+   "de": "grau"
+  },
+  {
+   "id": "p64-06",
+   "pos": "adj",
+   "page": 64,
+   "cs": "růžový",
+   "de": "pink"
+  },
+  {
+   "id": "p64-10",
+   "pos": "adj",
+   "page": 64,
+   "cs": "tyrkysový",
+   "de": "türkis"
+  },
+  {
+   "id": "barva-lila",
+   "pos": "adj",
+   "cs": "fialový",
+   "de": "lila"
+  }
+ ]
+}

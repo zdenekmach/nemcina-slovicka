@@ -1,6 +1,18 @@
 {
  "groups": [
   {
+   "id": "lekce-6",
+   "area": "vocab",
+   "name": "Lekce 6",
+   "topic": "strany 70–77 · jídlo a pití"
+  },
+  {
+   "id": "lekce-5",
+   "area": "vocab",
+   "name": "Lekce 5",
+   "topic": "strany 60–67 · školní pomůcky"
+  },
+  {
    "id": "lekce-4",
    "area": "vocab",
    "name": "Lekce 4",
@@ -53,6 +65,24 @@
    "area": "grammar",
    "name": "Zápor, spojky, předložky",
    "topic": "nicht, kein, und, aber, in, aus …"
+  },
+  {
+   "id": "g-dopln",
+   "area": "grammar",
+   "name": "Doplň sloveso",
+   "topic": "piš správný tvar do věty"
+  },
+  {
+   "id": "g-vykani",
+   "area": "grammar",
+   "name": "Vykání",
+   "topic": "Sie, du, ihr"
+  },
+  {
+   "id": "g-rozhovory",
+   "area": "grammar",
+   "name": "Rozhovory",
+   "topic": "o sobě, škola, jídelna"
   }
  ],
  "decks": [
@@ -156,6 +186,60 @@
    "file": "l4-51-52.json"
   },
   {
+   "id": "l5-60-62",
+   "name": "Strany 60–62",
+   "topic": "školní pomůcky",
+   "area": "vocab",
+   "group": "lekce-5",
+   "lesson": "5",
+   "file": "l5-60-62.json"
+  },
+  {
+   "id": "l5-63-64",
+   "name": "Strany 63–64",
+   "topic": "ztráty a nálezy",
+   "area": "vocab",
+   "group": "lekce-5",
+   "lesson": "5",
+   "file": "l5-63-64.json"
+  },
+  {
+   "id": "l5-65-67",
+   "name": "Strany 65–67",
+   "topic": "jací jsou učitelé",
+   "area": "vocab",
+   "group": "lekce-5",
+   "lesson": "5",
+   "file": "l5-65-67.json"
+  },
+  {
+   "id": "l6-70-71",
+   "name": "Strany 70–71",
+   "topic": "hlad a jídlo",
+   "area": "vocab",
+   "group": "lekce-6",
+   "lesson": "6",
+   "file": "l6-70-71.json"
+  },
+  {
+   "id": "l6-72-75",
+   "name": "Strany 72–75",
+   "topic": "ve školní jídelně",
+   "area": "vocab",
+   "group": "lekce-6",
+   "lesson": "6",
+   "file": "l6-72-75.json"
+  },
+  {
+   "id": "l6-76-77",
+   "name": "Strany 76–77",
+   "topic": "nápoje a svačiny",
+   "area": "vocab",
+   "group": "lekce-6",
+   "lesson": "6",
+   "file": "l6-76-77.json"
+  },
+  {
    "id": "g-slovesa-1",
    "name": "Slovesa z tabulky",
    "topic": "wohnen, kommen, heißen, sein",
@@ -245,8 +329,8 @@
   },
   {
    "id": "g-er-sie",
-   "name": "er, sie, sie",
-   "topic": "on, ona, oni",
+   "name": "er, sie, es, sie",
+   "topic": "on, ona, ono, oni",
    "area": "grammar",
    "group": "g-zajmena",
    "file": "g-er-sie.json"
@@ -262,7 +346,7 @@
   {
    "id": "g-ci",
    "name": "Čí to je",
-   "topic": "mein, dein, Jans, Lenas",
+   "topic": "mein, dein, Jans, von Jan",
    "area": "grammar",
    "group": "g-zajmena",
    "file": "g-ci.json"
@@ -300,11 +384,144 @@
    "file": "g-predlozky.json"
   },
   {
+   "id": "g-mnozne",
+   "name": "Množné číslo",
+   "topic": "Heft – Hefte",
+   "area": "grammar",
+   "group": "g-clen",
+   "file": "g-mnozne.json"
+  },
+  {
+   "id": "g-jidlo-4",
+   "name": "4. pád u jídla",
+   "topic": "möchten, es gibt",
+   "area": "grammar",
+   "group": "g-clen",
+   "file": "g-jidlo-4.json"
+  },
+  {
+   "id": "g-casto",
+   "name": "Jak často, kdy",
+   "topic": "immer, nie · zuerst, dann",
+   "area": "grammar",
+   "group": "g-mala-slova",
+   "file": "g-casto.json"
+  },
+  {
+   "id": "g-dopln-6",
+   "name": "Lekce 6",
+   "topic": "essen, nehmen, möchten",
+   "area": "grammar",
+   "group": "g-dopln",
+   "file": "g-dopln-6.json"
+  },
+  {
+   "id": "g-dopln-5",
+   "name": "Lekce 5",
+   "topic": "brauchen, suchen",
+   "area": "grammar",
+   "group": "g-dopln",
+   "file": "g-dopln-5.json"
+  },
+  {
+   "id": "g-dopln-34",
+   "name": "Lekce 3 a 4",
+   "topic": "sprechen, haben, üben",
+   "area": "grammar",
+   "group": "g-dopln",
+   "file": "g-dopln-34.json"
+  },
+  {
+   "id": "g-dopln-2",
+   "name": "Lekce 2",
+   "topic": "spielen, finden, mögen",
+   "area": "grammar",
+   "group": "g-dopln",
+   "file": "g-dopln-2.json"
+  },
+  {
+   "id": "g-dopln-1",
+   "name": "Lekce 1",
+   "topic": "sein, heißen, wohnen",
+   "area": "grammar",
+   "group": "g-dopln",
+   "file": "g-dopln-1.json"
+  },
+  {
+   "id": "g-vykani-1",
+   "name": "Sie, du, nebo ihr",
+   "topic": "doplň zájmeno",
+   "area": "grammar",
+   "group": "g-vykani",
+   "file": "g-vykani-1.json"
+  },
+  {
+   "id": "g-vykani-2",
+   "name": "Co řekneš",
+   "topic": "učiteli, kamarádovi",
+   "area": "grammar",
+   "group": "g-vykani",
+   "file": "g-vykani-2.json"
+  },
+  {
+   "id": "g-vykani-3",
+   "name": "Z tykání na vykání",
+   "topic": "napiš sloveso",
+   "area": "grammar",
+   "group": "g-vykani",
+   "file": "g-vykani-3.json"
+  },
+  {
+   "id": "g-roz-udaje",
+   "name": "Osobní údaje",
+   "topic": "adresa, číslo, jazyky",
+   "area": "grammar",
+   "group": "g-rozhovory",
+   "file": "g-roz-udaje.json"
+  },
+  {
+   "id": "g-roz-skola",
+   "name": "Škola",
+   "topic": "rozvrh, učitelé, pomůcky",
+   "area": "grammar",
+   "group": "g-rozhovory",
+   "file": "g-roz-skola.json"
+  },
+  {
+   "id": "g-roz-jidelna",
+   "name": "V jídelně",
+   "topic": "objednat, cena, chuť",
+   "area": "grammar",
+   "group": "g-rozhovory",
+   "file": "g-roz-jidelna.json"
+  },
+  {
    "id": "cisla",
    "name": "Čísla 0–2000",
-   "topic": "null … zweitausend",
+   "topic": "0–20, desítky, stovky",
    "area": "other",
    "file": "cisla.json"
+  },
+  {
+   "id": "cisla-22-99",
+   "name": "Čísla 22–99",
+   "topic": "zweiundzwanzig …",
+   "area": "other",
+   "file": "cisla-22-99.json"
+  },
+  {
+   "id": "barvy",
+   "name": "Barvy",
+   "topic": "rot, blau, gelb …",
+   "area": "other",
+   "file": "barvy.json"
+  },
+  {
+   "id": "barvy-vety",
+   "name": "Barvy ve větě",
+   "topic": "Die Banane ist gelb.",
+   "area": "other",
+   "file": "barvy-vety.json"
   },
   {
    "id": "dny",

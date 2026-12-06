@@ -1,0 +1,227 @@
+{
+ "id": "g-roz-udaje",
+ "area": "grammar",
+ "group": "g-rozhovory",
+ "name": "Osobní údaje",
+ "topic": "adresa, číslo, jazyky",
+ "source": "Obsah učebnice, sloupec „Naučíme se“",
+ "unit": "Otázky",
+ "cards": [
+  {
+   "id": "qa-01",
+   "pos": "qa",
+   "cs": "Jaké je tvoje číslo na mobil?",
+   "de": "Wie ist deine Handynummer?",
+   "example_de": "Meine Handynummer ist 030/28 47 912.",
+   "example_cs": "Moje číslo na mobil je 030/28 47 912.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wie ist deine Handynummer?",
+     "hint": "Jaké je tvoje číslo na mobil?",
+     "answer": "Meine Handynummer ist 030/28 47 912.",
+     "choices": [
+      "Mein Handynummer ist 030/28 47 912.",
+      "Deine Handynummer ist 030/28 47 912.",
+      "Ich bin 12 Jahre alt."
+     ],
+     "explain": "Moje číslo na mobil je 030/28 47 912."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Meine Handynummer ist 030/28 47 912.",
+     "hint": "Moje číslo na mobil je 030/28 47 912.",
+     "answer": "Wie ist deine Handynummer?",
+     "choices": [
+      "Wie ist deine Adresse?",
+      "Wie heißt du?",
+      "Wie alt bist du?"
+     ],
+     "explain": "Jaké je tvoje číslo na mobil?"
+    }
+   ]
+  },
+  {
+   "id": "qa-02",
+   "pos": "qa",
+   "cs": "Jaká je tvoje adresa?",
+   "de": "Wie ist deine Adresse?",
+   "example_de": "Meine Adresse ist Schulstraße 12, Frankfurt.",
+   "example_cs": "Moje adresa je Schulstraße 12, Frankfurt.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wie ist deine Adresse?",
+     "hint": "Jaká je tvoje adresa?",
+     "answer": "Meine Adresse ist Schulstraße 12, Frankfurt.",
+     "choices": [
+      "Mein Adresse ist Schulstraße 12, Frankfurt.",
+      "Ich komme aus Frankfurt.",
+      "Deine Adresse ist Schulstraße 12, Frankfurt."
+     ],
+     "explain": "Moje adresa je Schulstraße 12, Frankfurt."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Meine Adresse ist Schulstraße 12, Frankfurt.",
+     "hint": "Moje adresa je Schulstraße 12, Frankfurt.",
+     "answer": "Wie ist deine Adresse?",
+     "choices": [
+      "Wie ist deine Handynummer?",
+      "Woher kommst du?",
+      "Wie heißt deine Schule?"
+     ],
+     "explain": "Jaká je tvoje adresa?"
+    }
+   ]
+  },
+  {
+   "id": "qa-03",
+   "pos": "qa",
+   "cs": "Jaké je tvoje PSČ?",
+   "de": "Wie ist deine Postleitzahl?",
+   "example_de": "Meine Postleitzahl ist 60311.",
+   "example_cs": "Moje PSČ je 60311.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wie ist deine Postleitzahl?",
+     "hint": "Jaké je tvoje PSČ?",
+     "answer": "Meine Postleitzahl ist 60311.",
+     "choices": [
+      "Mein Postleitzahl ist 60311.",
+      "Meine Postleitzahl bin 60311.",
+      "Ich wohne in Frankfurt."
+     ],
+     "explain": "Moje PSČ je 60311."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Meine Postleitzahl ist 60311.",
+     "hint": "Moje PSČ je 60311.",
+     "answer": "Wie ist deine Postleitzahl?",
+     "choices": [
+      "Wie ist deine Hausnummer?",
+      "Wie alt bist du?",
+      "Wo wohnst du?"
+     ],
+     "explain": "Jaké je tvoje PSČ?"
+    }
+   ]
+  },
+  {
+   "id": "qa-04",
+   "pos": "qa",
+   "cs": "Jaká je tvoje e-mailová adresa?",
+   "de": "Wie ist deine E-Mail-Adresse?",
+   "example_de": "Meine E-Mail-Adresse ist die-lena@du-da-de.net.",
+   "example_cs": "Moje e-mailová adresa je die-lena@du-da-de.net.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Wie ist deine E-Mail-Adresse?",
+     "hint": "Jaká je tvoje e-mailová adresa?",
+     "answer": "Meine E-Mail-Adresse ist die-lena@du-da-de.net.",
+     "choices": [
+      "Mein E-Mail-Adresse ist die-lena@du-da-de.net.",
+      "Ich schreibe eine E-Mail.",
+      "Meine Adresse ist Schulstraße 12."
+     ],
+     "explain": "Moje e-mailová adresa je die-lena@du-da-de.net."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Meine E-Mail-Adresse ist die-lena@du-da-de.net.",
+     "hint": "Moje e-mailová adresa je die-lena@du-da-de.net.",
+     "answer": "Wie ist deine E-Mail-Adresse?",
+     "choices": [
+      "Wie ist deine Handynummer?",
+      "Schreibst du eine E-Mail?",
+      "Wie heißt du?"
+     ],
+     "explain": "Jaká je tvoje e-mailová adresa?"
+    }
+   ]
+  },
+  {
+   "id": "qa-05",
+   "pos": "qa",
+   "cs": "Jakými jazyky mluvíš?",
+   "de": "Welche Sprachen sprichst du?",
+   "example_de": "Ich spreche Tschechisch und Englisch.",
+   "example_cs": "Mluvím česky a anglicky.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Welche Sprachen sprichst du?",
+     "hint": "Jakými jazyky mluvíš?",
+     "answer": "Ich spreche Tschechisch und Englisch.",
+     "choices": [
+      "Ich sprichst Tschechisch und Englisch.",
+      "Ich komme aus Tschechien.",
+      "Er spricht Tschechisch und Englisch."
+     ],
+     "explain": "Mluvím česky a anglicky."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Ich spreche Tschechisch und Englisch.",
+     "hint": "Mluvím česky a anglicky.",
+     "answer": "Welche Sprachen sprichst du?",
+     "choices": [
+      "Woher kommst du?",
+      "Welche Sprachen spricht er?",
+      "Was hörst du gern?"
+     ],
+     "explain": "Jakými jazyky mluvíš?"
+    }
+   ]
+  },
+  {
+   "id": "qa-06",
+   "pos": "qa",
+   "cs": "Jaký je tvůj koníček?",
+   "de": "Was ist dein Hobby?",
+   "example_de": "Mein Hobby ist Schach.",
+   "example_cs": "Můj koníček jsou šachy.",
+   "drills": [
+    {
+     "id": "a",
+     "label": "Vyber odpověď",
+     "prompt": "Was ist dein Hobby?",
+     "hint": "Jaký je tvůj koníček?",
+     "answer": "Mein Hobby ist Schach.",
+     "choices": [
+      "Meine Hobby ist Schach.",
+      "Dein Hobby ist Schach.",
+      "Ich bin Schach."
+     ],
+     "explain": "Můj koníček jsou šachy."
+    },
+    {
+     "id": "q",
+     "label": "Na co je to odpověď?",
+     "prompt": "Mein Hobby ist Schach.",
+     "hint": "Můj koníček jsou šachy.",
+     "answer": "Was ist dein Hobby?",
+     "choices": [
+      "Wie ist dein Name?",
+      "Wo spielst du Schach?",
+      "Wie heißt dein Freund?"
+     ],
+     "explain": "Jaký je tvůj koníček?"
+    }
+   ]
+  }
+ ]
+}

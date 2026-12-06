@@ -1,0 +1,275 @@
+{
+ "id": "g-jidlo-4",
+ "area": "grammar",
+ "group": "g-clen",
+ "name": "4. pád u jídla",
+ "topic": "möchten, es gibt",
+ "source": "Obsah učebnice a Grammatikübersicht (fotky 2026-12-06)",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "ak-01",
+   "pos": "sentence",
+   "cs": "Chtěl bych jablečný džus.",
+   "de": "Ich möchte einen Apfelsaft.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Ich möchte ___ Apfelsaft.",
+     "hint": "Chtěl bych jablečný džus.",
+     "answer": "einen",
+     "choices": [
+      "ein",
+      "eine"
+     ],
+     "full": "Ich möchte einen Apfelsaft.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-02",
+   "pos": "sentence",
+   "cs": "Chtěl bych polévku.",
+   "de": "Ich möchte eine Suppe.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Ich möchte ___ Suppe.",
+     "hint": "Chtěl bych polévku.",
+     "answer": "eine",
+     "choices": [
+      "ein",
+      "einen"
+     ],
+     "full": "Ich möchte eine Suppe.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-03",
+   "pos": "sentence",
+   "cs": "Chceš řízek?",
+   "de": "Möchtest du ein Schnitzel?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Möchtest du ___ Schnitzel?",
+     "hint": "Chceš řízek?",
+     "answer": "ein",
+     "choices": [
+      "eine",
+      "einen"
+     ],
+     "full": "Möchtest du ein Schnitzel?",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-04",
+   "pos": "sentence",
+   "cs": "Lena si dá salát.",
+   "de": "Lena nimmt einen Salat.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Lena nimmt ___ Salat.",
+     "hint": "Lena si dá salát.",
+     "answer": "einen",
+     "choices": [
+      "ein",
+      "eine"
+     ],
+     "full": "Lena nimmt einen Salat.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-05",
+   "pos": "sentence",
+   "cs": "Jan si vezme banán.",
+   "de": "Jan nimmt eine Banane.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Jan nimmt ___ Banane.",
+     "hint": "Jan si vezme banán.",
+     "answer": "eine",
+     "choices": [
+      "ein",
+      "einen"
+     ],
+     "full": "Jan nimmt eine Banane.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-06",
+   "pos": "sentence",
+   "cs": "Dám si müsli.",
+   "de": "Ich nehme ein Müsli.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Ich nehme ___ Müsli.",
+     "hint": "Dám si müsli.",
+     "answer": "ein",
+     "choices": [
+      "eine",
+      "einen"
+     ],
+     "full": "Ich nehme ein Müsli.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-07",
+   "pos": "sentence",
+   "cs": "Dnes je eintopf.",
+   "de": "Heute gibt es einen Eintopf.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Heute gibt es ___ Eintopf.",
+     "hint": "Dnes je eintopf.",
+     "answer": "einen",
+     "choices": [
+      "ein",
+      "eine"
+     ],
+     "full": "Heute gibt es einen Eintopf.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-08",
+   "pos": "sentence",
+   "cs": "Je tu restaurace.",
+   "de": "Hier gibt es ein Restaurant.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Hier gibt es ___ Restaurant.",
+     "hint": "Je tu restaurace.",
+     "answer": "ein",
+     "choices": [
+      "eine",
+      "einen"
+     ],
+     "full": "Hier gibt es ein Restaurant.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-09",
+   "pos": "sentence",
+   "cs": "Je tu školní jídelna.",
+   "de": "Hier gibt es eine Mensa.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Hier gibt es ___ Mensa.",
+     "hint": "Je tu školní jídelna.",
+     "answer": "eine",
+     "choices": [
+      "ein",
+      "einen"
+     ],
+     "full": "Hier gibt es eine Mensa.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-10",
+   "pos": "sentence",
+   "cs": "Dnes není ryba.",
+   "de": "Heute gibt es keinen Fisch.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Heute gibt es ___ Fisch.",
+     "hint": "Dnes není ryba.",
+     "answer": "keinen",
+     "choices": [
+      "kein",
+      "keine"
+     ],
+     "full": "Heute gibt es keinen Fisch.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-11",
+   "pos": "sentence",
+   "cs": "Dnes není pizza.",
+   "de": "Heute gibt es keine Pizza.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Heute gibt es ___ Pizza.",
+     "hint": "Dnes není pizza.",
+     "answer": "keine",
+     "choices": [
+      "kein",
+      "keinen"
+     ],
+     "full": "Heute gibt es keine Pizza.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  },
+  {
+   "id": "ak-12",
+   "pos": "sentence",
+   "cs": "Nechci maso.",
+   "de": "Ich möchte kein Fleisch.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň člen",
+     "prompt": "Ich möchte ___ Fleisch.",
+     "hint": "Nechci maso.",
+     "answer": "kein",
+     "choices": [
+      "keine",
+      "keinen"
+     ],
+     "full": "Ich möchte kein Fleisch.",
+     "explain": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+    }
+   ],
+   "note": "Po möchten, nehmen a es gibt je 4. pád. Mění se jen mužský rod: einen, keinen. Jinak eine/ein, keine/kein."
+  }
+ ]
+}

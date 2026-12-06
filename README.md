@@ -24,8 +24,8 @@ stránka si sama vyzkouší, co prohlížeč umí, a řekne, co s tím.
 ## Co to umí
 
 Obsah je rozdělený do tří oblastí: **slovní zásoba** po lekcích učebnice,
-**gramatika** (časování sloves a otázky s odpověďmi) a **ostatní** (čísla
-do dvaceti, dny v týdnu, země).
+**gramatika** (slovesa, slovosled, člen, zájmena, vykání, rozhovory)
+a **ostatní** (čísla, barvy, dny v týdnu, země).
 
 Dva režimy, odlišené barvou. **Zelená je učení, modrá zkoušení.**
 
@@ -43,6 +43,9 @@ V gramatice se doplňuje tvar slovesa do věty (*Woher ___ du?*) a přiřazuje
 odpověď k otázce. Špatné možnosti tam nejsou náhodné slova, ale typické chyby:
 jiná osoba, jiná koncovka, chybějící člen u země. V učícím režimu má sloveso
 tabulku časování a pravidlo koncovek.
+
+V tématu **Doplň sloveso** se tvar píše na klávesnici: *Du (haben) ___ ein Heft.*
+Uzná se jen přesný tvar, překlep se tu neodpouští.
 
 Opakování jede na Leitnerových krabičkách, pět přihrádek s odstupy 0, 1, 3, 7
 a 16 dní. Správná odpověď posune slovo o přihrádku dál, chyba ho vrátí na

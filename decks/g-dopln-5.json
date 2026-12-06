@@ -1,0 +1,866 @@
+{
+ "id": "g-dopln-5",
+ "area": "grammar",
+ "group": "g-dopln",
+ "name": "Lekce 5",
+ "topic": "brauchen, suchen",
+ "source": "Slovesa a slova ze slovníčku",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "ds-01",
+   "pos": "sentence",
+   "cs": "Co dnes potřebuješ?",
+   "de": "Was brauchst du heute?",
+   "note": "brauchen · du brauchst",
+   "table": [
+    [
+     "ich",
+     "brauche"
+    ],
+    [
+     "du",
+     "brauchst"
+    ],
+    [
+     "er/sie/man",
+     "braucht"
+    ],
+    [
+     "wir",
+     "brauchen"
+    ],
+    [
+     "ihr",
+     "braucht"
+    ],
+    [
+     "sie (oni)",
+     "brauchen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "brauchen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (brauchen) ___ du heute?",
+     "hint": "Co dnes potřebuješ?",
+     "answer": "brauchst",
+     "full": "Was brauchst du heute?",
+     "explain": "ich brauche · du brauchst · er/sie/man braucht · wir brauchen · ihr braucht · sie (oni) brauchen"
+    }
+   ]
+  },
+  {
+   "id": "ds-02",
+   "pos": "sentence",
+   "cs": "Potřebuju pravítko na matiku.",
+   "de": "Ich brauche ein Lineal für Mathe.",
+   "note": "brauchen · ich brauche",
+   "table": [
+    [
+     "ich",
+     "brauche"
+    ],
+    [
+     "du",
+     "brauchst"
+    ],
+    [
+     "er/sie/man",
+     "braucht"
+    ],
+    [
+     "wir",
+     "brauchen"
+    ],
+    [
+     "ihr",
+     "braucht"
+    ],
+    [
+     "sie (oni)",
+     "brauchen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "brauchen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (brauchen) ___ ein Lineal für Mathe.",
+     "hint": "Potřebuju pravítko na matiku.",
+     "answer": "brauche",
+     "full": "Ich brauche ein Lineal für Mathe.",
+     "explain": "ich brauche · du brauchst · er/sie/man braucht · wir brauchen · ihr braucht · sie (oni) brauchen"
+    }
+   ]
+  },
+  {
+   "id": "ds-03",
+   "pos": "sentence",
+   "cs": "Jan potřebuje tužku.",
+   "de": "Jan braucht einen Bleistift.",
+   "note": "brauchen · er/sie/man braucht",
+   "table": [
+    [
+     "ich",
+     "brauche"
+    ],
+    [
+     "du",
+     "brauchst"
+    ],
+    [
+     "er/sie/man",
+     "braucht"
+    ],
+    [
+     "wir",
+     "brauchen"
+    ],
+    [
+     "ihr",
+     "braucht"
+    ],
+    [
+     "sie (oni)",
+     "brauchen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "brauchen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Jan (brauchen) ___ einen Bleistift.",
+     "hint": "Jan potřebuje tužku.",
+     "answer": "braucht",
+     "full": "Jan braucht einen Bleistift.",
+     "explain": "ich brauche · du brauchst · er/sie/man braucht · wir brauchen · ihr braucht · sie (oni) brauchen"
+    }
+   ]
+  },
+  {
+   "id": "ds-04",
+   "pos": "sentence",
+   "cs": "Hledám svůj penál.",
+   "de": "Ich suche mein Mäppchen.",
+   "note": "suchen · ich suche",
+   "table": [
+    [
+     "ich",
+     "suche"
+    ],
+    [
+     "du",
+     "suchst"
+    ],
+    [
+     "er/sie/man",
+     "sucht"
+    ],
+    [
+     "wir",
+     "suchen"
+    ],
+    [
+     "ihr",
+     "sucht"
+    ],
+    [
+     "sie (oni)",
+     "suchen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "suchen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (suchen) ___ mein Mäppchen.",
+     "hint": "Hledám svůj penál.",
+     "answer": "suche",
+     "full": "Ich suche mein Mäppchen.",
+     "explain": "ich suche · du suchst · er/sie/man sucht · wir suchen · ihr sucht · sie (oni) suchen"
+    }
+   ]
+  },
+  {
+   "id": "ds-05",
+   "pos": "sentence",
+   "cs": "Alicia hledá nůžky.",
+   "de": "Alicia sucht die Schere.",
+   "note": "suchen · er/sie/man sucht",
+   "table": [
+    [
+     "ich",
+     "suche"
+    ],
+    [
+     "du",
+     "suchst"
+    ],
+    [
+     "er/sie/man",
+     "sucht"
+    ],
+    [
+     "wir",
+     "suchen"
+    ],
+    [
+     "ihr",
+     "sucht"
+    ],
+    [
+     "sie (oni)",
+     "suchen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "suchen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Alicia (suchen) ___ die Schere.",
+     "hint": "Alicia hledá nůžky.",
+     "answer": "sucht",
+     "full": "Alicia sucht die Schere.",
+     "explain": "ich suche · du suchst · er/sie/man sucht · wir suchen · ihr sucht · sie (oni) suchen"
+    }
+   ]
+  },
+  {
+   "id": "ds-06",
+   "pos": "sentence",
+   "cs": "Co hledáte?",
+   "de": "Was sucht ihr?",
+   "note": "suchen · ihr sucht",
+   "table": [
+    [
+     "ich",
+     "suche"
+    ],
+    [
+     "du",
+     "suchst"
+    ],
+    [
+     "er/sie/man",
+     "sucht"
+    ],
+    [
+     "wir",
+     "suchen"
+    ],
+    [
+     "ihr",
+     "sucht"
+    ],
+    [
+     "sie (oni)",
+     "suchen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "suchen-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (suchen) ___ ihr?",
+     "hint": "Co hledáte?",
+     "answer": "sucht",
+     "full": "Was sucht ihr?",
+     "explain": "ich suche · du suchst · er/sie/man sucht · wir suchen · ihr sucht · sie (oni) suchen"
+    }
+   ]
+  },
+  {
+   "id": "ds-07",
+   "pos": "sentence",
+   "cs": "Školník jde pro krabici s nálezy.",
+   "de": "Der Hausmeister holt die Fundkiste.",
+   "note": "holen · er/sie/man holt",
+   "table": [
+    [
+     "ich",
+     "hole"
+    ],
+    [
+     "du",
+     "holst"
+    ],
+    [
+     "er/sie/man",
+     "holt"
+    ],
+    [
+     "wir",
+     "holen"
+    ],
+    [
+     "ihr",
+     "holt"
+    ],
+    [
+     "sie (oni)",
+     "holen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "holen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Der Hausmeister (holen) ___ die Fundkiste.",
+     "hint": "Školník jde pro krabici s nálezy.",
+     "answer": "holt",
+     "full": "Der Hausmeister holt die Fundkiste.",
+     "explain": "ich hole · du holst · er/sie/man holt · wir holen · ihr holt · sie (oni) holen"
+    }
+   ]
+  },
+  {
+   "id": "ds-08",
+   "pos": "sentence",
+   "cs": "Vyzvedáváme knihy.",
+   "de": "Wir holen die Bücher.",
+   "note": "holen · wir holen",
+   "table": [
+    [
+     "ich",
+     "hole"
+    ],
+    [
+     "du",
+     "holst"
+    ],
+    [
+     "er/sie/man",
+     "holt"
+    ],
+    [
+     "wir",
+     "holen"
+    ],
+    [
+     "ihr",
+     "holt"
+    ],
+    [
+     "sie (oni)",
+     "holen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "holen-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (holen) ___ die Bücher.",
+     "hint": "Vyzvedáváme knihy.",
+     "answer": "holen",
+     "full": "Wir holen die Bücher.",
+     "explain": "ich hole · du holst · er/sie/man holt · wir holen · ihr holt · sie (oni) holen"
+    }
+   ]
+  },
+  {
+   "id": "ds-09",
+   "pos": "sentence",
+   "cs": "Co říkáš?",
+   "de": "Was sagst du?",
+   "note": "sagen · du sagst",
+   "table": [
+    [
+     "ich",
+     "sage"
+    ],
+    [
+     "du",
+     "sagst"
+    ],
+    [
+     "er/sie/man",
+     "sagt"
+    ],
+    [
+     "wir",
+     "sagen"
+    ],
+    [
+     "ihr",
+     "sagt"
+    ],
+    [
+     "sie (oni)",
+     "sagen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sagen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (sagen) ___ du?",
+     "hint": "Co říkáš?",
+     "answer": "sagst",
+     "full": "Was sagst du?",
+     "explain": "ich sage · du sagst · er/sie/man sagt · wir sagen · ihr sagt · sie (oni) sagen"
+    }
+   ]
+  },
+  {
+   "id": "ds-10",
+   "pos": "sentence",
+   "cs": "Paní Stegemannová vysvětluje matiku.",
+   "de": "Frau Stegemann erklärt Mathe.",
+   "note": "erklären · er/sie/man erklärt",
+   "table": [
+    [
+     "ich",
+     "erkläre"
+    ],
+    [
+     "du",
+     "erklärst"
+    ],
+    [
+     "er/sie/man",
+     "erklärt"
+    ],
+    [
+     "wir",
+     "erklären"
+    ],
+    [
+     "ihr",
+     "erklärt"
+    ],
+    [
+     "sie (oni)",
+     "erklären"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "erklären-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Frau Stegemann (erklären) ___ Mathe.",
+     "hint": "Paní Stegemannová vysvětluje matiku.",
+     "answer": "erklärt",
+     "full": "Frau Stegemann erklärt Mathe.",
+     "explain": "ich erkläre · du erklärst · er/sie/man erklärt · wir erklären · ihr erklärt · sie (oni) erklären"
+    }
+   ]
+  },
+  {
+   "id": "ds-11",
+   "pos": "sentence",
+   "cs": "Max a Tim vysvětlují tu videohru.",
+   "de": "Max und Tim erklären das Videospiel.",
+   "note": "erklären · sie (oni) erklären",
+   "table": [
+    [
+     "ich",
+     "erkläre"
+    ],
+    [
+     "du",
+     "erklärst"
+    ],
+    [
+     "er/sie/man",
+     "erklärt"
+    ],
+    [
+     "wir",
+     "erklären"
+    ],
+    [
+     "ihr",
+     "erklärt"
+    ],
+    [
+     "sie (oni)",
+     "erklären"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "erklären-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Max und Tim (erklären) ___ das Videospiel.",
+     "hint": "Max a Tim vysvětlují tu videohru.",
+     "answer": "erklären",
+     "full": "Max und Tim erklären das Videospiel.",
+     "explain": "ich erkläre · du erklärst · er/sie/man erklärt · wir erklären · ihr erklärt · sie (oni) erklären"
+    }
+   ]
+  },
+  {
+   "id": "ds-12",
+   "pos": "sentence",
+   "cs": "To nesouhlasí.",
+   "de": "Das stimmt nicht.",
+   "note": "stimmen · er/sie/man stimmt",
+   "table": [
+    [
+     "ich",
+     "stimme"
+    ],
+    [
+     "du",
+     "stimmst"
+    ],
+    [
+     "er/sie/man",
+     "stimmt"
+    ],
+    [
+     "wir",
+     "stimmen"
+    ],
+    [
+     "ihr",
+     "stimmt"
+    ],
+    [
+     "sie (oni)",
+     "stimmen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "stimmen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Das (stimmen) ___ nicht.",
+     "hint": "To nesouhlasí.",
+     "answer": "stimmt",
+     "full": "Das stimmt nicht.",
+     "explain": "ich stimme · du stimmst · er/sie/man stimmt · wir stimmen · ihr stimmt · sie (oni) stimmen"
+    }
+   ]
+  },
+  {
+   "id": "ds-13",
+   "pos": "sentence",
+   "cs": "Už zase lezeš na nervy!",
+   "de": "Du nervst schon wieder!",
+   "note": "nerven · du nervst",
+   "table": [
+    [
+     "ich",
+     "nerve"
+    ],
+    [
+     "du",
+     "nervst"
+    ],
+    [
+     "er/sie/man",
+     "nervt"
+    ],
+    [
+     "wir",
+     "nerven"
+    ],
+    [
+     "ihr",
+     "nervt"
+    ],
+    [
+     "sie (oni)",
+     "nerven"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "nerven-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Du (nerven) ___ schon wieder!",
+     "hint": "Už zase lezeš na nervy!",
+     "answer": "nervst",
+     "full": "Du nervst schon wieder!",
+     "explain": "ich nerve · du nervst · er/sie/man nervt · wir nerven · ihr nervt · sie (oni) nerven"
+    }
+   ]
+  },
+  {
+   "id": "ds-14",
+   "pos": "sentence",
+   "cs": "Máš sešit.",
+   "de": "Du hast ein Heft.",
+   "note": "haben · du hast",
+   "table": [
+    [
+     "ich",
+     "habe"
+    ],
+    [
+     "du",
+     "hast"
+    ],
+    [
+     "er/sie/man",
+     "hat"
+    ],
+    [
+     "wir",
+     "haben"
+    ],
+    [
+     "ihr",
+     "habt"
+    ],
+    [
+     "sie (oni)",
+     "haben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "haben-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Du (haben) ___ ein Heft.",
+     "hint": "Máš sešit.",
+     "answer": "hast",
+     "full": "Du hast ein Heft.",
+     "explain": "ich habe · du hast · er/sie/man hat · wir haben · ihr habt · sie (oni) haben"
+    }
+   ]
+  },
+  {
+   "id": "ds-15",
+   "pos": "sentence",
+   "cs": "Nemám hlad.",
+   "de": "Ich habe keinen Hunger.",
+   "note": "haben · ich habe",
+   "table": [
+    [
+     "ich",
+     "habe"
+    ],
+    [
+     "du",
+     "hast"
+    ],
+    [
+     "er/sie/man",
+     "hat"
+    ],
+    [
+     "wir",
+     "haben"
+    ],
+    [
+     "ihr",
+     "habt"
+    ],
+    [
+     "sie (oni)",
+     "haben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "haben-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (haben) ___ keinen Hunger.",
+     "hint": "Nemám hlad.",
+     "answer": "habe",
+     "full": "Ich habe keinen Hunger.",
+     "explain": "ich habe · du hast · er/sie/man hat · wir haben · ihr habt · sie (oni) haben"
+    }
+   ]
+  },
+  {
+   "id": "ds-16",
+   "pos": "sentence",
+   "cs": "Tabea nemá talent.",
+   "de": "Tabea hat kein Talent.",
+   "note": "haben · er/sie/man hat",
+   "table": [
+    [
+     "ich",
+     "habe"
+    ],
+    [
+     "du",
+     "hast"
+    ],
+    [
+     "er/sie/man",
+     "hat"
+    ],
+    [
+     "wir",
+     "haben"
+    ],
+    [
+     "ihr",
+     "habt"
+    ],
+    [
+     "sie (oni)",
+     "haben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "haben-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Tabea (haben) ___ kein Talent.",
+     "hint": "Tabea nemá talent.",
+     "answer": "hat",
+     "full": "Tabea hat kein Talent.",
+     "explain": "ich habe · du hast · er/sie/man hat · wir haben · ihr habt · sie (oni) haben"
+    }
+   ]
+  },
+  {
+   "id": "ds-17",
+   "pos": "sentence",
+   "cs": "Svetr je měkký.",
+   "de": "Der Pullover ist weich.",
+   "note": "sein · er/sie/man ist",
+   "table": [
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er/sie/man",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie (oni)",
+     "sind"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sein-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Der Pullover (sein) ___ weich.",
+     "hint": "Svetr je měkký.",
+     "answer": "ist",
+     "full": "Der Pullover ist weich.",
+     "explain": "ich bin · du bist · er/sie/man ist · wir sind · ihr seid · sie (oni) sind"
+    }
+   ]
+  },
+  {
+   "id": "ds-18",
+   "pos": "sentence",
+   "cs": "Sportovní boty jsou bílé.",
+   "de": "Die Turnschuhe sind weiß.",
+   "note": "sein · sie (oni) sind",
+   "table": [
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er/sie/man",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie (oni)",
+     "sind"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sein-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Die Turnschuhe (sein) ___ weiß.",
+     "hint": "Sportovní boty jsou bílé.",
+     "answer": "sind",
+     "full": "Die Turnschuhe sind weiß.",
+     "explain": "ich bin · du bist · er/sie/man ist · wir sind · ihr seid · sie (oni) sind"
+    }
+   ]
+  },
+  {
+   "id": "ds-19",
+   "pos": "sentence",
+   "cs": "Jste nefér!",
+   "de": "Ihr seid unfair!",
+   "note": "sein · ihr seid",
+   "table": [
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er/sie/man",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie (oni)",
+     "sind"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sein-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ihr (sein) ___ unfair!",
+     "hint": "Jste nefér!",
+     "answer": "seid",
+     "full": "Ihr seid unfair!",
+     "explain": "ich bin · du bist · er/sie/man ist · wir sind · ihr seid · sie (oni) sind"
+    }
+   ]
+  }
+ ]
+}

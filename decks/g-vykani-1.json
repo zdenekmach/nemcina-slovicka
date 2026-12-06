@@ -1,0 +1,241 @@
+{
+ "id": "g-vykani-1",
+ "area": "grammar",
+ "group": "g-vykani",
+ "name": "Sie, du, nebo ihr",
+ "topic": "doplň zájmeno",
+ "source": "Obsah učebnice a Grammatikübersicht (fotky 2026-12-06)",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "vz-01",
+   "pos": "sentence",
+   "cs": "Paní Großová, přijdete sem, prosím?",
+   "de": "Frau Groß, kommen Sie bitte mal?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Frau Groß, kommen ___ bitte mal?",
+     "hint": "Paní Großová, přijdete sem, prosím?",
+     "answer": "Sie",
+     "choices": [
+      "sie",
+      "du",
+      "ihr"
+     ],
+     "full": "Frau Groß, kommen Sie bitte mal?",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-02",
+   "pos": "sentence",
+   "cs": "Jane, přijdeš sem, prosím?",
+   "de": "Jan, kommst du bitte mal?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Jan, kommst ___ bitte mal?",
+     "hint": "Jane, přijdeš sem, prosím?",
+     "answer": "du",
+     "choices": [
+      "Sie",
+      "ihr",
+      "er"
+     ],
+     "full": "Jan, kommst du bitte mal?",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-03",
+   "pos": "sentence",
+   "cs": "Pane Steine, kdy máte vyučování?",
+   "de": "Herr Stein, wann haben Sie Unterricht?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Herr Stein, wann haben ___ Unterricht?",
+     "hint": "Pane Steine, kdy máte vyučování?",
+     "answer": "Sie",
+     "choices": [
+      "sie",
+      "du",
+      "ihr"
+     ],
+     "full": "Herr Stein, wann haben Sie Unterricht?",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-04",
+   "pos": "sentence",
+   "cs": "Leno a Maxi, kdy máte matiku?",
+   "de": "Lena und Max, wann habt ihr Mathe?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Lena und Max, wann habt ___ Mathe?",
+     "hint": "Leno a Maxi, kdy máte matiku?",
+     "answer": "ihr",
+     "choices": [
+      "Sie",
+      "du",
+      "wir"
+     ],
+     "full": "Lena und Max, wann habt ihr Mathe?",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-05",
+   "pos": "sentence",
+   "cs": "Paní Stegemannová, jste moc milá.",
+   "de": "Frau Stegemann, Sie sind sehr nett.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Frau Stegemann, ___ sind sehr nett.",
+     "hint": "Paní Stegemannová, jste moc milá.",
+     "answer": "Sie",
+     "choices": [
+      "sie",
+      "du",
+      "ihr"
+     ],
+     "full": "Frau Stegemann, Sie sind sehr nett.",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-06",
+   "pos": "sentence",
+   "cs": "Babi, chceš kávu?",
+   "de": "Oma, möchtest du einen Kaffee?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Oma, möchtest ___ einen Kaffee?",
+     "hint": "Babi, chceš kávu?",
+     "answer": "du",
+     "choices": [
+      "Sie",
+      "ihr",
+      "er"
+     ],
+     "full": "Oma, möchtest du einen Kaffee?",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-07",
+   "pos": "sentence",
+   "cs": "Pane Ludwigu, chcete čaj?",
+   "de": "Herr Ludwig, möchten Sie einen Tee?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Herr Ludwig, möchten ___ einen Tee?",
+     "hint": "Pane Ludwigu, chcete čaj?",
+     "answer": "Sie",
+     "choices": [
+      "sie",
+      "du",
+      "ihr"
+     ],
+     "full": "Herr Ludwig, möchten Sie einen Tee?",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-08",
+   "pos": "sentence",
+   "cs": "Tome, máš talent.",
+   "de": "Tom, du hast Talent.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Tom, ___ hast Talent.",
+     "hint": "Tome, máš talent.",
+     "answer": "du",
+     "choices": [
+      "Sie",
+      "ihr",
+      "er"
+     ],
+     "full": "Tom, du hast Talent.",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-09",
+   "pos": "sentence",
+   "cs": "Pane Steine, vysvětlujete moc dobře.",
+   "de": "Herr Stein, Sie erklären sehr gut.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Herr Stein, ___ erklären sehr gut.",
+     "hint": "Pane Steine, vysvětlujete moc dobře.",
+     "answer": "Sie",
+     "choices": [
+      "sie",
+      "du",
+      "ihr"
+     ],
+     "full": "Herr Stein, Sie erklären sehr gut.",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  },
+  {
+   "id": "vz-10",
+   "pos": "sentence",
+   "cs": "Maxi a Time, co hledáte?",
+   "de": "Max und Tim, was sucht ihr?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Max und Tim, was sucht ___?",
+     "hint": "Maxi a Time, co hledáte?",
+     "answer": "ihr",
+     "choices": [
+      "Sie",
+      "du",
+      "wir"
+     ],
+     "full": "Max und Tim, was sucht ihr?",
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ],
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+  }
+ ]
+}

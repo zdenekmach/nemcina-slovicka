@@ -3,7 +3,7 @@
  "area": "grammar",
  "group": "g-zajmena",
  "name": "Čí to je",
- "topic": "mein, dein, Jans, Lenas",
+ "topic": "mein, dein, Jans, von Jan",
  "source": "Meine Grammatik a Grammatikübersicht (fotky 2026-10-06)",
  "unit": "Věty",
  "cards": [
@@ -25,10 +25,10 @@
       "meine"
      ],
      "full": "Wie ist deine Handynummer?",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-02",
@@ -48,10 +48,10 @@
       "Deine"
      ],
      "full": "Meine Handynummer ist 030/28 47 912.",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-03",
@@ -71,10 +71,10 @@
       "deine"
      ],
      "full": "Das ist mein Papa.",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-04",
@@ -94,22 +94,22 @@
       "deine"
      ],
      "full": "Das ist meine Mama.",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-05",
    "pos": "sentence",
-   "cs": "Jak je tvoje jméno?",
+   "cs": "Jaké je tvoje jméno?",
    "de": "Wie ist dein Name?",
    "drills": [
     {
      "id": "g",
      "label": "Doplň podle překladu",
      "prompt": "Wie ist ___ Name?",
-     "hint": "Jak je tvoje jméno?",
+     "hint": "Jaké je tvoje jméno?",
      "answer": "dein",
      "choices": [
       "deine",
@@ -117,10 +117,10 @@
       "meine"
      ],
      "full": "Wie ist dein Name?",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-06",
@@ -140,10 +140,10 @@
       "meine"
      ],
      "full": "Wo wohnt deine Cousine?",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-07",
@@ -163,10 +163,10 @@
       "deine"
      ],
      "full": "Das ist mein Handy.",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-08",
@@ -185,10 +185,10 @@
       "Jan's"
      ],
      "full": "Das ist Jans Cousine.",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-09",
@@ -207,10 +207,10 @@
       "Lena's"
      ],
      "full": "Das ist Lenas E-Mail-Adresse.",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   },
   {
    "id": "ci-10",
@@ -229,10 +229,79 @@
       "Jan's"
      ],
      "full": "Das ist Jans Online-Freund Erkan.",
-     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
     }
    ],
-   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu."
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
+  },
+  {
+   "id": "ci-11",
+   "pos": "sentence",
+   "cs": "To je Janův rozvrh hodin.",
+   "de": "Das ist der Stundenplan von Jan.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Das ist der Stundenplan ___ Jan.",
+     "hint": "To je Janův rozvrh hodin.",
+     "answer": "von",
+     "choices": [
+      "aus",
+      "um",
+      "in"
+     ],
+     "full": "Das ist der Stundenplan von Jan.",
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
+    }
+   ],
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
+  },
+  {
+   "id": "ci-12",
+   "pos": "sentence",
+   "cs": "To je Lenina sestřenice.",
+   "de": "Das ist die Cousine von Lena.",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Das ist die Cousine ___ Lena.",
+     "hint": "To je Lenina sestřenice.",
+     "answer": "von",
+     "choices": [
+      "aus",
+      "um",
+      "in"
+     ],
+     "full": "Das ist die Cousine von Lena.",
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
+    }
+   ],
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
+  },
+  {
+   "id": "ci-13",
+   "pos": "sentence",
+   "cs": "Kde je Antonův sešit?",
+   "de": "Wo ist das Heft von Anton?",
+   "drills": [
+    {
+     "id": "g",
+     "label": "Doplň podle překladu",
+     "prompt": "Wo ist das Heft ___ Anton?",
+     "hint": "Kde je Antonův sešit?",
+     "answer": "von",
+     "choices": [
+      "aus",
+      "um",
+      "in"
+     ],
+     "full": "Wo ist das Heft von Anton?",
+     "explain": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
+    }
+   ],
+   "note": "der/das → mein, dein · die → meine, deine. Jméno + s říká, čí to je: Jans Papa, Lenas E-Mail-Adresse — bez apostrofu. Totéž jde říct s von: der Papa von Jan. U jmen na -s, -x, -z je von nejjednodušší: das Heft von Max."
   }
  ]
 }

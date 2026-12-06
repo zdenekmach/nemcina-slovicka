@@ -1,0 +1,731 @@
+{
+ "id": "g-dopln-1",
+ "area": "grammar",
+ "group": "g-dopln",
+ "name": "Lekce 1",
+ "topic": "sein, heißen, wohnen",
+ "source": "Slovesa a slova ze slovníčku",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "ds-01",
+   "pos": "sentence",
+   "cs": "Jsem Jan.",
+   "de": "Ich bin Jan.",
+   "note": "sein · ich bin",
+   "table": [
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er/sie/man",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie (oni)",
+     "sind"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sein-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (sein) ___ Jan.",
+     "hint": "Jsem Jan.",
+     "answer": "bin",
+     "full": "Ich bin Jan.",
+     "explain": "ich bin · du bist · er/sie/man ist · wir sind · ihr seid · sie (oni) sind"
+    }
+   ]
+  },
+  {
+   "id": "ds-02",
+   "pos": "sentence",
+   "cs": "Kolik ti je let?",
+   "de": "Wie alt bist du?",
+   "note": "sein · du bist",
+   "table": [
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er/sie/man",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie (oni)",
+     "sind"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sein-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wie alt (sein) ___ du?",
+     "hint": "Kolik ti je let?",
+     "answer": "bist",
+     "full": "Wie alt bist du?",
+     "explain": "ich bin · du bist · er/sie/man ist · wir sind · ihr seid · sie (oni) sind"
+    }
+   ]
+  },
+  {
+   "id": "ds-03",
+   "pos": "sentence",
+   "cs": "Moje máma je moc milá.",
+   "de": "Meine Mama ist sehr nett.",
+   "note": "sein · er/sie/man ist",
+   "table": [
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er/sie/man",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie (oni)",
+     "sind"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sein-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Meine Mama (sein) ___ sehr nett.",
+     "hint": "Moje máma je moc milá.",
+     "answer": "ist",
+     "full": "Meine Mama ist sehr nett.",
+     "explain": "ich bin · du bist · er/sie/man ist · wir sind · ihr seid · sie (oni) sind"
+    }
+   ]
+  },
+  {
+   "id": "ds-04",
+   "pos": "sentence",
+   "cs": "Teď jsme v Praze.",
+   "de": "Wir sind jetzt in Prag.",
+   "note": "sein · wir sind",
+   "table": [
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er/sie/man",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie (oni)",
+     "sind"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "sein-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (sein) ___ jetzt in Prag.",
+     "hint": "Teď jsme v Praze.",
+     "answer": "sind",
+     "full": "Wir sind jetzt in Prag.",
+     "explain": "ich bin · du bist · er/sie/man ist · wir sind · ihr seid · sie (oni) sind"
+    }
+   ]
+  },
+  {
+   "id": "ds-05",
+   "pos": "sentence",
+   "cs": "Jmenuji se Petr.",
+   "de": "Ich heiße Peter.",
+   "note": "heißen · ich heiße",
+   "table": [
+    [
+     "ich",
+     "heiße"
+    ],
+    [
+     "du",
+     "heißt"
+    ],
+    [
+     "er/sie/man",
+     "heißt"
+    ],
+    [
+     "wir",
+     "heißen"
+    ],
+    [
+     "ihr",
+     "heißt"
+    ],
+    [
+     "sie (oni)",
+     "heißen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "heißen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (heißen) ___ Peter.",
+     "hint": "Jmenuji se Petr.",
+     "answer": "heiße",
+     "full": "Ich heiße Peter.",
+     "explain": "ich heiße · du heißt · er/sie/man heißt · wir heißen · ihr heißt · sie (oni) heißen"
+    }
+   ]
+  },
+  {
+   "id": "ds-06",
+   "pos": "sentence",
+   "cs": "Jak se jmenuješ?",
+   "de": "Wie heißt du?",
+   "note": "heißen · du heißt",
+   "table": [
+    [
+     "ich",
+     "heiße"
+    ],
+    [
+     "du",
+     "heißt"
+    ],
+    [
+     "er/sie/man",
+     "heißt"
+    ],
+    [
+     "wir",
+     "heißen"
+    ],
+    [
+     "ihr",
+     "heißt"
+    ],
+    [
+     "sie (oni)",
+     "heißen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "heißen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wie (heißen) ___ du?",
+     "hint": "Jak se jmenuješ?",
+     "answer": "heißt",
+     "full": "Wie heißt du?",
+     "explain": "ich heiße · du heißt · er/sie/man heißt · wir heißen · ihr heißt · sie (oni) heißen"
+    }
+   ]
+  },
+  {
+   "id": "ds-07",
+   "pos": "sentence",
+   "cs": "Můj kamarád se jmenuje Tom.",
+   "de": "Mein Freund heißt Tom.",
+   "note": "heißen · er/sie/man heißt",
+   "table": [
+    [
+     "ich",
+     "heiße"
+    ],
+    [
+     "du",
+     "heißt"
+    ],
+    [
+     "er/sie/man",
+     "heißt"
+    ],
+    [
+     "wir",
+     "heißen"
+    ],
+    [
+     "ihr",
+     "heißt"
+    ],
+    [
+     "sie (oni)",
+     "heißen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "heißen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Mein Freund (heißen) ___ Tom.",
+     "hint": "Můj kamarád se jmenuje Tom.",
+     "answer": "heißt",
+     "full": "Mein Freund heißt Tom.",
+     "explain": "ich heiße · du heißt · er/sie/man heißt · wir heißen · ihr heißt · sie (oni) heißen"
+    }
+   ]
+  },
+  {
+   "id": "ds-08",
+   "pos": "sentence",
+   "cs": "Bydlím v Česku.",
+   "de": "Ich wohne in Tschechien.",
+   "note": "wohnen · ich wohne",
+   "table": [
+    [
+     "ich",
+     "wohne"
+    ],
+    [
+     "du",
+     "wohnst"
+    ],
+    [
+     "er/sie/man",
+     "wohnt"
+    ],
+    [
+     "wir",
+     "wohnen"
+    ],
+    [
+     "ihr",
+     "wohnt"
+    ],
+    [
+     "sie (oni)",
+     "wohnen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "wohnen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (wohnen) ___ in Tschechien.",
+     "hint": "Bydlím v Česku.",
+     "answer": "wohne",
+     "full": "Ich wohne in Tschechien.",
+     "explain": "ich wohne · du wohnst · er/sie/man wohnt · wir wohnen · ihr wohnt · sie (oni) wohnen"
+    }
+   ]
+  },
+  {
+   "id": "ds-09",
+   "pos": "sentence",
+   "cs": "Kde teď bydlíš?",
+   "de": "Wo wohnst du jetzt?",
+   "note": "wohnen · du wohnst",
+   "table": [
+    [
+     "ich",
+     "wohne"
+    ],
+    [
+     "du",
+     "wohnst"
+    ],
+    [
+     "er/sie/man",
+     "wohnt"
+    ],
+    [
+     "wir",
+     "wohnen"
+    ],
+    [
+     "ihr",
+     "wohnt"
+    ],
+    [
+     "sie (oni)",
+     "wohnen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "wohnen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wo (wohnen) ___ du jetzt?",
+     "hint": "Kde teď bydlíš?",
+     "answer": "wohnst",
+     "full": "Wo wohnst du jetzt?",
+     "explain": "ich wohne · du wohnst · er/sie/man wohnt · wir wohnen · ihr wohnt · sie (oni) wohnen"
+    }
+   ]
+  },
+  {
+   "id": "ds-10",
+   "pos": "sentence",
+   "cs": "Babička bydlí v Rakousku.",
+   "de": "Oma wohnt in Österreich.",
+   "note": "wohnen · er/sie/man wohnt",
+   "table": [
+    [
+     "ich",
+     "wohne"
+    ],
+    [
+     "du",
+     "wohnst"
+    ],
+    [
+     "er/sie/man",
+     "wohnt"
+    ],
+    [
+     "wir",
+     "wohnen"
+    ],
+    [
+     "ihr",
+     "wohnt"
+    ],
+    [
+     "sie (oni)",
+     "wohnen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "wohnen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Oma (wohnen) ___ in Österreich.",
+     "hint": "Babička bydlí v Rakousku.",
+     "answer": "wohnt",
+     "full": "Oma wohnt in Österreich.",
+     "explain": "ich wohne · du wohnst · er/sie/man wohnt · wir wohnen · ihr wohnt · sie (oni) wohnen"
+    }
+   ]
+  },
+  {
+   "id": "ds-11",
+   "pos": "sentence",
+   "cs": "Odkud pocházíš?",
+   "de": "Woher kommst du?",
+   "note": "kommen · du kommst",
+   "table": [
+    [
+     "ich",
+     "komme"
+    ],
+    [
+     "du",
+     "kommst"
+    ],
+    [
+     "er/sie/man",
+     "kommt"
+    ],
+    [
+     "wir",
+     "kommen"
+    ],
+    [
+     "ihr",
+     "kommt"
+    ],
+    [
+     "sie (oni)",
+     "kommen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "kommen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Woher (kommen) ___ du?",
+     "hint": "Odkud pocházíš?",
+     "answer": "kommst",
+     "full": "Woher kommst du?",
+     "explain": "ich komme · du kommst · er/sie/man kommt · wir kommen · ihr kommt · sie (oni) kommen"
+    }
+   ]
+  },
+  {
+   "id": "ds-12",
+   "pos": "sentence",
+   "cs": "Moje sestřenice pochází ze Švýcarska.",
+   "de": "Meine Cousine kommt aus der Schweiz.",
+   "note": "kommen · er/sie/man kommt",
+   "table": [
+    [
+     "ich",
+     "komme"
+    ],
+    [
+     "du",
+     "kommst"
+    ],
+    [
+     "er/sie/man",
+     "kommt"
+    ],
+    [
+     "wir",
+     "kommen"
+    ],
+    [
+     "ihr",
+     "kommt"
+    ],
+    [
+     "sie (oni)",
+     "kommen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "kommen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Meine Cousine (kommen) ___ aus der Schweiz.",
+     "hint": "Moje sestřenice pochází ze Švýcarska.",
+     "answer": "kommt",
+     "full": "Meine Cousine kommt aus der Schweiz.",
+     "explain": "ich komme · du kommst · er/sie/man kommt · wir kommen · ihr kommt · sie (oni) kommen"
+    }
+   ]
+  },
+  {
+   "id": "ds-13",
+   "pos": "sentence",
+   "cs": "Moji rodiče pocházejí z Polska.",
+   "de": "Meine Eltern kommen aus Polen.",
+   "note": "kommen · sie (oni) kommen",
+   "table": [
+    [
+     "ich",
+     "komme"
+    ],
+    [
+     "du",
+     "kommst"
+    ],
+    [
+     "er/sie/man",
+     "kommt"
+    ],
+    [
+     "wir",
+     "kommen"
+    ],
+    [
+     "ihr",
+     "kommt"
+    ],
+    [
+     "sie (oni)",
+     "kommen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "kommen-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Meine Eltern (kommen) ___ aus Polen.",
+     "hint": "Moji rodiče pocházejí z Polska.",
+     "answer": "kommen",
+     "full": "Meine Eltern kommen aus Polen.",
+     "explain": "ich komme · du kommst · er/sie/man kommt · wir kommen · ihr kommt · sie (oni) kommen"
+    }
+   ]
+  },
+  {
+   "id": "ds-14",
+   "pos": "sentence",
+   "cs": "Nevařím moc dobře.",
+   "de": "Ich koche nicht so gut.",
+   "note": "kochen · ich koche",
+   "table": [
+    [
+     "ich",
+     "koche"
+    ],
+    [
+     "du",
+     "kochst"
+    ],
+    [
+     "er/sie/man",
+     "kocht"
+    ],
+    [
+     "wir",
+     "kochen"
+    ],
+    [
+     "ihr",
+     "kocht"
+    ],
+    [
+     "sie (oni)",
+     "kochen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "kochen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (kochen) ___ nicht so gut.",
+     "hint": "Nevařím moc dobře.",
+     "answer": "koche",
+     "full": "Ich koche nicht so gut.",
+     "explain": "ich koche · du kochst · er/sie/man kocht · wir kochen · ihr kocht · sie (oni) kochen"
+    }
+   ]
+  },
+  {
+   "id": "ds-15",
+   "pos": "sentence",
+   "cs": "Táta vaří moc dobře.",
+   "de": "Papa kocht sehr gut.",
+   "note": "kochen · er/sie/man kocht",
+   "table": [
+    [
+     "ich",
+     "koche"
+    ],
+    [
+     "du",
+     "kochst"
+    ],
+    [
+     "er/sie/man",
+     "kocht"
+    ],
+    [
+     "wir",
+     "kochen"
+    ],
+    [
+     "ihr",
+     "kocht"
+    ],
+    [
+     "sie (oni)",
+     "kochen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "kochen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Papa (kochen) ___ sehr gut.",
+     "hint": "Táta vaří moc dobře.",
+     "answer": "kocht",
+     "full": "Papa kocht sehr gut.",
+     "explain": "ich koche · du kochst · er/sie/man kocht · wir kochen · ihr kocht · sie (oni) kochen"
+    }
+   ]
+  },
+  {
+   "id": "ds-16",
+   "pos": "sentence",
+   "cs": "Anton hláskuje to slovo.",
+   "de": "Anton buchstabiert das Wort.",
+   "note": "buchstabieren · er/sie/man buchstabiert",
+   "table": [
+    [
+     "ich",
+     "buchstabiere"
+    ],
+    [
+     "du",
+     "buchstabierst"
+    ],
+    [
+     "er/sie/man",
+     "buchstabiert"
+    ],
+    [
+     "wir",
+     "buchstabieren"
+    ],
+    [
+     "ihr",
+     "buchstabiert"
+    ],
+    [
+     "sie (oni)",
+     "buchstabieren"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "buchstabieren-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Anton (buchstabieren) ___ das Wort.",
+     "hint": "Anton hláskuje to slovo.",
+     "answer": "buchstabiert",
+     "full": "Anton buchstabiert das Wort.",
+     "explain": "ich buchstabiere · du buchstabierst · er/sie/man buchstabiert · wir buchstabieren · ihr buchstabiert · sie (oni) buchstabieren"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "g-vykani-3",
+ "area": "grammar",
+ "group": "g-vykani",
+ "name": "Z tykání na vykání",
+ "topic": "napiš sloveso",
+ "source": "Obsah učebnice a Grammatikübersicht (fotky 2026-12-06)",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "vp-01",
+   "pos": "sentence",
+   "cs": "Jak se jmenujete?",
+   "de": "Wie heißen Sie?",
+   "note": "tykání: Wie heißt du?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "Wie ___ Sie?",
+     "hint": "tykání: Wie heißt du?",
+     "answer": "heißen",
+     "full": "Wie heißen Sie?",
+     "explain": "Jak se jmenujete? U Sie má sloveso stejný tvar jako u sie (oni): heißen."
+    }
+   ]
+  },
+  {
+   "id": "vp-02",
+   "pos": "sentence",
+   "cs": "Kolik je vám let?",
+   "de": "Wie alt sind Sie?",
+   "note": "tykání: Wie alt bist du?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "Wie alt ___ Sie?",
+     "hint": "tykání: Wie alt bist du?",
+     "answer": "sind",
+     "full": "Wie alt sind Sie?",
+     "explain": "Kolik je vám let? U Sie má sloveso stejný tvar jako u sie (oni): sind."
+    }
+   ]
+  },
+  {
+   "id": "vp-03",
+   "pos": "sentence",
+   "cs": "Kde bydlíte?",
+   "de": "Wo wohnen Sie?",
+   "note": "tykání: Wo wohnst du?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "Wo ___ Sie?",
+     "hint": "tykání: Wo wohnst du?",
+     "answer": "wohnen",
+     "full": "Wo wohnen Sie?",
+     "explain": "Kde bydlíte? U Sie má sloveso stejný tvar jako u sie (oni): wohnen."
+    }
+   ]
+  },
+  {
+   "id": "vp-04",
+   "pos": "sentence",
+   "cs": "Odkud pocházíte?",
+   "de": "Woher kommen Sie?",
+   "note": "tykání: Woher kommst du?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "Woher ___ Sie?",
+     "hint": "tykání: Woher kommst du?",
+     "answer": "kommen",
+     "full": "Woher kommen Sie?",
+     "explain": "Odkud pocházíte? U Sie má sloveso stejný tvar jako u sie (oni): kommen."
+    }
+   ]
+  },
+  {
+   "id": "vp-05",
+   "pos": "sentence",
+   "cs": "Máte čas?",
+   "de": "Haben Sie Zeit?",
+   "note": "tykání: Hast du Zeit?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "___ Sie Zeit?",
+     "hint": "tykání: Hast du Zeit?",
+     "answer": "haben",
+     "full": "Haben Sie Zeit?",
+     "explain": "Máte čas? U Sie má sloveso stejný tvar jako u sie (oni): haben."
+    }
+   ]
+  },
+  {
+   "id": "vp-06",
+   "pos": "sentence",
+   "cs": "Mluvíte německy?",
+   "de": "Sprechen Sie Deutsch?",
+   "note": "tykání: Sprichst du Deutsch?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "___ Sie Deutsch?",
+     "hint": "tykání: Sprichst du Deutsch?",
+     "answer": "sprechen",
+     "full": "Sprechen Sie Deutsch?",
+     "explain": "Mluvíte německy? U Sie má sloveso stejný tvar jako u sie (oni): sprechen."
+    }
+   ]
+  },
+  {
+   "id": "vp-07",
+   "pos": "sentence",
+   "cs": "Dáte si tu polévku?",
+   "de": "Nehmen Sie die Suppe?",
+   "note": "tykání: Nimmst du die Suppe?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "___ Sie die Suppe?",
+     "hint": "tykání: Nimmst du die Suppe?",
+     "answer": "nehmen",
+     "full": "Nehmen Sie die Suppe?",
+     "explain": "Dáte si tu polévku? U Sie má sloveso stejný tvar jako u sie (oni): nehmen."
+    }
+   ]
+  },
+  {
+   "id": "vp-08",
+   "pos": "sentence",
+   "cs": "Jíte rád ryby?",
+   "de": "Essen Sie gern Fisch?",
+   "note": "tykání: Isst du gern Fisch?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "___ Sie gern Fisch?",
+     "hint": "tykání: Isst du gern Fisch?",
+     "answer": "essen",
+     "full": "Essen Sie gern Fisch?",
+     "explain": "Jíte rád ryby? U Sie má sloveso stejný tvar jako u sie (oni): essen."
+    }
+   ]
+  },
+  {
+   "id": "vp-09",
+   "pos": "sentence",
+   "cs": "Chcete čaj?",
+   "de": "Möchten Sie einen Tee?",
+   "note": "tykání: Möchtest du einen Tee?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "___ Sie einen Tee?",
+     "hint": "tykání: Möchtest du einen Tee?",
+     "answer": "möchten",
+     "full": "Möchten Sie einen Tee?",
+     "explain": "Chcete čaj? U Sie má sloveso stejný tvar jako u sie (oni): möchten."
+    }
+   ]
+  },
+  {
+   "id": "vp-10",
+   "pos": "sentence",
+   "cs": "Máte rád hudbu?",
+   "de": "Mögen Sie Musik?",
+   "note": "tykání: Magst du Musik?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "___ Sie Musik?",
+     "hint": "tykání: Magst du Musik?",
+     "answer": "mögen",
+     "full": "Mögen Sie Musik?",
+     "explain": "Máte rád hudbu? U Sie má sloveso stejný tvar jako u sie (oni): mögen."
+    }
+   ]
+  },
+  {
+   "id": "vp-11",
+   "pos": "sentence",
+   "cs": "Potřebujete pomoc?",
+   "de": "Brauchen Sie Hilfe?",
+   "note": "tykání: Brauchst du Hilfe?",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "___ Sie Hilfe?",
+     "hint": "tykání: Brauchst du Hilfe?",
+     "answer": "brauchen",
+     "full": "Brauchen Sie Hilfe?",
+     "explain": "Potřebujete pomoc? U Sie má sloveso stejný tvar jako u sie (oni): brauchen."
+    }
+   ]
+  },
+  {
+   "id": "vp-12",
+   "pos": "sentence",
+   "cs": "Jste moc milý.",
+   "de": "Sie sind sehr nett.",
+   "note": "tykání: Du bist sehr nett.",
+   "drills": [
+    {
+     "id": "sie",
+     "kind": "text",
+     "label": "Převeď na vykání — napiš sloveso",
+     "prompt": "Sie ___ sehr nett.",
+     "hint": "tykání: Du bist sehr nett.",
+     "answer": "sind",
+     "full": "Sie sind sehr nett.",
+     "explain": "Jste moc milý. U Sie má sloveso stejný tvar jako u sie (oni): sind."
+    }
+   ]
+  }
+ ]
+}

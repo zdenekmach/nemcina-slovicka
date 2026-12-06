@@ -1,0 +1,776 @@
+{
+ "id": "g-dopln-2",
+ "area": "grammar",
+ "group": "g-dopln",
+ "name": "Lekce 2",
+ "topic": "spielen, finden, mögen",
+ "source": "Slovesa a slova ze slovníčku",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "ds-01",
+   "pos": "sentence",
+   "cs": "Hraješ rád stolní tenis?",
+   "de": "Spielst du gern Tischtennis?",
+   "note": "spielen · du spielst",
+   "table": [
+    [
+     "ich",
+     "spiele"
+    ],
+    [
+     "du",
+     "spielst"
+    ],
+    [
+     "er/sie/man",
+     "spielt"
+    ],
+    [
+     "wir",
+     "spielen"
+    ],
+    [
+     "ihr",
+     "spielt"
+    ],
+    [
+     "sie (oni)",
+     "spielen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "spielen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(spielen) ___ du gern Tischtennis?",
+     "hint": "Hraješ rád stolní tenis?",
+     "answer": "spielst",
+     "full": "Spielst du gern Tischtennis?",
+     "explain": "ich spiele · du spielst · er/sie/man spielt · wir spielen · ihr spielt · sie (oni) spielen"
+    }
+   ]
+  },
+  {
+   "id": "ds-02",
+   "pos": "sentence",
+   "cs": "Můj strýc hraje na housle.",
+   "de": "Mein Onkel spielt Geige.",
+   "note": "spielen · er/sie/man spielt",
+   "table": [
+    [
+     "ich",
+     "spiele"
+    ],
+    [
+     "du",
+     "spielst"
+    ],
+    [
+     "er/sie/man",
+     "spielt"
+    ],
+    [
+     "wir",
+     "spielen"
+    ],
+    [
+     "ihr",
+     "spielt"
+    ],
+    [
+     "sie (oni)",
+     "spielen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "spielen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Mein Onkel (spielen) ___ Geige.",
+     "hint": "Můj strýc hraje na housle.",
+     "answer": "spielt",
+     "full": "Mein Onkel spielt Geige.",
+     "explain": "ich spiele · du spielst · er/sie/man spielt · wir spielen · ihr spielt · sie (oni) spielen"
+    }
+   ]
+  },
+  {
+   "id": "ds-03",
+   "pos": "sentence",
+   "cs": "Rád poslouchám rock.",
+   "de": "Ich höre gern Rock.",
+   "note": "hören · ich höre",
+   "table": [
+    [
+     "ich",
+     "höre"
+    ],
+    [
+     "du",
+     "hörst"
+    ],
+    [
+     "er/sie/man",
+     "hört"
+    ],
+    [
+     "wir",
+     "hören"
+    ],
+    [
+     "ihr",
+     "hört"
+    ],
+    [
+     "sie (oni)",
+     "hören"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "hören-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (hören) ___ gern Rock.",
+     "hint": "Rád poslouchám rock.",
+     "answer": "höre",
+     "full": "Ich höre gern Rock.",
+     "explain": "ich höre · du hörst · er/sie/man hört · wir hören · ihr hört · sie (oni) hören"
+    }
+   ]
+  },
+  {
+   "id": "ds-04",
+   "pos": "sentence",
+   "cs": "Co říkáš na tu kapelu?",
+   "de": "Wie findest du die Band?",
+   "note": "finden · du findest",
+   "table": [
+    [
+     "ich",
+     "finde"
+    ],
+    [
+     "du",
+     "findest"
+    ],
+    [
+     "er/sie/man",
+     "findet"
+    ],
+    [
+     "wir",
+     "finden"
+    ],
+    [
+     "ihr",
+     "findet"
+    ],
+    [
+     "sie (oni)",
+     "finden"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "finden-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wie (finden) ___ du die Band?",
+     "hint": "Co říkáš na tu kapelu?",
+     "answer": "findest",
+     "full": "Wie findest du die Band?",
+     "explain": "ich finde · du findest · er/sie/man findet · wir finden · ihr findet · sie (oni) finden"
+    }
+   ]
+  },
+  {
+   "id": "ds-05",
+   "pos": "sentence",
+   "cs": "Lena považuje šachy za nudné.",
+   "de": "Lena findet Schach langweilig.",
+   "note": "finden · er/sie/man findet",
+   "table": [
+    [
+     "ich",
+     "finde"
+    ],
+    [
+     "du",
+     "findest"
+    ],
+    [
+     "er/sie/man",
+     "findet"
+    ],
+    [
+     "wir",
+     "finden"
+    ],
+    [
+     "ihr",
+     "findet"
+    ],
+    [
+     "sie (oni)",
+     "finden"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "finden-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Lena (finden) ___ Schach langweilig.",
+     "hint": "Lena považuje šachy za nudné.",
+     "answer": "findet",
+     "full": "Lena findet Schach langweilig.",
+     "explain": "ich finde · du findest · er/sie/man findet · wir finden · ihr findet · sie (oni) finden"
+    }
+   ]
+  },
+  {
+   "id": "ds-06",
+   "pos": "sentence",
+   "cs": "Mám rád hudbu.",
+   "de": "Ich mag Musik.",
+   "note": "mögen · ich mag",
+   "table": [
+    [
+     "ich",
+     "mag"
+    ],
+    [
+     "du",
+     "magst"
+    ],
+    [
+     "er/sie/man",
+     "mag"
+    ],
+    [
+     "wir",
+     "mögen"
+    ],
+    [
+     "ihr",
+     "mögt"
+    ],
+    [
+     "sie (oni)",
+     "mögen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "mögen-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (mögen) ___ Musik.",
+     "hint": "Mám rád hudbu.",
+     "answer": "mag",
+     "full": "Ich mag Musik.",
+     "explain": "ich mag · du magst · er/sie/man mag · wir mögen · ihr mögt · sie (oni) mögen"
+    }
+   ]
+  },
+  {
+   "id": "ds-07",
+   "pos": "sentence",
+   "cs": "Teta Eva má ráda karaoke.",
+   "de": "Tante Eva mag Karaoke.",
+   "note": "mögen · er/sie/man mag",
+   "table": [
+    [
+     "ich",
+     "mag"
+    ],
+    [
+     "du",
+     "magst"
+    ],
+    [
+     "er/sie/man",
+     "mag"
+    ],
+    [
+     "wir",
+     "mögen"
+    ],
+    [
+     "ihr",
+     "mögt"
+    ],
+    [
+     "sie (oni)",
+     "mögen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "mögen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Tante Eva (mögen) ___ Karaoke.",
+     "hint": "Teta Eva má ráda karaoke.",
+     "answer": "mag",
+     "full": "Tante Eva mag Karaoke.",
+     "explain": "ich mag · du magst · er/sie/man mag · wir mögen · ihr mögt · sie (oni) mögen"
+    }
+   ]
+  },
+  {
+   "id": "ds-08",
+   "pos": "sentence",
+   "cs": "Co dnes děláte?",
+   "de": "Was macht ihr heute?",
+   "note": "machen · ihr macht",
+   "table": [
+    [
+     "ich",
+     "mache"
+    ],
+    [
+     "du",
+     "machst"
+    ],
+    [
+     "er/sie/man",
+     "macht"
+    ],
+    [
+     "wir",
+     "machen"
+    ],
+    [
+     "ihr",
+     "macht"
+    ],
+    [
+     "sie (oni)",
+     "machen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "machen-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Was (machen) ___ ihr heute?",
+     "hint": "Co dnes děláte?",
+     "answer": "macht",
+     "full": "Was macht ihr heute?",
+     "explain": "ich mache · du machst · er/sie/man macht · wir machen · ihr macht · sie (oni) machen"
+    }
+   ]
+  },
+  {
+   "id": "ds-09",
+   "pos": "sentence",
+   "cs": "Dnes jdeme do divadla.",
+   "de": "Wir gehen heute ins Theater.",
+   "note": "gehen · wir gehen",
+   "table": [
+    [
+     "ich",
+     "gehe"
+    ],
+    [
+     "du",
+     "gehst"
+    ],
+    [
+     "er/sie/man",
+     "geht"
+    ],
+    [
+     "wir",
+     "gehen"
+    ],
+    [
+     "ihr",
+     "geht"
+    ],
+    [
+     "sie (oni)",
+     "gehen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "gehen-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (gehen) ___ heute ins Theater.",
+     "hint": "Dnes jdeme do divadla.",
+     "answer": "gehen",
+     "full": "Wir gehen heute ins Theater.",
+     "explain": "ich gehe · du gehst · er/sie/man geht · wir gehen · ihr geht · sie (oni) gehen"
+    }
+   ]
+  },
+  {
+   "id": "ds-10",
+   "pos": "sentence",
+   "cs": "Jan a Tom se učí anglicky.",
+   "de": "Jan und Tom lernen Englisch.",
+   "note": "lernen · sie (oni) lernen",
+   "table": [
+    [
+     "ich",
+     "lerne"
+    ],
+    [
+     "du",
+     "lernst"
+    ],
+    [
+     "er/sie/man",
+     "lernt"
+    ],
+    [
+     "wir",
+     "lernen"
+    ],
+    [
+     "ihr",
+     "lernt"
+    ],
+    [
+     "sie (oni)",
+     "lernen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "lernen-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Jan und Tom (lernen) ___ Englisch.",
+     "hint": "Jan a Tom se učí anglicky.",
+     "answer": "lernen",
+     "full": "Jan und Tom lernen Englisch.",
+     "explain": "ich lerne · du lernst · er/sie/man lernt · wir lernen · ihr lernt · sie (oni) lernen"
+    }
+   ]
+  },
+  {
+   "id": "ds-11",
+   "pos": "sentence",
+   "cs": "Tancuješ rád?",
+   "de": "Tanzt du gern?",
+   "note": "tanzen · du tanzt",
+   "table": [
+    [
+     "ich",
+     "tanze"
+    ],
+    [
+     "du",
+     "tanzt"
+    ],
+    [
+     "er/sie/man",
+     "tanzt"
+    ],
+    [
+     "wir",
+     "tanzen"
+    ],
+    [
+     "ihr",
+     "tanzt"
+    ],
+    [
+     "sie (oni)",
+     "tanzen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "tanzen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(tanzen) ___ du gern?",
+     "hint": "Tancuješ rád?",
+     "answer": "tanzt",
+     "full": "Tanzt du gern?",
+     "explain": "ich tanze · du tanzt · er/sie/man tanzt · wir tanzen · ihr tanzt · sie (oni) tanzen"
+    }
+   ]
+  },
+  {
+   "id": "ds-12",
+   "pos": "sentence",
+   "cs": "Píšu e-mail babičce.",
+   "de": "Ich schreibe eine E-Mail an Oma.",
+   "note": "schreiben · ich schreibe",
+   "table": [
+    [
+     "ich",
+     "schreibe"
+    ],
+    [
+     "du",
+     "schreibst"
+    ],
+    [
+     "er/sie/man",
+     "schreibt"
+    ],
+    [
+     "wir",
+     "schreiben"
+    ],
+    [
+     "ihr",
+     "schreibt"
+    ],
+    [
+     "sie (oni)",
+     "schreiben"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "schreiben-ich",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Ich (schreiben) ___ eine E-Mail an Oma.",
+     "hint": "Píšu e-mail babičce.",
+     "answer": "schreibe",
+     "full": "Ich schreibe eine E-Mail an Oma.",
+     "explain": "ich schreibe · du schreibst · er/sie/man schreibt · wir schreiben · ihr schreibt · sie (oni) schreiben"
+    }
+   ]
+  },
+  {
+   "id": "ds-13",
+   "pos": "sentence",
+   "cs": "Moje kamarádka zpívá skvěle.",
+   "de": "Meine Freundin singt super.",
+   "note": "singen · er/sie/man singt",
+   "table": [
+    [
+     "ich",
+     "singe"
+    ],
+    [
+     "du",
+     "singst"
+    ],
+    [
+     "er/sie/man",
+     "singt"
+    ],
+    [
+     "wir",
+     "singen"
+    ],
+    [
+     "ihr",
+     "singt"
+    ],
+    [
+     "sie (oni)",
+     "singen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "singen-er",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Meine Freundin (singen) ___ super.",
+     "hint": "Moje kamarádka zpívá skvěle.",
+     "answer": "singt",
+     "full": "Meine Freundin singt super.",
+     "explain": "ich singe · du singst · er/sie/man singt · wir singen · ihr singt · sie (oni) singen"
+    }
+   ]
+  },
+  {
+   "id": "ds-14",
+   "pos": "sentence",
+   "cs": "Máma a táta zrovna telefonují.",
+   "de": "Mama und Papa telefonieren gerade.",
+   "note": "telefonieren · sie (oni) telefonieren",
+   "table": [
+    [
+     "ich",
+     "telefoniere"
+    ],
+    [
+     "du",
+     "telefonierst"
+    ],
+    [
+     "er/sie/man",
+     "telefoniert"
+    ],
+    [
+     "wir",
+     "telefonieren"
+    ],
+    [
+     "ihr",
+     "telefoniert"
+    ],
+    [
+     "sie (oni)",
+     "telefonieren"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "telefonieren-pl3",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Mama und Papa (telefonieren) ___ gerade.",
+     "hint": "Máma a táta zrovna telefonují.",
+     "answer": "telefonieren",
+     "full": "Mama und Papa telefonieren gerade.",
+     "explain": "ich telefoniere · du telefonierst · er/sie/man telefoniert · wir telefonieren · ihr telefoniert · sie (oni) telefonieren"
+    }
+   ]
+  },
+  {
+   "id": "ds-15",
+   "pos": "sentence",
+   "cs": "Odpočíváme doma.",
+   "de": "Wir chillen zu Hause.",
+   "note": "chillen · wir chillen",
+   "table": [
+    [
+     "ich",
+     "chille"
+    ],
+    [
+     "du",
+     "chillst"
+    ],
+    [
+     "er/sie/man",
+     "chillt"
+    ],
+    [
+     "wir",
+     "chillen"
+    ],
+    [
+     "ihr",
+     "chillt"
+    ],
+    [
+     "sie (oni)",
+     "chillen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "chillen-wir",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "Wir (chillen) ___ zu Hause.",
+     "hint": "Odpočíváme doma.",
+     "answer": "chillen",
+     "full": "Wir chillen zu Hause.",
+     "explain": "ich chille · du chillst · er/sie/man chillt · wir chillen · ihr chillt · sie (oni) chillen"
+    }
+   ]
+  },
+  {
+   "id": "ds-16",
+   "pos": "sentence",
+   "cs": "Užíváte si prázdniny?",
+   "de": "Genießt ihr die Ferien?",
+   "note": "genießen · ihr genießt",
+   "table": [
+    [
+     "ich",
+     "genieße"
+    ],
+    [
+     "du",
+     "genießt"
+    ],
+    [
+     "er/sie/man",
+     "genießt"
+    ],
+    [
+     "wir",
+     "genießen"
+    ],
+    [
+     "ihr",
+     "genießt"
+    ],
+    [
+     "sie (oni)",
+     "genießen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "genießen-ihr",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(genießen) ___ ihr die Ferien?",
+     "hint": "Užíváte si prázdniny?",
+     "answer": "genießt",
+     "full": "Genießt ihr die Ferien?",
+     "explain": "ich genieße · du genießt · er/sie/man genießt · wir genießen · ihr genießt · sie (oni) genießen"
+    }
+   ]
+  },
+  {
+   "id": "ds-17",
+   "pos": "sentence",
+   "cs": "Surfuješ rád na internetu?",
+   "de": "Surfst du gern im Internet?",
+   "note": "surfen · du surfst",
+   "table": [
+    [
+     "ich",
+     "surfe"
+    ],
+    [
+     "du",
+     "surfst"
+    ],
+    [
+     "er/sie/man",
+     "surft"
+    ],
+    [
+     "wir",
+     "surfen"
+    ],
+    [
+     "ihr",
+     "surft"
+    ],
+    [
+     "sie (oni)",
+     "surfen"
+    ]
+   ],
+   "drills": [
+    {
+     "id": "surfen-du",
+     "kind": "text",
+     "label": "Napiš sloveso ve správném tvaru",
+     "prompt": "(surfen) ___ du gern im Internet?",
+     "hint": "Surfuješ rád na internetu?",
+     "answer": "surfst",
+     "full": "Surfst du gern im Internet?",
+     "explain": "ich surfe · du surfst · er/sie/man surft · wir surfen · ihr surft · sie (oni) surfen"
+    }
+   ]
+  }
+ ]
+}

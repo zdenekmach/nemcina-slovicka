@@ -1,0 +1,231 @@
+{
+ "id": "g-vykani-2",
+ "area": "grammar",
+ "group": "g-vykani",
+ "name": "Co řekneš",
+ "topic": "učiteli, kamarádovi",
+ "source": "Obsah učebnice a Grammatikübersicht (fotky 2026-12-06)",
+ "unit": "Věty",
+ "cards": [
+  {
+   "id": "vs-01",
+   "pos": "sentence",
+   "cs": "Zeptej se nové paní učitelky, jak se jmenuje.",
+   "de": "Wie heißen Sie?",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Zeptej se nové paní učitelky, jak se jmenuje.",
+     "hint": "",
+     "answer": "Wie heißen Sie?",
+     "choices": [
+      "Wie heißt du?",
+      "Wie heißt ihr?",
+      "Wie heiße Sie?"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-02",
+   "pos": "sentence",
+   "cs": "Zeptej se nového spolužáka, kde bydlí.",
+   "de": "Wo wohnst du?",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Zeptej se nového spolužáka, kde bydlí.",
+     "hint": "",
+     "answer": "Wo wohnst du?",
+     "choices": [
+      "Wo wohnen Sie?",
+      "Wo wohnt ihr?",
+      "Wo wohnt du?"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-03",
+   "pos": "sentence",
+   "cs": "Zeptej se pana školníka, odkud pochází.",
+   "de": "Woher kommen Sie?",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Zeptej se pana školníka, odkud pochází.",
+     "hint": "",
+     "answer": "Woher kommen Sie?",
+     "choices": [
+      "Woher kommst du?",
+      "Woher kommt ihr?",
+      "Woher kommst Sie?"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-04",
+   "pos": "sentence",
+   "cs": "Zeptej se dvou kamarádů, co dělají.",
+   "de": "Was macht ihr?",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Zeptej se dvou kamarádů, co dělají.",
+     "hint": "",
+     "answer": "Was macht ihr?",
+     "choices": [
+      "Was machst du?",
+      "Was machen Sie?",
+      "Was machst ihr?"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-05",
+   "pos": "sentence",
+   "cs": "Zeptej se paní v sekretariátu, jestli mluví česky.",
+   "de": "Sprechen Sie Tschechisch?",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Zeptej se paní v sekretariátu, jestli mluví česky.",
+     "hint": "",
+     "answer": "Sprechen Sie Tschechisch?",
+     "choices": [
+      "Sprichst du Tschechisch?",
+      "Sprecht ihr Tschechisch?",
+      "Sprichst Sie Tschechisch?"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-06",
+   "pos": "sentence",
+   "cs": "Pochval pana učitele, že dobře vysvětluje.",
+   "de": "Sie erklären sehr gut.",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Pochval pana učitele, že dobře vysvětluje.",
+     "hint": "",
+     "answer": "Sie erklären sehr gut.",
+     "choices": [
+      "Du erklärst sehr gut.",
+      "Ihr erklärt sehr gut.",
+      "Sie erklärst sehr gut."
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-07",
+   "pos": "sentence",
+   "cs": "Pochval kamaráda, že má talent.",
+   "de": "Du hast Talent.",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Pochval kamaráda, že má talent.",
+     "hint": "",
+     "answer": "Du hast Talent.",
+     "choices": [
+      "Sie haben Talent.",
+      "Ihr habt Talent.",
+      "Du hat Talent."
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-08",
+   "pos": "sentence",
+   "cs": "Nabídni kávu paní, kterou neznáš.",
+   "de": "Möchten Sie einen Kaffee?",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Nabídni kávu paní, kterou neznáš.",
+     "hint": "",
+     "answer": "Möchten Sie einen Kaffee?",
+     "choices": [
+      "Möchtest du einen Kaffee?",
+      "Möchtet ihr einen Kaffee?",
+      "Möchtest Sie einen Kaffee?"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-09",
+   "pos": "sentence",
+   "cs": "Pozdrav ráno pana učitele.",
+   "de": "Guten Morgen!",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Pozdrav ráno pana učitele.",
+     "hint": "",
+     "answer": "Guten Morgen!",
+     "choices": [
+      "Grüß dich!",
+      "Hi!",
+      "Guten Abend!"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  },
+  {
+   "id": "vs-10",
+   "pos": "sentence",
+   "cs": "Rozluč se s paní učitelkou.",
+   "de": "Auf Wiedersehen!",
+   "note": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr.",
+   "drills": [
+    {
+     "id": "pick",
+     "label": "Vyber, co řekneš",
+     "prompt": "Rozluč se s paní učitelkou.",
+     "hint": "",
+     "answer": "Auf Wiedersehen!",
+     "choices": [
+      "Grüß dich!",
+      "Hallo!",
+      "Guten Morgen!"
+     ],
+     "explain": "Dospělým mimo rodinu (učitelům, cizím lidem) se vyká: Sie s velkým S. Sloveso má stejný tvar jako u sie (oni): Sie kommen, Sie haben, Sie sind. Jednomu kamarádovi du, více kamarádům ihr."
+    }
+   ]
+  }
+ ]
+}
