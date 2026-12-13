@@ -496,6 +496,13 @@
    "file": "g-roz-jidelna.json"
   },
   {
+   "id": "list-23",
+   "name": "Pracovní list 23",
+   "topic": "slova k doplňování koncovek",
+   "area": "other",
+   "file": "list-23.json"
+  },
+  {
    "id": "cisla",
    "name": "Čísla 0–2000",
    "topic": "0–20, desítky, stovky",

@@ -1,0 +1,132 @@
+{
+ "id": "list-23",
+ "name": "Pracovní list 23",
+ "area": "other",
+ "topic": "slova k doplňování koncovek",
+ "source": "Arbeitsblätter Grundstufe DaF, Blatt 23 — slova mimo slovníček učebnice",
+ "cards": [
+  {
+   "id": "b23-01",
+   "pos": "noun",
+   "page": "list 23",
+   "cs": "píseň",
+   "de": "Lied",
+   "article": "das",
+   "plural": "Lieder",
+   "example_de": "Ich singe ein Lied.",
+   "example_cs": "Zpívám píseň."
+  },
+  {
+   "id": "b23-02",
+   "pos": "noun",
+   "page": "list 23",
+   "cs": "dítě",
+   "de": "Kind",
+   "article": "das",
+   "plural": "Kinder",
+   "example_de": "Die Kinder schwimmen im Wasser.",
+   "example_cs": "Děti plavou ve vodě."
+  },
+  {
+   "id": "b23-03",
+   "pos": "verb",
+   "page": "list 23",
+   "cs": "plavat",
+   "de": "schwimmen",
+   "form3": "er schwimmt",
+   "example_de": "Die Kinder schwimmen im Wasser.",
+   "example_cs": "Děti plavou ve vodě."
+  },
+  {
+   "id": "b23-04",
+   "pos": "noun",
+   "page": "list 23",
+   "cs": "dcera",
+   "de": "Tochter",
+   "article": "die",
+   "plural": "Töchter",
+   "example_de": "Die Tochter spült das Geschirr.",
+   "example_cs": "Dcera myje nádobí."
+  },
+  {
+   "id": "b23-05",
+   "pos": "verb",
+   "page": "list 23",
+   "cs": "mýt (nádobí), oplachovat",
+   "de": "spülen",
+   "form3": "er spült",
+   "example_de": "Die Tochter spült das Geschirr.",
+   "example_cs": "Dcera myje nádobí."
+  },
+  {
+   "id": "b23-06",
+   "pos": "noun",
+   "page": "list 23",
+   "cs": "nádobí",
+   "de": "Geschirr",
+   "article": "das",
+   "example_de": "Die Tochter spült das Geschirr.",
+   "example_cs": "Dcera myje nádobí.",
+   "only": "sg"
+  },
+  {
+   "id": "b23-07",
+   "pos": "adv",
+   "page": "list 23",
+   "cs": "spolu, dohromady",
+   "de": "zusammen",
+   "example_de": "Ihr arbeitet zusammen.",
+   "example_cs": "Pracujete spolu."
+  },
+  {
+   "id": "b23-08",
+   "pos": "adv",
+   "page": "list 23",
+   "cs": "domů",
+   "de": "nach Hause",
+   "example_de": "Du gehst nach Hause.",
+   "example_cs": "Jdeš domů."
+  },
+  {
+   "id": "b23-09",
+   "pos": "verb",
+   "page": "list 23",
+   "cs": "zavolat (telefonem)",
+   "de": "anrufen",
+   "form3": "er ruft an",
+   "example_de": "Sie ruft dich an.",
+   "example_cs": "Zavolá ti."
+  },
+  {
+   "id": "b23-10",
+   "pos": "verb",
+   "page": "list 23",
+   "cs": "zůstat",
+   "de": "bleiben",
+   "form3": "er bleibt",
+   "example_de": "Er bleibt hier.",
+   "example_cs": "Zůstane tady."
+  },
+  {
+   "id": "b23-11",
+   "pos": "verb",
+   "page": "list 23",
+   "cs": "pískat, hvízdat",
+   "de": "pfeifen",
+   "form3": "er pfeift",
+   "example_de": "Wir pfeifen eine Melodie.",
+   "example_cs": "Pískáme melodii."
+  },
+  {
+   "id": "b23-12",
+   "pos": "noun",
+   "page": "list 23",
+   "cs": "melodie",
+   "de": "Melodie",
+   "article": "die",
+   "plural": "Melodien",
+   "example_de": "Wir pfeifen eine Melodie.",
+   "example_cs": "Pískáme melodii."
+  }
+ ]
+}
